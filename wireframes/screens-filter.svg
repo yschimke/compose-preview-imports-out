@@ -186,7 +186,10 @@
     <rect x="105" y="1754" width="11" height="116" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <path d="M110.5,1754 H110.5 A5.5,5.5 0 0 1 116,1759.5 V1864.5 A5.5,5.5 0 0 1 110.5,1870 H110.5 A5.5,5.5 0 0 1 105,1864.5 V1759.5 A5.5,5.5 0 0 1 110.5,1754 Z" fill="#4B30ED" fill-opacity="1" stroke="#5B6470" stroke-width="1.5" stroke-opacity="1"/>
+    <rect x="105" y="1754" width="11" height="116" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <path d="M110.5,1754 H110.5 A5.5,5.5 0 0 1 116,1759.5 V1864.5 A5.5,5.5 0 0 1 110.5,1870 H110.5 A5.5,5.5 0 0 1 105,1864.5 V1759.5 A5.5,5.5 0 0 1 110.5,1754 Z" fill="#4B30ED" fill-opacity="1" stroke="#2E7D6B" stroke-width="1.5" stroke-opacity="1"/>
   </g>
   <g>
     <rect x="105" y="1875" width="229" height="64" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
