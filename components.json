@@ -12618,6 +12618,131 @@
             "requiredOptIns": [],
             "androidxOptIns": [],
             "overloads": []
+        },
+        {
+            "canonicalId": "compose/au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowKt.SwipeRow",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowKt",
+                "callable": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRow",
+                "name": "SwipeRow",
+                "origin": "PROJECT",
+                "jvmName": "SwipeRow",
+                "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowState;Landroidx/compose/ui/Modifier;Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowAction;Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowAction;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
+                "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRow.kt",
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [
+                {
+                    "name": "state",
+                    "type": "SwipeRowState",
+                    "typeFqn": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowState",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "leadingAction",
+                    "type": "SwipeRowAction?",
+                    "typeFqn": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowAction",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "trailingAction",
+                    "type": "SwipeRowAction?",
+                    "typeFqn": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowAction",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "isSwipeEnabled",
+                    "type": "Boolean",
+                    "typeFqn": "kotlin.Boolean",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "content",
+                    "type": "() -> Unit",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": true,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Unit"
+                }
+            ],
+            "slots": [
+                {
+                    "name": "content",
+                    "required": true,
+                    "receiverScope": null
+                }
+            ],
+            "bindings": [
+                {
+                    "previewId": "au.com.shiftyjelly.pocketcasts.compose.swipe.SwipeRowKt.SwipeRowPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "no placeholder can be written for required parameter `state: SwipeRowState`",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
         }
     ],
     "builderOrphans": []
