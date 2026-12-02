@@ -343,114 +343,18 @@
             "androidxOptIns": [],
             "overloads": [
                 {
-                    "descriptor": "(Landroidx/wear/compose/foundation/lazy/ScalingLazyListState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
+                    "descriptor": "(Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
                     "parameters": [
                         {
                             "name": "scrollState",
-                            "type": "ScalingLazyListState",
-                            "typeFqn": "androidx.wear.compose.foundation.lazy.ScalingLazyListState",
+                            "type": "ScrollState",
+                            "typeFqn": "androidx.compose.foundation.ScrollState",
                             "hasDefault": false,
                             "composableSlot": false,
                             "composableSlotReceiver": null,
                             "nullable": false,
-                            "noArgConstructible": true,
-                            "noArgFactory": "androidx.wear.compose.foundation.lazy.rememberScalingLazyListState",
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "modifier",
-                            "type": "Modifier",
-                            "typeFqn": "androidx.compose.ui.Modifier",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
                             "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "contentPadding",
-                            "type": "PaddingValues",
-                            "typeFqn": "androidx.compose.foundation.layout.PaddingValues",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "timeText",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "scrollIndicator",
-                            "type": "(BoxScope.() -> Unit)?",
-                            "typeFqn": "kotlin.Function1",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "overscrollEffect",
-                            "type": "OverscrollEffect?",
-                            "typeFqn": "androidx.compose.foundation.OverscrollEffect",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "content",
-                            "type": "BoxScope.(PaddingValues) -> Unit",
-                            "typeFqn": "kotlin.Function2",
-                            "hasDefault": false,
-                            "composableSlot": true,
-                            "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        }
-                    ]
-                },
-                {
-                    "descriptor": "(Landroidx/wear/compose/foundation/lazy/TransformingLazyColumnState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
-                    "parameters": [
-                        {
-                            "name": "scrollState",
-                            "type": "TransformingLazyColumnState",
-                            "typeFqn": "androidx.wear.compose.foundation.lazy.TransformingLazyColumnState",
-                            "hasDefault": false,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": true,
-                            "noArgFactory": "androidx.wear.compose.foundation.lazy.rememberTransformingLazyColumnState",
+                            "noArgFactory": "androidx.compose.foundation.rememberScrollState",
                             "scopeDslReceiver": null,
                             "lambdaReturnTypeFqn": null
                         },
@@ -631,18 +535,114 @@
                     ]
                 },
                 {
-                    "descriptor": "(Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
+                    "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/wear/compose/foundation/ScrollInfoProvider;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
                     "parameters": [
                         {
-                            "name": "scrollState",
-                            "type": "ScrollState",
-                            "typeFqn": "androidx.compose.foundation.ScrollState",
-                            "hasDefault": false,
+                            "name": "modifier",
+                            "type": "Modifier",
+                            "typeFqn": "androidx.compose.ui.Modifier",
+                            "hasDefault": true,
                             "composableSlot": false,
                             "composableSlotReceiver": null,
                             "nullable": false,
                             "noArgConstructible": false,
-                            "noArgFactory": "androidx.compose.foundation.rememberScrollState",
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
+                        {
+                            "name": "scrollInfoProvider",
+                            "type": "ScrollInfoProvider?",
+                            "typeFqn": "androidx.wear.compose.foundation.ScrollInfoProvider",
+                            "hasDefault": true,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": true,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
+                        {
+                            "name": "contentPadding",
+                            "type": "PaddingValues",
+                            "typeFqn": "androidx.compose.foundation.layout.PaddingValues",
+                            "hasDefault": true,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": false,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
+                        {
+                            "name": "timeText",
+                            "type": "(() -> Unit)?",
+                            "typeFqn": "kotlin.Function0",
+                            "hasDefault": true,
+                            "composableSlot": true,
+                            "composableSlotReceiver": null,
+                            "nullable": true,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": "kotlin.Unit"
+                        },
+                        {
+                            "name": "scrollIndicator",
+                            "type": "(BoxScope.() -> Unit)?",
+                            "typeFqn": "kotlin.Function1",
+                            "hasDefault": true,
+                            "composableSlot": true,
+                            "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
+                            "nullable": true,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": "kotlin.Unit"
+                        },
+                        {
+                            "name": "overscrollEffect",
+                            "type": "OverscrollEffect?",
+                            "typeFqn": "androidx.compose.foundation.OverscrollEffect",
+                            "hasDefault": true,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": true,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
+                        {
+                            "name": "content",
+                            "type": "BoxScope.(PaddingValues) -> Unit",
+                            "typeFqn": "kotlin.Function2",
+                            "hasDefault": false,
+                            "composableSlot": true,
+                            "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
+                            "nullable": false,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": "kotlin.Unit"
+                        }
+                    ]
+                },
+                {
+                    "descriptor": "(Landroidx/wear/compose/foundation/lazy/ScalingLazyListState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
+                    "parameters": [
+                        {
+                            "name": "scrollState",
+                            "type": "ScalingLazyListState",
+                            "typeFqn": "androidx.wear.compose.foundation.lazy.ScalingLazyListState",
+                            "hasDefault": false,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": false,
+                            "noArgConstructible": true,
+                            "noArgFactory": "androidx.wear.compose.foundation.lazy.rememberScalingLazyListState",
                             "scopeDslReceiver": null,
                             "lambdaReturnTypeFqn": null
                         },
@@ -727,8 +727,21 @@
                     ]
                 },
                 {
-                    "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/wear/compose/foundation/ScrollInfoProvider;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
+                    "descriptor": "(Landroidx/wear/compose/foundation/lazy/TransformingLazyColumnState;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V",
                     "parameters": [
+                        {
+                            "name": "scrollState",
+                            "type": "TransformingLazyColumnState",
+                            "typeFqn": "androidx.wear.compose.foundation.lazy.TransformingLazyColumnState",
+                            "hasDefault": false,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": false,
+                            "noArgConstructible": true,
+                            "noArgFactory": "androidx.wear.compose.foundation.lazy.rememberTransformingLazyColumnState",
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
                         {
                             "name": "modifier",
                             "type": "Modifier",
@@ -737,19 +750,6 @@
                             "composableSlot": false,
                             "composableSlotReceiver": null,
                             "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "scrollInfoProvider",
-                            "type": "ScrollInfoProvider?",
-                            "typeFqn": "androidx.wear.compose.foundation.ScrollInfoProvider",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
                             "noArgConstructible": false,
                             "noArgFactory": null,
                             "scopeDslReceiver": null,

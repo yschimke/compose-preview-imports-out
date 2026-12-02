@@ -38,30 +38,30 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **415** |
-| Rendered images (PNG) | **553** |
-| Editable wireframes (SVG) | **415** |
-| Editable design vectors (figma-svg) | **65** |
-| Components with a11y greenlines | **259** |
+| Components | **382** |
+| Rendered images (PNG) | **520** |
+| Editable wireframes (SVG) | **382** |
+| Editable design vectors (figma-svg) | **382** |
+| Components with a11y greenlines | **257** |
 | Library | `com.google.android.horologist` |
-| Renderer | compose-preview 2.61.2 |
+| Renderer | compose-preview 2.107.3 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-10-15 |
+| Generated | 2026-12-02 |
 
 ## Components by group
 
 | Group | Count |
 | --- | ---: |
-| Previews | 211 |
-| Devices - Large Round | 131 |
+| Previews | 178 |
+| Devices - Large Round | 130 |
 | Toggles | 9 |
 | Playback controls | 9 |
 | Auth | 8 |
 | Chips | 7 |
 | Media components | 7 |
 | Devices - Small Square | 7 |
+| Devices - Small Round | 6 |
 | Audio | 5 |
-| Devices - Small Round | 5 |
 | Phone sheets | 4 |
 | Pickers | 3 |
 | Health | 3 |
