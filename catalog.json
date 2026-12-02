@@ -508,8 +508,8 @@
   "library": [
     "custom Canvas drawing + custom layouts"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:46:02.673Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T02:57:32.185Z",
   "display": {
     "surface": "light",
     "hero": "Cards/Heart rate"
@@ -545,7 +545,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
+    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
     "module": ":app"
   }
 }
