@@ -381,6 +381,54 @@
       "redlines": [
         {
           "bounds": {
+            "x": 42,
+            "y": 42,
+            "width": 966,
+            "height": 148
+          },
+          "padding": {
+            "start": 16,
+            "top": 16,
+            "end": 16,
+            "bottom": 16
+          },
+          "cornerRadius": 28.19
+        },
+        {
+          "bounds": {
+            "x": 106,
+            "y": 85,
+            "width": 63,
+            "height": 63
+          },
+          "role": "Image",
+          "label": "Search",
+          "padding": {
+            "start": 16,
+            "top": 0,
+            "end": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 882,
+            "y": 74,
+            "width": 84,
+            "height": 84
+          },
+          "role": "Image",
+          "label": "Profile",
+          "padding": {
+            "start": 12,
+            "top": 12,
+            "end": 12,
+            "bottom": 12
+          },
+          "cornerRadius": 16
+        },
+        {
+          "bounds": {
             "x": 0,
             "y": 210,
             "width": 1050,
@@ -596,68 +644,6 @@
             "end": 0,
             "bottom": 8
           }
-        },
-        {
-          "bounds": {
-            "x": 42,
-            "y": 42,
-            "width": 966,
-            "height": 148
-          },
-          "padding": {
-            "start": 16,
-            "top": 16,
-            "end": 16,
-            "bottom": 16
-          },
-          "cornerRadius": 32
-        },
-        {
-          "bounds": {
-            "x": 106,
-            "y": 85,
-            "width": 63,
-            "height": 63
-          },
-          "role": "Image",
-          "label": "Search",
-          "padding": {
-            "start": 16,
-            "top": 0,
-            "end": 0,
-            "bottom": 0
-          }
-        },
-        {
-          "bounds": {
-            "x": 179,
-            "y": 85,
-            "width": 269,
-            "height": 63
-          },
-          "padding": {
-            "start": 4,
-            "top": 0,
-            "end": 4,
-            "bottom": 0
-          }
-        },
-        {
-          "bounds": {
-            "x": 882,
-            "y": 74,
-            "width": 84,
-            "height": 84
-          },
-          "role": "Image",
-          "label": "Profile",
-          "padding": {
-            "start": 12,
-            "top": 12,
-            "end": 12,
-            "bottom": 12
-          },
-          "cornerRadius": 16
         },
         {
           "bounds": {
@@ -988,8 +974,8 @@
     "androidx.compose.material3:material3",
     "androidx.compose.material3.adaptive:adaptive"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:56:41.083Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T03:05:35.832Z",
   "display": {
     "surface": "light",
     "hero": "Adaptive/Phone"
@@ -1025,7 +1011,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
+    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
     "module": ":app"
   }
 }
