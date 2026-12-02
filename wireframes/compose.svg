@@ -157,6 +157,12 @@
     <rect x="305" y="2006" width="63" height="63" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
+    <path d="M462.5,1985 H462.5 A52.5,52.5 0 0 1 515,2037.5 V2037.5 A52.5,52.5 0 0 1 462.5,2090 H462.5 A52.5,52.5 0 0 1 410,2037.5 V2037.5 A52.5,52.5 0 0 1 462.5,1985 Z" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1.5" stroke-opacity="1"/>
+  </g>
+  <g>
+    <rect x="431" y="2006" width="63" height="63" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
     <rect x="852" y="2006" width="156" height="63" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>

@@ -1281,8 +1281,7 @@
           "height": 2100,
           "livePreview": "https://preview.coo.ee/tunjid-heron/p/gallery__ideal__default",
           "previewId": "module_3a666561747572653a67616c6c657279__module_666561747572653a67616c6c657279__com.tunjid.heron.gallery.GalleryPreviewKt.GalleryPreview",
-          "density": 2.625,
-          "figmaSvg": "https://preview.coo.ee/tunjid-heron/render/gallery__ideal__default.svg"
+          "density": 2.625
         }
       ],
       "greenlines": [],
@@ -2737,6 +2736,26 @@
           "detail": {
             "role": "button",
             "bounds": {
+              "x": 410,
+              "y": 1985,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 410,
+            "y": 1985,
+            "width": 105,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
               "x": 763,
               "y": 1785,
               "width": 245,
@@ -2837,6 +2856,16 @@
         {
           "bounds": {
             "x": 284,
+            "y": 1985,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Button",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 410,
             "y": 1985,
             "width": 105,
             "height": 105
@@ -6207,8 +6236,8 @@
       "sourceFunction": "MatteControlsDarkPreview"
     }
   ],
-  "renderer": "compose-preview 2.98.0",
-  "generatedAt": "2026-11-18T04:35:20.864Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T04:51:38.598Z",
   "display": {
     "hero": "home"
   },
@@ -6383,7 +6412,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "tunjid/heron",
-    "ref": "ccc359b4d401abc1d5e9b1628dfcbf9bf2421448",
+    "ref": "c819e03b4c639ef4ed64b9c504c97b66b9cf0f00",
     "module": ""
   }
 }
