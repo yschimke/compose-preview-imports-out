@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 543 546" width="543" height="546" role="img" aria-label="feature-chip layout wireframe">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 543 1050" width="543" height="1050" role="img" aria-label="feature-chip layout wireframe">
   <title>feature-chip — layout wireframe (slots + tokens)</title>
-  <rect width="543" height="546" fill="#ffffff"/>
+  <rect width="543" height="1050" fill="#ffffff"/>
   <g>
-    <rect x="0" y="0" width="543" height="546" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="0" y="0" width="543" height="1050" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <rect x="0" y="0" width="543" height="546" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="0" y="0" width="543" height="1050" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <rect x="42" y="42" width="459" height="462" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="42" y="42" width="459" height="966" fill="#000000" fill-opacity="1" stroke="#8E6BA8" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="45" y="54" font-family="system-ui, sans-serif" font-size="9" fill="#8E6BA8">#FF000000  pad 16.0dp  gap 16.0dp</text>
+  </g>
+  <g>
+    <rect x="42" y="63" width="186" height="84" fill="none" fill-opacity="0" stroke="#B0813B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
     <path d="M63,63 H207 A21,21 0 0 1 228,84 V126 A21,21 0 0 1 207,147 H63 A21,21 0 0 1 42,126 V84 A21,21 0 0 1 63,63 Z" fill="#1B314A" fill-opacity="1" stroke="#294D73" stroke-width="1.5" stroke-opacity="1"/>
     <text x="45" y="75" font-family="system-ui, sans-serif" font-size="9" fill="#294D73">#FF1B314A</text>
   </g>
   <g>
-    <rect x="63" y="63" width="144" height="84" fill="none" fill-opacity="0" stroke="#3B72A8" stroke-width="1" stroke-opacity="0.5"/>
-  </g>
-  <g>
-    <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="63" y="63" width="144" height="84" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
     <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
@@ -27,14 +28,23 @@
     <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
+    <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="79" width="102" height="53" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="42" y="231" width="459" height="84" fill="none" fill-opacity="0" stroke="#B0813B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
     <path d="M63,231 H480 A21,21 0 0 1 501,252 V294 A21,21 0 0 1 480,315 H63 A21,21 0 0 1 42,294 V252 A21,21 0 0 1 63,231 Z" fill="#1B314A" fill-opacity="1" stroke="#294D73" stroke-width="1.5" stroke-opacity="1"/>
     <text x="45" y="243" font-family="system-ui, sans-serif" font-size="9" fill="#294D73">#FF1B314A</text>
   </g>
   <g>
-    <rect x="63" y="231" width="417" height="84" fill="none" fill-opacity="0" stroke="#3B72A8" stroke-width="1" stroke-opacity="0.5"/>
-  </g>
-  <g>
-    <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="63" y="231" width="417" height="84" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
     <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
@@ -43,22 +53,101 @@
     <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
+    <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="247" width="375" height="53" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="42" y="399" width="305" height="84" fill="none" fill-opacity="0" stroke="#B0813B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
     <path d="M63,399 H326 A21,21 0 0 1 347,420 V462 A21,21 0 0 1 326,483 H63 A21,21 0 0 1 42,462 V420 A21,21 0 0 1 63,399 Z" fill="#1B314A" fill-opacity="1" stroke="#294D73" stroke-width="1.5" stroke-opacity="1"/>
     <text x="45" y="411" font-family="system-ui, sans-serif" font-size="9" fill="#294D73">#FF1B314A</text>
   </g>
   <g>
-    <rect x="63" y="399" width="263" height="84" fill="none" fill-opacity="0" stroke="#3B72A8" stroke-width="1" stroke-opacity="0.5"/>
-  </g>
-  <g>
-    <rect x="84" y="415" width="221" height="53" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="63" y="399" width="263" height="84" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
     <rect x="84" y="415" width="221" height="53" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <rect x="84" y="415" width="53" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="84" y="415" width="221" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <rect x="158" y="415" width="147" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="84" y="415" width="53" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="158" y="415" width="147" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="158" y="415" width="147" height="53" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="158" y="415" width="147" height="53" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <path d="M84,567 H137 A42,42 0 0 1 179,609 V609 A42,42 0 0 1 137,651 H84 A42,42 0 0 1 42,609 V609 A42,42 0 0 1 84,567 Z" fill="none" fill-opacity="0" stroke="#F8F7F1" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="45" y="579" font-family="system-ui, sans-serif" font-size="9" fill="#F8F7F1">◻ #FFF8F7F1</text>
+  </g>
+  <g>
+    <path d="M83.5,578 H83.5 A31.5,31.5 0 0 1 115,609.5 V609.5 A31.5,31.5 0 0 1 83.5,641 H83.5 A31.5,31.5 0 0 1 52,609.5 V609.5 A31.5,31.5 0 0 1 83.5,578 Z" fill="#E34039" fill-opacity="1" stroke="#3B72A8" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="55" y="590" font-family="system-ui, sans-serif" font-size="9" fill="#3B72A8">#FFE34039</text>
+  </g>
+  <g>
+    <rect x="52" y="578" width="63" height="63" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="42" y="735" width="345" height="84" fill="none" fill-opacity="0" stroke="#B0813B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <path d="M63,735 H366 A21,21 0 0 1 387,756 V798 A21,21 0 0 1 366,819 H63 A21,21 0 0 1 42,798 V756 A21,21 0 0 1 63,735 Z" fill="#1B314A" fill-opacity="1" stroke="#294D73" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="45" y="747" font-family="system-ui, sans-serif" font-size="9" fill="#294D73">#FF1B314A</text>
+  </g>
+  <g>
+    <rect x="63" y="735" width="303" height="84" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="751" width="261" height="53" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="751" width="261" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="751" width="261" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="751" width="261" height="53" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="751" width="261" height="53" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="42" y="903" width="168" height="84" fill="none" fill-opacity="0" stroke="#B0813B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <path d="M63,903 H189 A21,21 0 0 1 210,924 V966 A21,21 0 0 1 189,987 H63 A21,21 0 0 1 42,966 V924 A21,21 0 0 1 63,903 Z" fill="#1B314A" fill-opacity="1" stroke="#294D73" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="45" y="915" font-family="system-ui, sans-serif" font-size="9" fill="#294D73">#FF1B314A</text>
+  </g>
+  <g>
+    <rect x="63" y="903" width="126" height="84" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="919" width="84" height="53" fill="none" fill-opacity="0" stroke="#4F8A4A" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="919" width="84" height="53" fill="none" fill-opacity="0" stroke="#7A7A33" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="919" width="84" height="53" fill="none" fill-opacity="0" stroke="#5B6470" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="919" width="84" height="53" fill="none" fill-opacity="0" stroke="#2E7D6B" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="84" y="919" width="84" height="53" fill="none" fill-opacity="0" stroke="#8E6BA8" stroke-width="1" stroke-opacity="0.5"/>
   </g>
 </svg>

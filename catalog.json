@@ -57,7 +57,7 @@
       "wireframe": "wireframes/primary-button.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 64,
+      "bodyLine": 65,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewPrimaryButtonEnabled",
       "parameters": [
@@ -157,7 +157,7 @@
       "wireframe": "wireframes/primary-button-disabled.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 70,
+      "bodyLine": 71,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewPrimaryButtonDisabled",
       "parameters": [
@@ -257,7 +257,7 @@
       "wireframe": "wireframes/variant-button.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 52,
+      "bodyLine": 53,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewVariantButtonEnabled",
       "parameters": [
@@ -356,7 +356,7 @@
       "wireframe": "wireframes/variant-button-disabled.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 58,
+      "bodyLine": 59,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewVariantButtonDisabled",
       "parameters": [
@@ -455,7 +455,7 @@
       "wireframe": "wireframes/negative-button.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 40,
+      "bodyLine": 41,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewNegativeButtonEnabled",
       "parameters": [
@@ -549,7 +549,7 @@
       "wireframe": "wireframes/negative-button-disabled.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 46,
+      "bodyLine": 47,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewNegativeButtonDisabled",
       "parameters": [
@@ -596,7 +596,7 @@
           "variant": "ideal",
           "path": "images/text-button/ideal__default.png",
           "state": "default",
-          "width": 287,
+          "width": 248,
           "height": 126,
           "livePreview": "https://preview.coo.ee/mullvad-mullvadvpn-app/p/text-button__ideal__default",
           "previewId": "net.mullvad.mullvadvpn.lib.ui.designsystem.MullvadButtonKt.PreviewTextButtonEnabled",
@@ -614,14 +614,14 @@
             "bounds": {
               "x": 0,
               "y": 11,
-              "width": 287,
+              "width": 248,
               "height": 105
             }
           },
           "bounds": {
             "x": 0,
             "y": 11,
-            "width": 287,
+            "width": 248,
             "height": 105
           }
         }
@@ -631,7 +631,7 @@
           "bounds": {
             "x": 0,
             "y": 11,
-            "width": 287,
+            "width": 248,
             "height": 105
           },
           "role": "Button",
@@ -643,7 +643,7 @@
       "wireframe": "wireframes/text-button.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 76,
+      "bodyLine": 77,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewTextButtonEnabled",
       "parameters": [
@@ -663,6 +663,11 @@
         {
           "name": "colors",
           "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "textStyle",
+          "type": "TextStyle",
           "hasDefault": true
         },
         {
@@ -701,7 +706,7 @@
           "variant": "ideal",
           "path": "images/text-button-disabled/ideal__default.png",
           "state": "default",
-          "width": 287,
+          "width": 248,
           "height": 126,
           "livePreview": "https://preview.coo.ee/mullvad-mullvadvpn-app/p/text-button-disabled__ideal__default",
           "previewId": "net.mullvad.mullvadvpn.lib.ui.designsystem.MullvadButtonKt.PreviewTextButtonDisabled",
@@ -719,14 +724,14 @@
             "bounds": {
               "x": 0,
               "y": 11,
-              "width": 287,
+              "width": 248,
               "height": 105
             }
           },
           "bounds": {
             "x": 0,
             "y": 11,
-            "width": 287,
+            "width": 248,
             "height": 105
           }
         }
@@ -736,7 +741,7 @@
           "bounds": {
             "x": 0,
             "y": 11,
-            "width": 287,
+            "width": 248,
             "height": 105
           },
           "role": "Button",
@@ -748,7 +753,7 @@
       "wireframe": "wireframes/text-button-disabled.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 82,
+      "bodyLine": 83,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewTextButtonDisabled",
       "parameters": [
@@ -768,6 +773,11 @@
         {
           "name": "colors",
           "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "textStyle",
+          "type": "TextStyle",
           "hasDefault": true
         },
         {
@@ -1261,7 +1271,7 @@
           "path": "images/feature-chip/ideal__default.png",
           "state": "default",
           "width": 543,
-          "height": 546,
+          "height": 1050,
           "livePreview": "https://preview.coo.ee/mullvad-mullvadvpn-app/p/feature-chip__ideal__default",
           "previewId": "net.mullvad.mullvadvpn.lib.ui.designsystem.FeatureChipKt.PreviewMullvadFeatureChip",
           "density": 2.625,
@@ -1328,9 +1338,84 @@
             "width": 305,
             "height": 84
           }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "switch",
+          "detail": {
+            "role": "switch",
+            "bounds": {
+              "x": 42,
+              "y": 567,
+              "width": 137,
+              "height": 84
+            }
+          },
+          "bounds": {
+            "x": 42,
+            "y": 567,
+            "width": 137,
+            "height": 84
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 42,
+              "y": 735,
+              "width": 345,
+              "height": 84
+            }
+          },
+          "bounds": {
+            "x": 42,
+            "y": 735,
+            "width": 345,
+            "height": 84
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 42,
+              "y": 903,
+              "width": 168,
+              "height": 84
+            }
+          },
+          "bounds": {
+            "x": 42,
+            "y": 903,
+            "width": 168,
+            "height": 84
+          }
         }
       ],
       "redlines": [
+        {
+          "bounds": {
+            "x": 42,
+            "y": 42,
+            "width": 459,
+            "height": 966
+          },
+          "padding": {
+            "start": 16,
+            "top": 16,
+            "end": 16,
+            "bottom": 16
+          },
+          "gap": 16
+        },
         {
           "bounds": {
             "x": 42,
@@ -1360,6 +1445,46 @@
           },
           "role": "Checkbox",
           "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 567,
+            "width": 137,
+            "height": 84
+          },
+          "role": "Switch",
+          "testTag": "switch_test_tag",
+          "cornerRadius": 16
+        },
+        {
+          "bounds": {
+            "x": 52,
+            "y": 578,
+            "width": 63,
+            "height": 63
+          },
+          "cornerRadius": 12
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 735,
+            "width": 345,
+            "height": 84
+          },
+          "role": "Checkbox",
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 903,
+            "width": 168,
+            "height": 84
+          },
+          "role": "Checkbox",
+          "cornerRadius": 8
         }
       ],
       "group": "Selection",
@@ -1367,13 +1492,17 @@
       "wireframe": "wireframes/feature-chip.svg",
       "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/FeatureChip.kt",
       "sourceModule": ":lib:ui:designsystem",
-      "bodyLine": 26,
+      "bodyLine": 70,
       "sourceDirectory": "android/lib/ui/designsystem",
       "sourceFunction": "PreviewMullvadFeatureChip",
       "parameters": [
         {
           "name": "text",
           "type": "String"
+        },
+        {
+          "name": "state",
+          "type": "ChipState"
         },
         {
           "name": "modifier",
@@ -1396,6 +1525,11 @@
         },
         {
           "name": "borderColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "highlightBorderColor",
           "type": "Color",
           "hasDefault": true
         },
@@ -2443,8 +2577,8 @@
       "sourceFunction": "PreviewMullvadProgressIndicator"
     }
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T03:36:27.940Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T04:09:06.008Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -2460,7 +2594,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "mullvad/mullvadvpn-app",
-    "ref": "7906af37edc1e6640cc99d2fcd09c5b5cc017460",
+    "ref": "2de18c5dd916589f3bcf79796d27dc5d2dbd689f",
     "module": ":lib:ui:designsystem"
   }
 }

@@ -13,6 +13,18 @@
         "space": "render-pixels"
       }
     },
+    "feature-chip__ideal__default": {
+      "switch_test_tag": {
+        "count": 1,
+        "bounds": {
+          "x": 42,
+          "y": 567,
+          "width": 137,
+          "height": 84
+        },
+        "space": "render-pixels"
+      }
+    },
     "progress-indicator__ideal__default": {
       "circular_progress_indicator_test_tag": {
         "count": 3,

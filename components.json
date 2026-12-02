@@ -4685,6 +4685,11 @@
             ],
             "bindings": [
                 {
+                    "previewId": "net.mullvad.mullvadvpn.lib.ui.designsystem.FeatureChipKt.PreviewMullvadFeatureChip",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "net.mullvad.mullvadvpn.lib.ui.designsystem.SwitchKt.PreviewMullvadSwitch",
                     "componentId": null,
                     "group": null
@@ -5702,8 +5707,8 @@
                 "callable": "net.mullvad.mullvadvpn.lib.ui.designsystem.MullvadFeatureChip",
                 "name": "MullvadFeatureChip",
                 "origin": "PROJECT",
-                "jvmName": "MullvadFeatureChip-DZNDmhg",
-                "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/vector/ImageVector;Lkotlin/jvm/functions/Function0;JJJJLandroidx/compose/runtime/Composer;II)V",
+                "jvmName": "MullvadFeatureChip-wNFXsCA",
+                "descriptor": "(Ljava/lang/String;Lnet/mullvad/mullvadvpn/lib/ui/designsystem/ChipState;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/vector/ImageVector;Lkotlin/jvm/functions/Function0;JJJJJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/FeatureChip.kt",
                 "docs": "unavailable",
                 "receiver": null
@@ -5713,6 +5718,19 @@
                     "name": "text",
                     "type": "String",
                     "typeFqn": "kotlin.String",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "state",
+                    "type": "ChipState",
+                    "typeFqn": "net.mullvad.mullvadvpn.lib.ui.designsystem.ChipState",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -5788,6 +5806,19 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
+                    "name": "highlightBorderColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
                     "name": "labelColor",
                     "type": "Color",
                     "typeFqn": "androidx.compose.ui.graphics.Color",
@@ -5823,11 +5854,9 @@
                 }
             ],
             "code": {
-                "call": "MullvadFeatureChip(text = \"\", onClick = {})",
-                "imports": [
-                    "net.mullvad.mullvadvpn.lib.ui.designsystem.MullvadFeatureChip"
-                ],
-                "refusedReason": null,
+                "call": null,
+                "imports": [],
+                "refusedReason": "no placeholder can be written for required parameter `state: ChipState`",
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -6687,7 +6716,7 @@
                 "name": "PrimaryTextButton",
                 "origin": "PROJECT",
                 "jvmName": "PrimaryTextButton",
-                "descriptor": "(Lkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/ButtonColors;Landroidx/compose/ui/text/style/TextDecoration;ZZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
+                "descriptor": "(Lkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/ButtonColors;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/style/TextDecoration;ZZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/net/mullvad/mullvadvpn/lib/ui/designsystem/MullvadButton.kt",
                 "docs": "unavailable",
                 "receiver": null
@@ -6736,6 +6765,19 @@
                     "name": "colors",
                     "type": "ButtonColors",
                     "typeFqn": "androidx.compose.material3.ButtonColors",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "textStyle",
+                    "type": "TextStyle",
+                    "typeFqn": "androidx.compose.ui.text.TextStyle",
                     "hasDefault": true,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
