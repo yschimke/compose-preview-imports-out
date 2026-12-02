@@ -1261,8 +1261,8 @@
       "sourceFunction": "wfp_river"
     }
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T04:05:48.283Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T04:29:25.590Z",
   "display": {
     "surface": "dark",
     "hero": "WatchFaceFormat/Complications"
