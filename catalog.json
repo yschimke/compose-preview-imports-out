@@ -196,20 +196,6 @@
         },
         {
           "bounds": {
-            "x": 179,
-            "y": 42,
-            "width": 283,
-            "height": 63
-          },
-          "padding": {
-            "start": 4,
-            "top": 0,
-            "end": 16,
-            "bottom": 0
-          }
-        },
-        {
-          "bounds": {
             "x": 42,
             "y": 189,
             "width": 396,
@@ -488,7 +474,7 @@
       "wireframe": "wireframes/screens-home-feed.svg",
       "sourceFile": "src/main/java/com/example/jetnews/ui/home/HomeScreens.kt",
       "sourceModule": ":app",
-      "bodyLine": 671,
+      "bodyLine": 655,
       "sourceDirectory": "JetNews/app",
       "sourceFunction": "PreviewHomeListDrawerScreen",
       "parameters": [
@@ -534,13 +520,9 @@
           "hasDefault": true
         },
         {
-          "name": "searchInput",
-          "type": "String",
+          "name": "searchInputState",
+          "type": "TextFieldState",
           "hasDefault": true
-        },
-        {
-          "name": "onSearchInputChanged",
-          "type": "(String) -> Unit"
         }
       ]
     },
@@ -2035,7 +2017,8 @@
           "height": 2100,
           "livePreview": "https://preview.coo.ee/compose-samples-jetnews/p/navigation-rail__ideal__default",
           "previewId": "com.example.jetnews.ui.components.AppNavRailKt.PreviewAppNavRail_Drawer_contents",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-samples-jetnews/render/navigation-rail__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -2049,7 +2032,8 @@
           "previewParams": {
             "uiMode": 32
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-samples-jetnews/render/navigation-rail__ideal__default__dark.svg"
         }
       ],
       "greenlines": [
@@ -4294,8 +4278,8 @@
   "library": [
     "androidx.compose.material3:material3"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:51:53.965Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T03:00:47.490Z",
   "display": {
     "surface": "light",
     "hero": "Screens/Home feed"
@@ -4331,7 +4315,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
+    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
     "module": ":app"
   }
 }

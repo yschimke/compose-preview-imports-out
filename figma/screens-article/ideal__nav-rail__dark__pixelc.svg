@@ -7,61 +7,53 @@
       <g id="ReusableComposeNode">
           <rect x="0" y="0" width="2560" height="1800" fill="#0D0E12"/>
         <g clip-path="url(#clip-0)">
-          <g id="ReusableComposeNode">
-            <clipPath id="clip-1"><rect x="32" y="0" width="2496" height="1800"/></clipPath>
-            <g id="LayoutNodeSubcompositionsState">
-              <g clip-path="url(#clip-1)">
+          <clipPath id="clip-1"><rect x="32" y="0" width="2496" height="1800"/></clipPath>
+          <g id="LayoutNodeSubcompositionsState">
+            <g clip-path="url(#clip-1)">
+              <g id="ImageKt">
+                <image href="ideal__nav-rail__dark__pixelc.figma-raster/364.png" x="32" y="0" width="2496" height="745"/>
+              </g>
+              <g id="Spacer">
+              </g>
+              <g id="Empty">
+                <text x="32" y="839.08" font-size="64" font-family="Montserrat" fill="#E4E5F0">From Java Programming Language to Kotlin — the idiomatic way</text>
+              </g>
+              <g id="Spacer">
+              </g>
+              <g id="Empty">
+                <text x="32" y="902.66" font-size="28" font-family="Montserrat" letter-spacing="0.5" fill="#E4E5F0">Learn how to get started converting Java Programming Language code to Kotlin, making it more idiomatic and avoid common pitfalls, by…</text>
+              </g>
+              <g id="Spacer">
+              </g>
+              <g id="Row">
                 <g id="ImageKt">
-                  <image href="ideal__nav-rail__dark__pixelc.figma-raster/293.png" x="32" y="0" width="2496" height="745"/>
+                  <g transform="translate(32 945) scale(0.08 0.08)">
+                    <path d="M234 684 Q 285 645 348 622.5 Q 411 600 480 600 Q 549 600 612 622.5 Q 675 645 726 684 Q 761 643 780.5 591 Q 800 539 800 480 Q 800 347 706.5 253.5 Q 613 160 480 160 Q 347 160 253.5 253.5 Q 160 347 160 480 Q 160 539 179.5 591 Q 199 643 234 684 Z M480 520 Q 421 520 380.5 479.5 Q 340 439 340 380 Q 340 321 380.5 280.5 Q 421 240 480 240 Q 539 240 579.5 280.5 Q 620 321 620 380 Q 620 439 579.5 479.5 Q 539 520 480 520 Z M480 880 Q 397 880 324 848.5 Q 251 817 197 763 Q 143 709 111.5 636 Q 80 563 80 480 Q 80 397 111.5 324 Q 143 251 197 197 Q 251 143 324 111.5 Q 397 80 480 80 Q 563 80 636 111.5 Q 709 143 763 197 Q 817 251 848.5 324 Q 880 397 880 480 Q 880 563 848.5 636 Q 817 709 763 763 Q 709 817 636 848.5 Q 563 880 480 880 Z" fill="#E4E5F0"/>
+                  </g>
                 </g>
                 <g id="Spacer">
                 </g>
-                <g id="Empty">
-                  <text x="32" y="839.08" font-size="64" font-family="Montserrat" fill="#E4E5F0">From Java Programming Language to Kotlin — the idiomatic way</text>
-                </g>
-                <g id="Spacer">
-                </g>
-                <g id="Empty">
-                  <text x="32" y="902.66" font-size="28" font-family="Montserrat" letter-spacing="0.5" fill="#E4E5F0">Learn how to get started converting Java Programming Language code to Kotlin, making it more idiomatic and avoid common pitfalls, by…</text>
-                </g>
-                <g id="Spacer">
-                </g>
-                <g id="Row">
-                  <g id="ImageKt">
-                    <g transform="translate(32 945) scale(0.08 0.08)">
-                      <path d="M234 684 Q 285 645 348 622.5 Q 411 600 480 600 Q 549 600 612 622.5 Q 675 645 726 684 Q 761 643 780.5 591 Q 800 539 800 480 Q 800 347 706.5 253.5 Q 613 160 480 160 Q 347 160 253.5 253.5 Q 160 347 160 480 Q 160 539 179.5 591 Q 199 643 234 684 Z M480 520 Q 421 520 380.5 479.5 Q 340 439 340 380 Q 340 321 380.5 280.5 Q 421 240 480 240 Q 539 240 579.5 280.5 Q 620 321 620 380 Q 620 439 579.5 479.5 Q 539 520 480 520 Z M480 880 Q 397 880 324 848.5 Q 251 817 197 763 Q 143 709 111.5 636 Q 80 563 80 480 Q 80 397 111.5 324 Q 143 251 197 197 Q 251 143 324 111.5 Q 397 80 480 80 Q 563 80 636 111.5 Q 709 143 763 197 Q 817 251 848.5 324 Q 880 397 880 480 Q 880 563 848.5 636 Q 817 709 763 763 Q 709 817 636 848.5 Q 563 880 480 880 Z" fill="#E4E5F0"/>
-                    </g>
+                <g id="Column">
+                  <g id="Empty">
+                    <text x="128" y="982.66" font-size="28" font-family="Montserrat" font-weight="500" letter-spacing="0.2" fill="#E4E5F0">Florina Muntenescu</text>
                   </g>
-                  <g id="Spacer">
+                  <g id="Empty">
+                    <text x="128" y="1017.28" font-size="24" font-family="Montserrat" letter-spacing="0.8" fill="#E4E5F0">July 09 • 1 min read</text>
                   </g>
-                  <g id="Column">
-                    <g id="Empty">
-                      <text x="128" y="982.66" font-size="28" font-family="Montserrat" font-weight="500" letter-spacing="0.2" fill="#E4E5F0">Florina Muntenescu</text>
-                    </g>
-                    <g id="Empty">
-                      <text x="128" y="1017.28" font-size="24" font-family="Montserrat" letter-spacing="0.8" fill="#E4E5F0">July 09 • 1 min read</text>
-                    </g>
-                  </g>
-                </g>
-                <g id="Empty">
-                  <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1120" font-size="32" font-family="Montserrat" fill="#E4E5F0">Learn how to get started converting Java Programming Language code to Kotlin, making it more idiomatic and avoid common pitfalls, by</tspan><tspan x="40" y="1176" font-size="32" font-family="Montserrat" fill="#E4E5F0">following our new </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Refactoring to Kotlin</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> codelab, available in English 🇬🇧, </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Chinese</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> 🇨🇳 and </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Brazilian Portuguese</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> 🇧🇷.</tspan></text>
-                </g>
-                <g id="Empty">
-                  <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1296" font-size="32" font-family="Montserrat" fill="#E4E5F0">When you first get started writing Kotlin code, you tend to follow Java Programming Language idioms. The </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">automatic converter</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">, part of both</tspan><tspan x="40" y="1352" font-size="32" font-family="Montserrat" fill="#E4E5F0">Android Studio and Intellij IDEA, can do a pretty good job of automatically refactoring your code, but sometimes, it needs a little help. This is</tspan><tspan x="40" y="1408" font-size="32" font-family="Montserrat" fill="#E4E5F0">where our new Refactoring to Kotlin codelab comes in.</tspan></text>
-                </g>
-                <g id="Empty">
-                  <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1528" font-size="32" font-family="Montserrat" fill="#E4E5F0">We’ll take two classes (a </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">User</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> and a </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">Repository</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">) in Java Programming Language and convert them to Kotlin, check out what the automatic</tspan><tspan x="40" y="1584" font-size="32" font-family="Montserrat" fill="#E4E5F0">converter did and why. Then we go to the next level — make it idiomatic, teaching best practices and useful tips along the way.</tspan></text>
-                </g>
-                <g id="Empty">
-                  <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1704" font-size="32" font-family="Montserrat" fill="#E4E5F0">The </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Refactoring to Kotlin</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> codelab starts with basic topics — understand how nullability is declared in Kotlin, what types of equality are defined</tspan><tspan x="40" y="1760" font-size="32" font-family="Montserrat" fill="#E4E5F0">or how to best handle classes whose role is just to hold data. We then continue with how to handle </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">static</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> fields and functions in Kotlin and</tspan><tspan x="40" y="1816" font-size="32" font-family="Montserrat" fill="#E4E5F0">how to apply the Singleton pattern, with the help of one handy keyword: </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">object</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">. We’ll see how Kotlin helps us model our classes better, how it</tspan><tspan x="40" y="1872" font-size="32" font-family="Montserrat" fill="#E4E5F0">differentiates between a property of a class and an action the class can do. Finally, we’ll learn how to execute code only in the context of a specific</tspan><tspan x="40" y="1928" font-size="32" font-family="Montserrat" fill="#E4E5F0">object with the scope functions.</tspan></text>
                 </g>
               </g>
-            </g>
-            <g id="Box">
-            </g>
-            <g id="Box">
-            </g>
-            <g id="Box">
+              <g id="Empty">
+                <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1120" font-size="32" font-family="Montserrat" fill="#E4E5F0">Learn how to get started converting Java Programming Language code to Kotlin, making it more idiomatic and avoid common pitfalls, by</tspan><tspan x="40" y="1176" font-size="32" font-family="Montserrat" fill="#E4E5F0">following our new </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Refactoring to Kotlin</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> codelab, available in English 🇬🇧, </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Chinese</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> 🇨🇳 and </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Brazilian Portuguese</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> 🇧🇷.</tspan></text>
+              </g>
+              <g id="Empty">
+                <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1296" font-size="32" font-family="Montserrat" fill="#E4E5F0">When you first get started writing Kotlin code, you tend to follow Java Programming Language idioms. The </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">automatic converter</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">, part of both</tspan><tspan x="40" y="1352" font-size="32" font-family="Montserrat" fill="#E4E5F0">Android Studio and Intellij IDEA, can do a pretty good job of automatically refactoring your code, but sometimes, it needs a little help. This is</tspan><tspan x="40" y="1408" font-size="32" font-family="Montserrat" fill="#E4E5F0">where our new Refactoring to Kotlin codelab comes in.</tspan></text>
+              </g>
+              <g id="Empty">
+                <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1528" font-size="32" font-family="Montserrat" fill="#E4E5F0">We’ll take two classes (a </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">User</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> and a </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">Repository</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">) in Java Programming Language and convert them to Kotlin, check out what the automatic</tspan><tspan x="40" y="1584" font-size="32" font-family="Montserrat" fill="#E4E5F0">converter did and why. Then we go to the next level — make it idiomatic, teaching best practices and useful tips along the way.</tspan></text>
+              </g>
+              <g id="Empty">
+                <text font-size="32" font-family="Montserrat" letter-spacing="1" fill="#E4E5F0"><tspan x="40" y="1704" font-size="32" font-family="Montserrat" fill="#E4E5F0">The </tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">Refactoring to Kotlin</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> codelab starts with basic topics — understand how nullability is declared in Kotlin, what types of equality are defined</tspan><tspan x="40" y="1760" font-size="32" font-family="Montserrat" fill="#E4E5F0">or how to best handle classes whose role is just to hold data. We then continue with how to handle </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">static</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0"> fields and functions in Kotlin and</tspan><tspan x="40" y="1816" font-size="32" font-family="Montserrat" fill="#E4E5F0">how to apply the Singleton pattern, with the help of one handy keyword: </tspan><tspan font-size="32" font-family="Roboto Mono" fill="#E4E5F0">object</tspan><tspan font-size="32" font-family="Montserrat" fill="#E4E5F0">. We’ll see how Kotlin helps us model our classes better, how it</tspan><tspan x="40" y="1872" font-size="32" font-family="Montserrat" fill="#E4E5F0">differentiates between a property of a class and an action the class can do. Finally, we’ll learn how to execute code only in the context of a specific</tspan><tspan x="40" y="1928" font-size="32" font-family="Montserrat" fill="#E4E5F0">object with the scope functions.</tspan></text>
+              </g>
             </g>
           </g>
         </g>
