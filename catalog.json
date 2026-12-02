@@ -96,14 +96,14 @@
             "role": "checkbox",
             "bounds": {
               "x": 55,
-              "y": 297,
+              "y": 275,
               "width": 259,
               "height": 88
             }
           },
           "bounds": {
             "x": 55,
-            "y": 297,
+            "y": 275,
             "width": 259,
             "height": 88
           }
@@ -116,14 +116,14 @@
             "role": "checkbox",
             "bounds": {
               "x": 336,
-              "y": 297,
+              "y": 275,
               "width": 198,
               "height": 88
             }
           },
           "bounds": {
             "x": 336,
-            "y": 297,
+            "y": 275,
             "width": 198,
             "height": 88
           }
@@ -136,14 +136,14 @@
             "role": "checkbox",
             "bounds": {
               "x": 556,
-              "y": 297,
+              "y": 275,
               "width": 253,
               "height": 88
             }
           },
           "bounds": {
             "x": 556,
-            "y": 297,
+            "y": 275,
             "width": 253,
             "height": 88
           }
@@ -155,15 +155,15 @@
           "detail": {
             "role": "checkbox",
             "bounds": {
-              "x": 33,
-              "y": 462,
+              "x": 407,
+              "y": 440,
               "width": 110,
               "height": 110
             }
           },
           "bounds": {
-            "x": 33,
-            "y": 462,
+            "x": 407,
+            "y": 440,
             "width": 110,
             "height": 110
           }
@@ -175,15 +175,15 @@
           "detail": {
             "role": "checkbox",
             "bounds": {
-              "x": 407,
-              "y": 462,
+              "x": 33,
+              "y": 440,
               "width": 110,
               "height": 110
             }
           },
           "bounds": {
-            "x": 407,
-            "y": 462,
+            "x": 33,
+            "y": 440,
             "width": 110,
             "height": 110
           }
@@ -197,14 +197,14 @@
             "label": "Play",
             "bounds": {
               "x": 88,
-              "y": 1048,
+              "y": 1026,
               "width": 132,
               "height": 132
             }
           },
           "bounds": {
             "x": 88,
-            "y": 1048,
+            "y": 1026,
             "width": 132,
             "height": 132
           }
@@ -217,14 +217,14 @@
             "role": "button",
             "bounds": {
               "x": 737,
-              "y": 1059,
+              "y": 1037,
               "width": 110,
               "height": 110
             }
           },
           "bounds": {
             "x": 737,
-            "y": 1059,
+            "y": 1037,
             "width": 110,
             "height": 110
           }
@@ -237,14 +237,14 @@
             "role": "button",
             "bounds": {
               "x": 869,
-              "y": 1059,
+              "y": 1037,
               "width": 110,
               "height": 110
             }
           },
           "bounds": {
             "x": 869,
-            "y": 1059,
+            "y": 1037,
             "width": 110,
             "height": 110
           }
@@ -294,7 +294,7 @@
         {
           "bounds": {
             "x": 55,
-            "y": 297,
+            "y": 275,
             "width": 259,
             "height": 88
           },
@@ -310,7 +310,7 @@
         {
           "bounds": {
             "x": 336,
-            "y": 297,
+            "y": 275,
             "width": 198,
             "height": 88
           },
@@ -326,7 +326,7 @@
         {
           "bounds": {
             "x": 556,
-            "y": 297,
+            "y": 275,
             "width": 253,
             "height": 88
           },
@@ -342,7 +342,7 @@
         {
           "bounds": {
             "x": 22,
-            "y": 451,
+            "y": 429,
             "width": 1056,
             "height": 352
           },
@@ -356,42 +356,8 @@
         },
         {
           "bounds": {
-            "x": 22,
-            "y": 451,
-            "width": 352,
-            "height": 352
-          },
-          "cornerRadius": 8
-        },
-        {
-          "bounds": {
-            "x": 33,
-            "y": 462,
-            "width": 110,
-            "height": 110
-          },
-          "role": "Checkbox",
-          "cornerRadius": 20
-        },
-        {
-          "bounds": {
-            "x": 66,
-            "y": 657,
-            "width": 308,
-            "height": 102
-          },
-          "label": "Android Developers Backstage",
-          "padding": {
-            "start": 16,
-            "top": 0,
-            "end": 0,
-            "bottom": 16
-          }
-        },
-        {
-          "bounds": {
             "x": 396,
-            "y": 451,
+            "y": 429,
             "width": 352,
             "height": 352
           },
@@ -400,7 +366,7 @@
         {
           "bounds": {
             "x": 407,
-            "y": 462,
+            "y": 440,
             "width": 110,
             "height": 110
           },
@@ -410,7 +376,7 @@
         {
           "bounds": {
             "x": 440,
-            "y": 657,
+            "y": 635,
             "width": 308,
             "height": 102
           },
@@ -424,8 +390,42 @@
         },
         {
           "bounds": {
+            "x": 22,
+            "y": 429,
+            "width": 352,
+            "height": 352
+          },
+          "cornerRadius": 8
+        },
+        {
+          "bounds": {
+            "x": 33,
+            "y": 440,
+            "width": 110,
+            "height": 110
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
+            "x": 66,
+            "y": 635,
+            "width": 308,
+            "height": 102
+          },
+          "label": "Android Developers Backstage",
+          "padding": {
+            "start": 16,
+            "top": 0,
+            "end": 0,
+            "bottom": 16
+          }
+        },
+        {
+          "bounds": {
             "x": 44,
-            "y": 825,
+            "y": 803,
             "width": 990,
             "height": 377
           },
@@ -434,7 +434,7 @@
         {
           "bounds": {
             "x": 88,
-            "y": 853,
+            "y": 831,
             "width": 704,
             "height": 120
           },
@@ -449,7 +449,7 @@
         {
           "bounds": {
             "x": 836,
-            "y": 847,
+            "y": 825,
             "width": 154,
             "height": 154
           },
@@ -458,7 +458,7 @@
         {
           "bounds": {
             "x": 88,
-            "y": 1048,
+            "y": 1026,
             "width": 132,
             "height": 132
           },
@@ -474,7 +474,7 @@
         {
           "bounds": {
             "x": 242,
-            "y": 1094,
+            "y": 1072,
             "width": 462,
             "height": 40
           },
@@ -489,7 +489,7 @@
         {
           "bounds": {
             "x": 737,
-            "y": 1059,
+            "y": 1037,
             "width": 110,
             "height": 110
           },
@@ -499,7 +499,7 @@
         {
           "bounds": {
             "x": 869,
-            "y": 1059,
+            "y": 1037,
             "width": 110,
             "height": 110
           },
@@ -578,7 +578,7 @@
             "x": 44,
             "y": 22,
             "width": 990,
-            "height": 176
+            "height": 154
           },
           "padding": {
             "start": 16,
@@ -590,7 +590,16 @@
         {
           "bounds": {
             "x": 44,
-            "y": 192,
+            "y": 22,
+            "width": 990,
+            "height": 154
+          },
+          "cornerRadius": 28
+        },
+        {
+          "bounds": {
+            "x": 44,
+            "y": 170,
             "width": 990,
             "height": 67
           },
@@ -608,7 +617,7 @@
       "wireframe": "wireframes/home-screen.svg",
       "sourceFile": "src/main/java/com/example/jetcaster/ui/home/Home.kt",
       "sourceModule": ":mobile",
-      "bodyLine": 756,
+      "bodyLine": 751,
       "sourceDirectory": "Jetcaster/mobile",
       "sourceFunction": "PreviewHome"
     },
@@ -1462,7 +1471,7 @@
       "wireframe": "wireframes/podcast-card.svg",
       "sourceFile": "src/main/java/com/example/jetcaster/ui/home/Home.kt",
       "sourceModule": ":mobile",
-      "bodyLine": 784,
+      "bodyLine": 779,
       "sourceDirectory": "Jetcaster/mobile",
       "sourceFunction": "PreviewPodcastCard"
     },
@@ -2163,7 +2172,7 @@
           "path": "images/chrome-home-app-bar/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 210,
+          "height": 189,
           "livePreview": "https://preview.coo.ee/compose-samples-jetcaster/p/chrome-home-app-bar__ideal__default",
           "previewId": "com.example.jetcaster.ui.home.HomeKt.HomeAppBarPreview",
           "density": 2.625
@@ -2176,7 +2185,7 @@
             "x": 42,
             "y": 21,
             "width": 966,
-            "height": 168
+            "height": 147
           },
           "padding": {
             "start": 16,
@@ -2184,6 +2193,15 @@
             "end": 16,
             "bottom": 8
           }
+        },
+        {
+          "bounds": {
+            "x": 63,
+            "y": 21,
+            "width": 945,
+            "height": 147
+          },
+          "cornerRadius": 28
         }
       ],
       "section": "Components",
@@ -2192,7 +2210,7 @@
       "wireframe": "wireframes/chrome-home-app-bar.svg",
       "sourceFile": "src/main/java/com/example/jetcaster/ui/home/Home.kt",
       "sourceModule": ":mobile",
-      "bodyLine": 746,
+      "bodyLine": 741,
       "sourceDirectory": "Jetcaster/mobile",
       "sourceFunction": "HomeAppBarPreview"
     },
@@ -2275,8 +2293,8 @@
     "androidx.compose.material3:material3 (expressive)",
     "androidx.compose.material3.adaptive:adaptive"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:41:51.849Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T02:53:11.282Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Screen"
@@ -2305,7 +2323,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
+    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
     "module": ":mobile"
   }
 }

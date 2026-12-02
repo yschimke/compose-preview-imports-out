@@ -3799,7 +3799,7 @@
                     "composableSlotReceiver": null,
                     "nullable": false,
                     "noArgConstructible": false,
-                    "noArgFactory": null,
+                    "noArgFactory": "androidx.compose.material3.rememberSearchBarState",
                     "scopeDslReceiver": null,
                     "lambdaReturnTypeFqn": null
                 },
@@ -4110,9 +4110,7 @@
             "hasContextReceivers": false,
             "overloadsCollided": false,
             "builder": null,
-            "requiredOptIns": [
-                "androidx.compose.material3.ExperimentalMaterial3Api"
-            ],
+            "requiredOptIns": [],
             "androidxOptIns": [],
             "overloads": [
                 {
@@ -4140,7 +4138,7 @@
                             "composableSlotReceiver": null,
                             "nullable": false,
                             "noArgConstructible": false,
-                            "noArgFactory": null,
+                            "noArgFactory": "androidx.compose.material3.rememberSearchBarState",
                             "scopeDslReceiver": null,
                             "lambdaReturnTypeFqn": null
                         },
@@ -4373,245 +4371,6 @@
                             "composableSlot": false,
                             "composableSlotReceiver": null,
                             "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        }
-                    ]
-                },
-                {
-                    "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/material3/SearchBarState;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/text/input/InputTransformation;Landroidx/compose/foundation/text/input/OutputTransformation;Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/TextFieldColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;III)V",
-                    "parameters": [
-                        {
-                            "name": "textFieldState",
-                            "type": "TextFieldState",
-                            "typeFqn": "androidx.compose.foundation.text.input.TextFieldState",
-                            "hasDefault": false,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": true,
-                            "noArgFactory": "androidx.compose.foundation.text.input.rememberTextFieldState",
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "searchBarState",
-                            "type": "SearchBarState",
-                            "typeFqn": "androidx.compose.material3.SearchBarState",
-                            "hasDefault": false,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "onSearch",
-                            "type": "(String) -> Unit",
-                            "typeFqn": "kotlin.Function1",
-                            "hasDefault": false,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "modifier",
-                            "type": "Modifier",
-                            "typeFqn": "androidx.compose.ui.Modifier",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "enabled",
-                            "type": "Boolean",
-                            "typeFqn": "kotlin.Boolean",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "readOnly",
-                            "type": "Boolean",
-                            "typeFqn": "kotlin.Boolean",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "textStyle",
-                            "type": "TextStyle",
-                            "typeFqn": "androidx.compose.ui.text.TextStyle",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "placeholder",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "leadingIcon",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "trailingIcon",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "prefix",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "suffix",
-                            "type": "(() -> Unit)?",
-                            "typeFqn": "kotlin.Function0",
-                            "hasDefault": true,
-                            "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "inputTransformation",
-                            "type": "InputTransformation?",
-                            "typeFqn": "androidx.compose.foundation.text.input.InputTransformation",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "outputTransformation",
-                            "type": "OutputTransformation?",
-                            "typeFqn": "androidx.compose.foundation.text.input.OutputTransformation",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "scrollState",
-                            "type": "ScrollState",
-                            "typeFqn": "androidx.compose.foundation.ScrollState",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "shape",
-                            "type": "Shape",
-                            "typeFqn": "androidx.compose.ui.graphics.Shape",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "colors",
-                            "type": "TextFieldColors",
-                            "typeFqn": "androidx.compose.material3.TextFieldColors",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "interactionSource",
-                            "type": "MutableInteractionSource?",
-                            "typeFqn": "androidx.compose.foundation.interaction.MutableInteractionSource",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": true,
                             "noArgConstructible": false,
                             "noArgFactory": null,
                             "scopeDslReceiver": null,
@@ -5042,45 +4801,32 @@
                 "callable": "androidx.compose.material3.SearchBar",
                 "name": "SearchBar",
                 "origin": "LIBRARY",
-                "jvmName": "SearchBar-Y92LkZI",
-                "descriptor": "(Lkotlin/jvm/functions/Function2;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/SearchBarColors;FFLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
+                "jvmName": "SearchBar-nbWgWpA",
+                "descriptor": "(Landroidx/compose/material3/SearchBarState;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/SearchBarColors;FFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
                 "receiver": null
             },
             "parameters": [
                 {
+                    "name": "state",
+                    "type": "SearchBarState",
+                    "typeFqn": "androidx.compose.material3.SearchBarState",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": "androidx.compose.material3.rememberSearchBarState",
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
                     "name": "inputField",
                     "type": "() -> Unit",
                     "typeFqn": "kotlin.Function0",
                     "hasDefault": false,
                     "composableSlot": true,
-                    "composableSlotReceiver": null,
-                    "nullable": false,
-                    "noArgConstructible": false,
-                    "noArgFactory": null,
-                    "scopeDslReceiver": null,
-                    "lambdaReturnTypeFqn": "kotlin.Unit"
-                },
-                {
-                    "name": "expanded",
-                    "type": "Boolean",
-                    "typeFqn": "kotlin.Boolean",
-                    "hasDefault": false,
-                    "composableSlot": false,
-                    "composableSlotReceiver": null,
-                    "nullable": false,
-                    "noArgConstructible": false,
-                    "noArgFactory": null,
-                    "scopeDslReceiver": null,
-                    "lambdaReturnTypeFqn": null
-                },
-                {
-                    "name": "onExpandedChange",
-                    "type": "(Boolean) -> Unit",
-                    "typeFqn": "kotlin.Function1",
-                    "hasDefault": false,
-                    "composableSlot": false,
                     "composableSlotReceiver": null,
                     "nullable": false,
                     "noArgConstructible": false,
@@ -5152,32 +4898,6 @@
                     "noArgFactory": null,
                     "scopeDslReceiver": null,
                     "lambdaReturnTypeFqn": null
-                },
-                {
-                    "name": "windowInsets",
-                    "type": "WindowInsets",
-                    "typeFqn": "androidx.compose.foundation.layout.WindowInsets",
-                    "hasDefault": true,
-                    "composableSlot": false,
-                    "composableSlotReceiver": null,
-                    "nullable": false,
-                    "noArgConstructible": false,
-                    "noArgFactory": null,
-                    "scopeDslReceiver": null,
-                    "lambdaReturnTypeFqn": null
-                },
-                {
-                    "name": "content",
-                    "type": "ColumnScope.() -> Unit",
-                    "typeFqn": "kotlin.Function1",
-                    "hasDefault": false,
-                    "composableSlot": true,
-                    "composableSlotReceiver": "androidx.compose.foundation.layout.ColumnScope",
-                    "nullable": false,
-                    "noArgConstructible": false,
-                    "noArgFactory": null,
-                    "scopeDslReceiver": null,
-                    "lambdaReturnTypeFqn": "kotlin.Unit"
                 }
             ],
             "slots": [
@@ -5185,11 +4905,6 @@
                     "name": "inputField",
                     "required": true,
                     "receiverScope": null
-                },
-                {
-                    "name": "content",
-                    "required": true,
-                    "receiverScope": "androidx.compose.foundation.layout.ColumnScope"
                 }
             ],
             "bindings": [
@@ -5225,14 +4940,13 @@
                 }
             ],
             "code": {
-                "call": "SearchBar(inputField = {}, expanded = false, onExpandedChange = {}, content = {})",
+                "call": "SearchBar(state = rememberSearchBarState(), inputField = {})",
                 "imports": [
-                    "androidx.compose.material3.SearchBar"
+                    "androidx.compose.material3.SearchBar",
+                    "androidx.compose.material3.rememberSearchBarState"
                 ],
                 "refusedReason": null,
-                "requiredOptIns": [
-                    "androidx.compose.material3.ExperimentalMaterial3Api"
-                ],
+                "requiredOptIns": [],
                 "androidxOptIns": []
             },
             "signatureKnown": true,
@@ -5241,46 +4955,31 @@
             "hasContextReceivers": false,
             "overloadsCollided": false,
             "builder": null,
-            "requiredOptIns": [
-                "androidx.compose.material3.ExperimentalMaterial3Api"
-            ],
+            "requiredOptIns": [],
             "androidxOptIns": [],
             "overloads": [
                 {
-                    "descriptor": "(Lkotlin/jvm/functions/Function2;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/SearchBarColors;FFLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
+                    "descriptor": "(Landroidx/compose/material3/SearchBarState;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/SearchBarColors;FFLandroidx/compose/runtime/Composer;II)V",
                     "parameters": [
+                        {
+                            "name": "state",
+                            "type": "SearchBarState",
+                            "typeFqn": "androidx.compose.material3.SearchBarState",
+                            "hasDefault": false,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": false,
+                            "noArgConstructible": false,
+                            "noArgFactory": "androidx.compose.material3.rememberSearchBarState",
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
                         {
                             "name": "inputField",
                             "type": "() -> Unit",
                             "typeFqn": "kotlin.Function0",
                             "hasDefault": false,
                             "composableSlot": true,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
-                        },
-                        {
-                            "name": "expanded",
-                            "type": "Boolean",
-                            "typeFqn": "kotlin.Boolean",
-                            "hasDefault": false,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "onExpandedChange",
-                            "type": "(Boolean) -> Unit",
-                            "typeFqn": "kotlin.Function1",
-                            "hasDefault": false,
-                            "composableSlot": false,
                             "composableSlotReceiver": null,
                             "nullable": false,
                             "noArgConstructible": false,
@@ -5352,32 +5051,6 @@
                             "noArgFactory": null,
                             "scopeDslReceiver": null,
                             "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "windowInsets",
-                            "type": "WindowInsets",
-                            "typeFqn": "androidx.compose.foundation.layout.WindowInsets",
-                            "hasDefault": true,
-                            "composableSlot": false,
-                            "composableSlotReceiver": null,
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": null
-                        },
-                        {
-                            "name": "content",
-                            "type": "ColumnScope.() -> Unit",
-                            "typeFqn": "kotlin.Function1",
-                            "hasDefault": false,
-                            "composableSlot": true,
-                            "composableSlotReceiver": "androidx.compose.foundation.layout.ColumnScope",
-                            "nullable": false,
-                            "noArgConstructible": false,
-                            "noArgFactory": null,
-                            "scopeDslReceiver": null,
-                            "lambdaReturnTypeFqn": "kotlin.Unit"
                         }
                     ]
                 }
@@ -6923,8 +6596,8 @@
                 "callable": "androidx.compose.material3.ToggleButton",
                 "name": "ToggleButton",
                 "origin": "LIBRARY",
-                "jvmName": "ToggleButton",
-                "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/ToggleButtonShapes;Landroidx/compose/material3/ToggleButtonColors;Landroidx/compose/material3/ButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
+                "jvmName": "ToggleButton-EwToSPQ",
+                "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;FZLkotlin/jvm/functions/Function2;Landroidx/compose/material3/ToggleButtonShapes;Landroidx/compose/material3/ToggleButtonColors;Landroidx/compose/material3/ToggleButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
                 "receiver": null
@@ -6970,6 +6643,19 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
+                    "name": "buttonSize",
+                    "type": "ToggleButtonSize",
+                    "typeFqn": "androidx.compose.material3.ToggleButtonSize",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
                     "name": "enabled",
                     "type": "Boolean",
                     "typeFqn": "kotlin.Boolean",
@@ -6981,6 +6667,19 @@
                     "noArgFactory": null,
                     "scopeDslReceiver": null,
                     "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "icon",
+                    "type": "(() -> Unit)?",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": true,
+                    "composableSlot": true,
+                    "composableSlotReceiver": null,
+                    "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Unit"
                 },
                 {
                     "name": "shapes",
@@ -7010,8 +6709,8 @@
                 },
                 {
                     "name": "elevation",
-                    "type": "ButtonElevation?",
-                    "typeFqn": "androidx.compose.material3.ButtonElevation",
+                    "type": "ToggleButtonElevation?",
+                    "typeFqn": "androidx.compose.material3.ToggleButtonElevation",
                     "hasDefault": true,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -7076,6 +6775,11 @@
             ],
             "slots": [
                 {
+                    "name": "icon",
+                    "required": false,
+                    "receiverScope": null
+                },
+                {
                     "name": "content",
                     "required": true,
                     "receiverScope": "androidx.compose.foundation.layout.RowScope"
@@ -7112,7 +6816,7 @@
             "androidxOptIns": [],
             "overloads": [
                 {
-                    "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/ToggleButtonShapes;Landroidx/compose/material3/ToggleButtonColors;Landroidx/compose/material3/ButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
+                    "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;FZLkotlin/jvm/functions/Function2;Landroidx/compose/material3/ToggleButtonShapes;Landroidx/compose/material3/ToggleButtonColors;Landroidx/compose/material3/ToggleButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                     "parameters": [
                         {
                             "name": "checked",
@@ -7154,6 +6858,19 @@
                             "lambdaReturnTypeFqn": null
                         },
                         {
+                            "name": "buttonSize",
+                            "type": "ToggleButtonSize",
+                            "typeFqn": "androidx.compose.material3.ToggleButtonSize",
+                            "hasDefault": true,
+                            "composableSlot": false,
+                            "composableSlotReceiver": null,
+                            "nullable": false,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": null
+                        },
+                        {
                             "name": "enabled",
                             "type": "Boolean",
                             "typeFqn": "kotlin.Boolean",
@@ -7165,6 +6882,19 @@
                             "noArgFactory": null,
                             "scopeDslReceiver": null,
                             "lambdaReturnTypeFqn": null
+                        },
+                        {
+                            "name": "icon",
+                            "type": "(() -> Unit)?",
+                            "typeFqn": "kotlin.Function0",
+                            "hasDefault": true,
+                            "composableSlot": true,
+                            "composableSlotReceiver": null,
+                            "nullable": true,
+                            "noArgConstructible": false,
+                            "noArgFactory": null,
+                            "scopeDslReceiver": null,
+                            "lambdaReturnTypeFqn": "kotlin.Unit"
                         },
                         {
                             "name": "shapes",
@@ -7194,8 +6924,8 @@
                         },
                         {
                             "name": "elevation",
-                            "type": "ButtonElevation?",
-                            "typeFqn": "androidx.compose.material3.ButtonElevation",
+                            "type": "ToggleButtonElevation?",
+                            "typeFqn": "androidx.compose.material3.ToggleButtonElevation",
                             "hasDefault": true,
                             "composableSlot": false,
                             "composableSlotReceiver": null,
