@@ -14445,7 +14445,45 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 73,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "DropdownMenuItemPreview"
+      "sourceFunction": "DropdownMenuItemPreview",
+      "parameters": [
+        {
+          "name": "text",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "enabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "interactionSource",
+          "type": "MutableInteractionSource",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "filled-text-field-dark",
@@ -23942,7 +23980,46 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 54,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "MediumTopAppBarPreview"
+      "sourceFunction": "MediumTopAppBarPreview",
+      "parameters": [
+        {
+          "name": "title",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "navigationIcon",
+          "type": "() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "actions",
+          "type": "RowScope.() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "windowInsets",
+          "type": "WindowInsets",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "TopAppBarColors",
+          "hasDefault": true
+        },
+        {
+          "name": "scrollBehavior",
+          "type": "TopAppBarScrollBehavior?",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "modal-bottom-sheet-dark",
@@ -24393,7 +24470,39 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 62,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "NavigationBarPreview"
+      "sourceFunction": "NavigationBarPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "containerColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "tonalElevation",
+          "type": "Dp",
+          "hasDefault": true
+        },
+        {
+          "name": "windowInsets",
+          "type": "WindowInsets",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "RowScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "radio-button",
@@ -28165,7 +28274,46 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 106,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "TopAppBarPreview"
+      "sourceFunction": "TopAppBarPreview",
+      "parameters": [
+        {
+          "name": "title",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "navigationIcon",
+          "type": "() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "actions",
+          "type": "RowScope.() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "windowInsets",
+          "type": "WindowInsets",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "TopAppBarColors",
+          "hasDefault": true
+        },
+        {
+          "name": "scrollBehavior",
+          "type": "TopAppBarScrollBehavior?",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "top-app-bar-str",
@@ -35687,7 +35835,29 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 47,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "PreferenceCategoryPreview"
+      "sourceFunction": "PreferenceCategoryPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "title",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "showTopDivider",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "ColumnScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "preference-checkbox",
@@ -36577,7 +36747,33 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 95,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "PreferencePagePreview"
+      "sourceFunction": "PreferencePagePreview",
+      "parameters": [
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "onBackClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "snackbarHost",
+          "type": "() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "ColumnScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "preference-row",
@@ -40293,7 +40489,7 @@
       "wireframe": "wireframes/clickable-link-text.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/ClickableLinkText.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 177,
+      "bodyLine": 176,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ClickableLinkTextPreview",
       "parameters": [
@@ -41415,7 +41611,33 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 67,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "VisualListItemPreview"
+      "sourceFunction": "VisualListItemPreview",
+      "parameters": [
+        {
+          "name": "message",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
+          "name": "position",
+          "type": "VisualListItemPosition"
+        },
+        {
+          "name": "backgroundColor",
+          "type": "Color"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "icon",
+          "type": "() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "beta-label",
@@ -43838,7 +44060,49 @@
       "sourceModule": ":libraries:designsystem",
       "bodyLine": 91,
       "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "FlowStepPagePreview"
+      "sourceFunction": "FlowStepPagePreview",
+      "parameters": [
+        {
+          "name": "iconStyle",
+          "type": "Style"
+        },
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "isScrollable",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onBackClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "subTitle",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "buttons",
+          "type": "ColumnScope.() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "header-footer-page",
@@ -44992,8 +45256,8 @@
       ]
     }
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T03:09:12.722Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T03:22:30.673Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -45009,7 +45273,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "element-hq/element-x-android",
-    "ref": "bad5a42d71b8557936b1861e59b07ad9a6d12c96",
+    "ref": "b3f6920210cb4827198b01149008ffa63dd515bb",
     "module": ":libraries:designsystem"
   }
 }
