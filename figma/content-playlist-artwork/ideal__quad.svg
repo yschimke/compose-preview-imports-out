@@ -7,22 +7,22 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="210" height="210" rx="15.0" ry="15.0"/></clipPath>
-    <g id="ReusableComposeNode" filter="url(#shadow-3)">
+    <g id="Row" filter="url(#shadow-3)">
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
-            <image href="ideal__quad.figma-raster/477.png" x="0" y="0" width="105" height="105"/>
+        <g id="Column">
+          <g id="Image">
+            <image href="ideal__quad.figma-raster/430.png" x="0" y="0" width="105" height="105"/>
           </g>
-          <g id="ReusableComposeNode">
-            <image href="ideal__quad.figma-raster/478.png" x="0" y="105" width="105" height="105"/>
+          <g id="Image">
+            <image href="ideal__quad.figma-raster/431.png" x="0" y="105" width="105" height="105"/>
           </g>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
-            <image href="ideal__quad.figma-raster/480.png" x="105" y="0" width="105" height="105"/>
+        <g id="Column">
+          <g id="Image">
+            <image href="ideal__quad.figma-raster/433.png" x="105" y="0" width="105" height="105"/>
           </g>
-          <g id="ReusableComposeNode">
-            <image href="ideal__quad.figma-raster/481.png" x="105" y="105" width="105" height="105"/>
+          <g id="Image">
+            <image href="ideal__quad.figma-raster/434.png" x="105" y="105" width="105" height="105"/>
           </g>
         </g>
       </g>

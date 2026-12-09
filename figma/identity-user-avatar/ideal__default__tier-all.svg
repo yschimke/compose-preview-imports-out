@@ -7,7 +7,7 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Box">
         <g id="Box">
           <rect x="18" y="18" width="273" height="273" rx="136.5" ry="136.5" fill="url(#gf-0)"/>
@@ -19,7 +19,7 @@
           </g>
         </g>
         <g id="UtilsKt">
-          <image href="ideal__default__tier-all.figma-raster/106.png" x="18" y="18" width="273" height="273"/>
+          <image href="ideal__default__tier-all.figma-raster/29.png" x="18" y="18" width="273" height="273"/>
         </g>
       </g>
       <g id="Spacer">

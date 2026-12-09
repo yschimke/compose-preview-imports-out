@@ -7,57 +7,57 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1050" height="378" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+      <g id="Column">
+        <g id="Row">
           <clipPath id="clip-0"><rect x="42" y="21" width="147" height="147" rx="10.5" ry="10.5"/></clipPath>
           <g id="Box" filter="url(#shadow-5)">
             <g clip-path="url(#clip-0)">
               <g id="ImageKt">
-                <image href="ideal__default.figma-raster/303.png" x="42" y="21" width="147" height="147"/>
+                <image href="ideal__default.figma-raster/252.png" x="42" y="21" width="147" height="147"/>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="BasicText">
               <text x="231" y="82.36" font-size="42" font-family="Roboto, sans-serif" font-weight="400" letter-spacing="1.31" fill="#292B2E">Podcast Title</text>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="BasicText">
               <text x="231" y="135.92" font-size="36.75" font-family="Roboto, sans-serif" font-weight="400" fill="#8F97A4">Podcast Author</text>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <g transform="translate(924 63) scale(2.62 2.62)">
               <path d="M9 16.17 L4.83 12 l-1.42 1.41 L9 19 L21 7 l-1.41 -1.41 Z" fill="#78D549"/>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Row">
           <clipPath id="clip-1"><rect x="42" y="210" width="147" height="147" rx="10.5" ry="10.5"/></clipPath>
           <g id="Box" filter="url(#shadow-5)">
             <g clip-path="url(#clip-1)">
               <g id="ImageKt">
-                <image href="ideal__default.figma-raster/307.png" x="42" y="210" width="147" height="147"/>
+                <image href="ideal__default.figma-raster/256.png" x="42" y="210" width="147" height="147"/>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="BasicText">
               <text x="231" y="271.36" font-size="42" font-family="Roboto, sans-serif" font-weight="400" letter-spacing="1.31" fill="#292B2E">Podcast Title</text>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="BasicText">
               <text x="231" y="324.92" font-size="36.75" font-family="Roboto, sans-serif" font-weight="400" fill="#8F97A4">Podcast Author</text>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <g transform="translate(924 252) scale(2.62 2.62)">
               <path d="M19 13 h-6 v6 h-2 v-6 H5 v-2 h6 V5 h2 v6 h6 v2 Z" fill="#B8C3C9"/>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
         </g>
       </g>
