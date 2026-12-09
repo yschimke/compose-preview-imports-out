@@ -613,32 +613,7 @@
       "sourceModule": ":app",
       "bodyLine": 928,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "ConversationPreview",
-      "parameters": [
-        {
-          "name": "uiState",
-          "type": "ConversationUiState"
-        },
-        {
-          "name": "navigateToProfile",
-          "type": "(String) -> Unit"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "onNavIconPressed",
-          "type": "() -> Unit",
-          "hasDefault": true
-        },
-        {
-          "name": "onMessageLikeToggled",
-          "type": "(String) -> Unit",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "ConversationPreview"
     },
     {
       "componentId": "Profile/Screen",
@@ -772,13 +747,7 @@
       "sourceModule": ":app",
       "bodyLine": 27,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "ProfilePreview340",
-      "parameters": [
-        {
-          "name": "userData",
-          "type": "ProfileScreenState"
-        }
-      ]
+      "sourceFunction": "ProfilePreview340"
     },
     {
       "componentId": "Conversation/Day header",
@@ -1255,27 +1224,7 @@
       "sourceModule": ":app",
       "bodyLine": 258,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "ProfileFabPreview",
-      "parameters": [
-        {
-          "name": "extended",
-          "type": "Boolean"
-        },
-        {
-          "name": "userIsMe",
-          "type": "Boolean"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "onFabClicked",
-          "type": "() -> Unit",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "ProfileFabPreview"
     },
     {
       "componentId": "Chrome/App bar",
@@ -1344,41 +1293,7 @@
       "sourceModule": ":app",
       "bodyLine": 73,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "JetchatAppBarPreview",
-      "parameters": [
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "scrollBehavior",
-          "type": "TopAppBarScrollBehavior?",
-          "hasDefault": true
-        },
-        {
-          "name": "onNavIconPressed",
-          "type": "() -> Unit",
-          "hasDefault": true
-        },
-        {
-          "name": "title",
-          "type": "() -> Unit",
-          "composableSlot": true
-        },
-        {
-          "name": "actions",
-          "type": "RowScope.() -> Unit",
-          "hasDefault": true,
-          "composableSlot": true
-        },
-        {
-          "name": "navigationIcon",
-          "type": "() -> Unit",
-          "hasDefault": true,
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "JetchatAppBarPreview"
     },
     {
       "componentId": "Chrome/Drawer",
@@ -1565,17 +1480,7 @@
       "sourceModule": ":app",
       "bodyLine": 219,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "DrawerPreview",
-      "parameters": [
-        {
-          "name": "selectedKey",
-          "type": "NavKey"
-        },
-        {
-          "name": "onNavigate",
-          "type": "(NavKey) -> Unit"
-        }
-      ]
+      "sourceFunction": "DrawerPreview"
     },
     {
       "componentId": "Chrome/Channel bar",
@@ -1720,39 +1625,14 @@
       "sourceModule": ":app",
       "bodyLine": 939,
       "sourceDirectory": "Jetchat/app",
-      "sourceFunction": "ChannelBarPrev",
-      "parameters": [
-        {
-          "name": "channelName",
-          "type": "String"
-        },
-        {
-          "name": "channelMembers",
-          "type": "Int"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "scrollBehavior",
-          "type": "TopAppBarScrollBehavior?",
-          "hasDefault": true
-        },
-        {
-          "name": "onNavIconPressed",
-          "type": "() -> Unit",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "ChannelBarPrev"
     }
   ],
   "library": [
     "androidx.compose.material3:material3"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:47:24.396Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T02:45:05.397Z",
   "display": {
     "surface": "light",
     "hero": "Conversation/Screen"
@@ -1788,7 +1668,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
+    "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":app"
   }
 }

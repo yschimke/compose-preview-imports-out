@@ -3,76 +3,76 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="1680" height="945"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1680" height="945" fill="#FAF8FE"/>
       <g clip-path="url(#clip-0)">
         <clipPath id="clip-1"><rect x="0" y="0" width="1680" height="945"/></clipPath>
-        <g id="ReusableComposeNode">
+        <g id="Column">
             <rect x="0" y="0" width="1680" height="945" fill="#EDEDF6"/>
           <g clip-path="url(#clip-1)">
-            <g id="ReusableComposeNode">
+            <g id="Image">
               <image href="ideal__me-landscape__medium.figma-raster/10.png" x="0" y="0" width="1680" height="1615"/>
             </g>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="BasicText">
                   <text x="42" y="1796.77" font-size="189" font-family="Montserrat" font-weight="600" fill="#30323A">Ali Conors</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#5D5F68"><tspan x="42" y="1867" textLength="552" lengthAdjust="spacing">Senior Android Dev at Yearin</tspan><tspan x="42" y="1930" textLength="473" lengthAdjust="spacing">Google Developer Expert</tspan></text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="Spacer">
                   <g transform="translate(42 1983) scale(1 1)">
                     <path d="M0,1.31 L1596,1.31" fill="none" stroke="#B0B1BC" stroke-width="2.62"/>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2051.86" font-size="31.5" font-family="Karla" font-weight="700" letter-spacing="1.05" fill="#5D5F68">Display name</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2118.98" font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#30323A">aliconors</text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="Spacer">
                   <g transform="translate(42 2154) scale(1 1)">
                     <path d="M0,1.31 L1596,1.31" fill="none" stroke="#B0B1BC" stroke-width="2.62"/>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2222.86" font-size="31.5" font-family="Karla" font-weight="700" letter-spacing="1.05" fill="#5D5F68">Status</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2289.98" font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#30323A">Online</text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="Spacer">
                   <g transform="translate(42 2325) scale(1 1)">
                     <path d="M0,1.31 L1596,1.31" fill="none" stroke="#B0B1BC" stroke-width="2.62"/>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2393.86" font-size="31.5" font-family="Karla" font-weight="700" letter-spacing="1.05" fill="#5D5F68">Twitter</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2460.98" font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#4C5E8B">twitter.com/aliconors</text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Column">
+                <g id="Spacer">
                   <g transform="translate(42 2496) scale(1 1)">
                     <path d="M0,1.31 L1596,1.31" fill="none" stroke="#B0B1BC" stroke-width="2.62"/>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2564.86" font-size="31.5" font-family="Karla" font-weight="700" letter-spacing="1.05" fill="#5D5F68">Timezone</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="42" y="2631.99" font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#30323A">In your timezone</text>
                 </g>
               </g>
