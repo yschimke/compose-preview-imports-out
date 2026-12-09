@@ -1208,7 +1208,7 @@
       "wireframe": "wireframes/text-field.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/field/BitwardenTextField.kt",
       "sourceModule": ":ui",
-      "bodyLine": 419,
+      "bodyLine": 417,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenTextField_preview",
       "parameters": [
@@ -2047,6 +2047,15 @@
             "height": 53
           },
           "cornerRadius": 10.1
+        },
+        {
+          "bounds": {
+            "x": 646,
+            "y": 80,
+            "width": 53,
+            "height": 53
+          },
+          "cornerRadius": 10.1
         }
       ],
       "group": "Fields",
@@ -2054,7 +2063,7 @@
       "wireframe": "wireframes/slider.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/slider/BitwardenSlider.kt",
       "sourceModule": ":ui",
-      "bodyLine": 178,
+      "bodyLine": 180,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenSlider_preview",
       "parameters": [
@@ -4470,7 +4479,7 @@
       "wireframe": "wireframes/top-app-bar.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenTopAppBar.kt",
       "sourceModule": ":ui",
-      "bodyLine": 284,
+      "bodyLine": 277,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenTopAppBar_preview",
       "parameters": [
@@ -4584,7 +4593,7 @@
       "wireframe": "wireframes/top-app-bar-overflow.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenTopAppBar.kt",
       "sourceModule": ":ui",
-      "bodyLine": 304,
+      "bodyLine": 296,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenTopAppBarOverflow_preview",
       "parameters": [
@@ -4662,7 +4671,7 @@
           "bounds": {
             "x": 43,
             "y": 148,
-            "width": 1006,
+            "width": 985,
             "height": 148
           },
           "padding": {
@@ -4678,7 +4687,7 @@
       "wireframe": "wireframes/top-app-bar-overflow-cutoff.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenTopAppBar.kt",
       "sourceModule": ":ui",
-      "bodyLine": 324,
+      "bodyLine": 315,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenTopAppBarOverflowCutoff_preview",
       "parameters": [
@@ -4758,7 +4767,7 @@
       "wireframe": "wireframes/medium-top-app-bar.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenMediumTopAppBar.kt",
       "sourceModule": ":ui",
-      "bodyLine": 108,
+      "bodyLine": 105,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenMediumTopAppBar_preview",
       "parameters": [
@@ -5171,7 +5180,7 @@
       "wireframe": "wireframes/account-switcher.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/account/BitwardenAccountSwitcher.kt",
       "sourceModule": ":ui",
-      "bodyLine": 461,
+      "bodyLine": 459,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenAccountSwitcher_preview",
       "parameters": [
@@ -6654,7 +6663,7 @@
       "wireframe": "wireframes/date-picker-dialog.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dialog/BitwardenDatePickerDialog.kt",
       "sourceModule": ":ui",
-      "bodyLine": 191,
+      "bodyLine": 189,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenDatePickerDialog_preview",
       "parameters": [
@@ -7393,8 +7402,8 @@
       "sourceFunction": "BitwardenTypography_preview"
     }
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:33:43.514Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T02:33:10.538Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -7410,7 +7419,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "bitwarden/android",
-    "ref": "77717c9c8a46b6ea10355d2af50f6bd98bbee248",
+    "ref": "f4123077364d71608e7e72e9a81c66a3a3f561bf",
     "module": ":ui"
   }
 }

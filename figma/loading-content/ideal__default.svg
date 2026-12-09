@@ -3,10 +3,10 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="1050" height="2100"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1050" height="2100" fill="#F3F6F9"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
+        <g id="SubcomposeLayout">
           <g id="Box">
             <g id="Column">
               <g id="Empty">
@@ -15,7 +15,7 @@
               <g id="Spacer">
               </g>
               <g id="Spacer">
-                <image href="ideal__default.figma-raster/29.png" x="462" y="1035" width="126" height="126"/>
+                <image href="ideal__default.figma-raster/59.png" x="462" y="1035" width="126" height="126"/>
               </g>
               <g id="Spacer">
               </g>
@@ -25,8 +25,6 @@
               <g id="Spacer">
               </g>
             </g>
-          </g>
-          <g id="Box">
           </g>
           <g id="Box">
           </g>

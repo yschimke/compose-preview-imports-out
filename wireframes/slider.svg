@@ -54,7 +54,10 @@
     <rect x="646" y="80" width="53" height="53" fill="none" fill-opacity="0" stroke="#3B72A8" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <path d="M672.5,80 H672.5 A26.5,26.5 0 0 1 699,106.5 V106.5 A26.5,26.5 0 0 1 672.5,133 H672.5 A26.5,26.5 0 0 1 646,106.5 V106.5 A26.5,26.5 0 0 1 672.5,80 Z" fill="#175DDC" fill-opacity="1" stroke="#A85B6B" stroke-width="1.5" stroke-opacity="1"/>
-    <text x="649" y="92" font-family="system-ui, sans-serif" font-size="9" fill="#A85B6B">#FF175DDC</text>
+    <path d="M672.5,80 H672.5 A26.5,26.5 0 0 1 699,106.5 V106.5 A26.5,26.5 0 0 1 672.5,133 H672.5 A26.5,26.5 0 0 1 646,106.5 V106.5 A26.5,26.5 0 0 1 672.5,80 Z" fill="none" fill-opacity="0" stroke="#A85B6B" stroke-width="1.5" stroke-opacity="1"/>
+  </g>
+  <g>
+    <path d="M672.5,80 H672.5 A26.5,26.5 0 0 1 699,106.5 V106.5 A26.5,26.5 0 0 1 672.5,133 H672.5 A26.5,26.5 0 0 1 646,106.5 V106.5 A26.5,26.5 0 0 1 672.5,80 Z" fill="#175DDC" fill-opacity="1" stroke="#4F8A4A" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="649" y="92" font-family="system-ui, sans-serif" font-size="9" fill="#4F8A4A">#FF175DDC</text>
   </g>
 </svg>
