@@ -893,39 +893,7 @@
       "sourceModule": ":app",
       "bodyLine": 408,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PreviewPostDrawer",
-      "parameters": [
-        {
-          "name": "post",
-          "type": "Post"
-        },
-        {
-          "name": "isExpandedScreen",
-          "type": "Boolean"
-        },
-        {
-          "name": "onBack",
-          "type": "() -> Unit"
-        },
-        {
-          "name": "isFavorite",
-          "type": "Boolean"
-        },
-        {
-          "name": "onToggleFavorite",
-          "type": "() -> Unit"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "lazyListState",
-          "type": "LazyListState",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "PreviewPostDrawer"
     },
     {
       "componentId": "Screens/Interests",
@@ -1682,33 +1650,7 @@
       "sourceModule": ":app",
       "bodyLine": 553,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PreviewInterestsScreenDrawer",
-      "parameters": [
-        {
-          "name": "tabContent",
-          "type": "List<TabContent>"
-        },
-        {
-          "name": "currentSection",
-          "type": "Sections"
-        },
-        {
-          "name": "isExpandedScreen",
-          "type": "Boolean"
-        },
-        {
-          "name": "onTabChange",
-          "type": "(Sections) -> Unit"
-        },
-        {
-          "name": "openDrawer",
-          "type": "() -> Unit"
-        },
-        {
-          "name": "snackbarHostState",
-          "type": "SnackbarHostState"
-        }
-      ]
+      "sourceFunction": "PreviewInterestsScreenDrawer"
     },
     {
       "componentId": "Reader/Article body",
@@ -1831,28 +1773,7 @@
       "sourceModule": ":app",
       "bodyLine": 335,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PreviewPost",
-      "parameters": [
-        {
-          "name": "post",
-          "type": "Post"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "contentPadding",
-          "type": "PaddingValues",
-          "hasDefault": true
-        },
-        {
-          "name": "state",
-          "type": "LazyListState",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "PreviewPost"
     },
     {
       "componentId": "Navigation/Drawer",
@@ -1977,34 +1898,7 @@
       "sourceModule": ":app",
       "bodyLine": 100,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PreviewAppDrawer",
-      "parameters": [
-        {
-          "name": "drawerState",
-          "type": "DrawerState"
-        },
-        {
-          "name": "currentTopLevelKey",
-          "type": "NavKey"
-        },
-        {
-          "name": "navigate",
-          "type": "(NavKey) -> Unit"
-        },
-        {
-          "name": "navigationItems",
-          "type": "List<NavigationItem>"
-        },
-        {
-          "name": "closeDrawer",
-          "type": "() -> Unit"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "PreviewAppDrawer"
     },
     {
       "componentId": "Navigation/Rail",
@@ -2130,26 +2024,7 @@
       "sourceModule": ":app",
       "bodyLine": 84,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PreviewAppNavRail",
-      "parameters": [
-        {
-          "name": "currentTopLevelKey",
-          "type": "NavKey"
-        },
-        {
-          "name": "navigate",
-          "type": "(NavKey) -> Unit"
-        },
-        {
-          "name": "navigationItems",
-          "type": "List<NavigationItem>"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "PreviewAppNavRail"
     },
     {
       "componentId": "PostCard/Top",
@@ -2299,18 +2174,7 @@
       "sourceModule": ":app",
       "bodyLine": 93,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "PostCardTopPreview",
-      "parameters": [
-        {
-          "name": "post",
-          "type": "Post"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "PostCardTopPreview"
     },
     {
       "componentId": "PostCard/Simple",
@@ -2381,25 +2245,7 @@
       "sourceModule": ":app",
       "bodyLine": 217,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "SimplePostPreview",
-      "parameters": [
-        {
-          "name": "post",
-          "type": "Post"
-        },
-        {
-          "name": "navigateToPost",
-          "type": "(String) -> Unit"
-        },
-        {
-          "name": "isFavorite",
-          "type": "Boolean"
-        },
-        {
-          "name": "onToggleFavorite",
-          "type": "() -> Unit"
-        }
-      ]
+      "sourceFunction": "SimplePostPreview"
     },
     {
       "componentId": "PostCard/History",
@@ -2472,17 +2318,7 @@
       "sourceModule": ":app",
       "bodyLine": 227,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "HistoryPostPreview",
-      "parameters": [
-        {
-          "name": "post",
-          "type": "Post"
-        },
-        {
-          "name": "navigateToPost",
-          "type": "(String) -> Unit"
-        }
-      ]
+      "sourceFunction": "HistoryPostPreview"
     },
     {
       "componentId": "PostCard/Popular",
@@ -2627,22 +2463,7 @@
       "sourceModule": ":app",
       "bodyLine": 196,
       "sourceDirectory": "JetNews/app",
-      "sourceFunction": "BookmarkButtonPreview",
-      "parameters": [
-        {
-          "name": "isBookmarked",
-          "type": "Boolean"
-        },
-        {
-          "name": "onClick",
-          "type": "() -> Unit"
-        },
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        }
-      ]
+      "sourceFunction": "BookmarkButtonPreview"
     },
     {
       "componentId": "Interests/Topics tab",
@@ -4278,8 +4099,8 @@
   "library": [
     "androidx.compose.material3:material3"
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T03:00:47.490Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T02:49:13.099Z",
   "display": {
     "surface": "light",
     "hero": "Screens/Home feed"
@@ -4315,7 +4136,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
+    "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":app"
   }
 }
