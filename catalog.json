@@ -27589,7 +27589,7 @@
           "variant": "ideal",
           "path": "images/health-composables-activedurationtextcustomseparatorpreview/ideal__default.png",
           "state": "default",
-          "width": 222,
+          "width": 150,
           "height": 33,
           "livePreview": "https://preview.coo.ee/horologist/p/health-composables-activedurationtextcustomseparatorpreview__ideal__default",
           "previewId": "module_3a6865616c74683a636f6d706f7361626c6573__module_6865616c74683a636f6d706f7361626c6573__com.google.android.horologist.health.composables.ActiveDurationTextKt.ActiveDurationTextCustomSeparatorPreview",
@@ -27608,7 +27608,7 @@
       "wireframe": "wireframes/health-composables-activedurationtextcustomseparatorpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/health/composables/ActiveDurationText.kt",
       "sourceModule": ":health:composables",
-      "bodyLine": 201,
+      "bodyLine": 233,
       "sourceDirectory": "health/composables",
       "sourceFunction": "ActiveDurationTextCustomSeparatorPreview",
       "parameters": [
@@ -27619,6 +27619,10 @@
         {
           "name": "state",
           "type": "ExerciseState"
+        },
+        {
+          "name": "currentTimeMillis",
+          "type": "() -> Long"
         },
         {
           "name": "content",
@@ -51070,13 +51074,1589 @@
           "hasDefault": true
         }
       ]
+    },
+    {
+      "componentId": "sample/LottieCc0ColorEasePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0coloreasepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0coloreasepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0ColorEasePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0coloreasepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 32,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0ColorEasePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieCc0GradientAlphaPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0gradientalphapreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0gradientalphapreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0GradientAlphaPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0gradientalphapreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 53,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0GradientAlphaPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieCc0MultidimensionalPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0multidimensionalpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0multidimensionalpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0MultidimensionalPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0multidimensionalpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 74,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0MultidimensionalPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieCc0PositionHoldPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0positionholdpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0positionholdpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0PositionHoldPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0positionholdpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 95,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0PositionHoldPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieCc0PositionPathPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0positionpathpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0positionpathpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0PositionPathPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0positionpathpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 117,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0PositionPathPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieCc0PrecompStretchPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiecc0precompstretchpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 420,
+          "height": 420,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiecc0precompstretchpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.Cc0LottiePreviewsKt.LottieCc0PrecompStretchPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiecc0precompstretchpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/Cc0LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 138,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieCc0PrecompStretchPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieGeometryPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiegeometrypreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiegeometrypreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieGeometryPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiegeometrypreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 31,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieGeometryPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieTintGeometryPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottietintgeometrypreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottietintgeometrypreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieTintGeometryPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottietintgeometrypreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 48,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieTintGeometryPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottiePlayPausePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottieplaypausepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottieplaypausepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottiePlayPausePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottieplaypausepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 71,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottiePlayPausePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottiePlayPausePauseStatePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottieplaypausepausestatepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottieplaypausepausestatepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottiePlayPausePauseStatePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottieplaypausepausestatepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 77,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottiePlayPausePauseStatePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieM3PlayPausePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiem3playpausepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiem3playpausepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieM3PlayPausePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiem3playpausepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 95,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieM3PlayPausePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieNextPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottienextpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottienextpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieNextPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottienextpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 116,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieNextPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottiePositionStaticPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiepositionstaticpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiepositionstaticpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottiePositionStaticPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiepositionstaticpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 133,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottiePositionStaticPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottiePositionAnimatedPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiepositionanimatedpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiepositionanimatedpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottiePositionAnimatedPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiepositionanimatedpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 150,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottiePositionAnimatedPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieParentChainPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottieparentchainpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottieparentchainpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieParentChainPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottieparentchainpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 171,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieParentChainPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieGrandparentPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiegrandparentpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiegrandparentpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieGrandparentPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiegrandparentpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 188,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieGrandparentPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieM3NextPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiem3nextpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiem3nextpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieM3NextPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4294967295
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiem3nextpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 205,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieM3NextPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieMuteToUnmutePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiemutetounmutepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiemutetounmutepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieMuteToUnmutePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiemutetounmutepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 222,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieMuteToUnmutePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottiePolyStarPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottiepolystarpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottiepolystarpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottiePolyStarPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottiepolystarpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 243,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottiePolyStarPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieRectangleEllipsePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottierectangleellipsepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 263,
+          "height": 263,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottierectangleellipsepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieRectangleEllipsePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottierectangleellipsepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 260,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieRectangleEllipsePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieUnmuteToMutePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottieunmutetomutepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottieunmutetomutepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieUnmuteToMutePreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottieunmutetomutepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 281,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieUnmuteToMutePreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieVolumeDownPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottievolumedownpreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottievolumedownpreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieVolumeDownPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottievolumedownpreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 302,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieVolumeDownPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/LottieVolumeUpPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-lottievolumeuppreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 168,
+          "height": 168,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-lottievolumeuppreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.lottie.LottiePreviewsKt.LottieVolumeUpPreview",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "section": ":sample",
+      "group": "Previews",
+      "wireframe": "wireframes/sample-lottievolumeuppreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/lottie/LottiePreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 319,
+      "sourceDirectory": "sample",
+      "sourceFunction": "LottieVolumeUpPreview",
+      "parameters": [
+        {
+          "name": "animationResId",
+          "type": "Int"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "slotMap",
+          "type": "SlotMap",
+          "hasDefault": true
+        },
+        {
+          "name": "clock",
+          "type": "RemoteClock",
+          "hasDefault": true
+        },
+        {
+          "name": "progress",
+          "type": "Float?",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/StepsCounterInitial3238Preview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-stepscounterinitial3238preview/ideal__default__compact.png",
+          "state": "default",
+          "width": 609,
+          "height": 252,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-stepscounterinitial3238preview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.composables.RemoteAnimatedCounterPreviewsKt.StepsCounterInitial3238Preview_Step_1_-_Initial_3_238",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-stepscounterinitial3238preview__ideal__default__compact.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 21,
+            "y": 19,
+            "width": 567,
+            "height": 215
+          },
+          "padding": {
+            "start": 12,
+            "top": 8,
+            "end": 12,
+            "bottom": 8
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "1-Keyframes",
+      "caption": "Step 1 - Initial 3,238",
+      "wireframe": "wireframes/sample-stepscounterinitial3238preview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/composables/RemoteAnimatedCounterPreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 100,
+      "sourceDirectory": "sample",
+      "sourceFunction": "StepsCounterInitial3238Preview",
+      "parameters": [
+        {
+          "name": "widthDp",
+          "type": "Int"
+        },
+        {
+          "name": "heightDp",
+          "type": "Int"
+        },
+        {
+          "name": "staticTimeSec",
+          "type": "Float?",
+          "hasDefault": true
+        },
+        {
+          "name": "cycleDurationMs",
+          "type": "Int",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/StepsCounter4238Preview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-stepscounter4238preview/ideal__default__compact.png",
+          "state": "default",
+          "width": 609,
+          "height": 252,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-stepscounter4238preview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.composables.RemoteAnimatedCounterPreviewsKt.StepsCounter4238Preview_Step_2_-_After__1000__4_238_",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-stepscounter4238preview__ideal__default__compact.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 21,
+            "y": 19,
+            "width": 567,
+            "height": 215
+          },
+          "padding": {
+            "start": 12,
+            "top": 8,
+            "end": 12,
+            "bottom": 8
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "1-Keyframes",
+      "caption": "Step 2 - After +1000 (4,238)",
+      "wireframe": "wireframes/sample-stepscounter4238preview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/composables/RemoteAnimatedCounterPreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 125,
+      "sourceDirectory": "sample",
+      "sourceFunction": "StepsCounter4238Preview",
+      "parameters": [
+        {
+          "name": "widthDp",
+          "type": "Int"
+        },
+        {
+          "name": "heightDp",
+          "type": "Int"
+        },
+        {
+          "name": "staticTimeSec",
+          "type": "Float?",
+          "hasDefault": true
+        },
+        {
+          "name": "cycleDurationMs",
+          "type": "Int",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/StepsCounterMidRollWavePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-stepscountermidrollwavepreview/ideal__default__compact.png",
+          "state": "default",
+          "width": 609,
+          "height": 252,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-stepscountermidrollwavepreview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.composables.RemoteAnimatedCounterPreviewsKt.StepsCounterMidRollWavePreview_Step_3_-_Mid-Roll_Wave__4_238_to_6_450_",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-stepscountermidrollwavepreview__ideal__default__compact.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 21,
+            "y": 19,
+            "width": 567,
+            "height": 215
+          },
+          "padding": {
+            "start": 12,
+            "top": 8,
+            "end": 12,
+            "bottom": 8
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "1-Keyframes",
+      "caption": "Step 3 - Mid-Roll Wave (4,238 to 6,450)",
+      "wireframe": "wireframes/sample-stepscountermidrollwavepreview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/composables/RemoteAnimatedCounterPreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 150,
+      "sourceDirectory": "sample",
+      "sourceFunction": "StepsCounterMidRollWavePreview",
+      "parameters": [
+        {
+          "name": "widthDp",
+          "type": "Int"
+        },
+        {
+          "name": "heightDp",
+          "type": "Int"
+        },
+        {
+          "name": "staticTimeSec",
+          "type": "Float?",
+          "hasDefault": true
+        },
+        {
+          "name": "cycleDurationMs",
+          "type": "Int",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
+    },
+    {
+      "componentId": "sample/StepsCounterSettled6450Preview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-stepscountersettled6450preview/ideal__default__compact.png",
+          "state": "default",
+          "width": 609,
+          "height": 252,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-stepscountersettled6450preview__ideal__default__compact",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.remotecompose.composables.RemoteAnimatedCounterPreviewsKt.StepsCounterSettled6450Preview_Step_4_-_Settled__6_450_",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080
+          },
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-stepscountersettled6450preview__ideal__default__compact.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 21,
+            "y": 19,
+            "width": 567,
+            "height": 215
+          },
+          "padding": {
+            "start": 12,
+            "top": 8,
+            "end": 12,
+            "bottom": 8
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "1-Keyframes",
+      "caption": "Step 4 - Settled (6,450)",
+      "wireframe": "wireframes/sample-stepscountersettled6450preview.svg",
+      "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/composables/RemoteAnimatedCounterPreviews.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 175,
+      "sourceDirectory": "sample",
+      "sourceFunction": "StepsCounterSettled6450Preview",
+      "parameters": [
+        {
+          "name": "widthDp",
+          "type": "Int"
+        },
+        {
+          "name": "heightDp",
+          "type": "Int"
+        },
+        {
+          "name": "staticTimeSec",
+          "type": "Float?",
+          "hasDefault": true
+        },
+        {
+          "name": "cycleDurationMs",
+          "type": "Int",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     }
   ],
   "library": [
     "com.google.android.horologist"
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T03:58:33.837Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T03:33:34.200Z",
   "display": {
     "hero": "PlayerScreenPreviewUamp",
     "surface": "dark"
@@ -51089,7 +52669,7 @@
       "phase": "render",
       "errorClass": "java.lang.reflect.InvocationTargetException",
       "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0$1(RobolectricRenderTest.kt:1886)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2860)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0(RobolectricRenderTest.kt:1876)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$1(RobolectricRenderTest.kt:1899)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$2(RobolectricRenderTest.kt:1906)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$3(RobolectricRenderTest.kt:1916)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$4(RobolectricRenderTest.kt:1923)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$5(RobolectricRenderTest.kt:1935)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$6(RobolectricRenderTest.kt:1959)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$7(RobolectricRenderTest.kt:1966)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$8(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0(RobolectricRenderTest.kt:1870)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1(RobolectricRenderTest.kt:1869)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$0(RobolectricRenderTest.kt:1862)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17(RobolectricRenderTest.kt:1865)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1850)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2723)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151839 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:77)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetSquirclePreview(MediaCollectionsWidgetPreviews.kt:89)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
+      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetSquirclePreview(MediaCollectionsWidgetPreviews.kt:89)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
       "topAppFrame": {
         "file": "KeyboardDataProduct.kt",
         "line": 148,
@@ -51106,7 +52686,7 @@
       "phase": "render",
       "errorClass": "java.lang.reflect.InvocationTargetException",
       "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0$1(RobolectricRenderTest.kt:1886)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2860)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0(RobolectricRenderTest.kt:1876)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$1(RobolectricRenderTest.kt:1899)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$2(RobolectricRenderTest.kt:1906)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$3(RobolectricRenderTest.kt:1916)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$4(RobolectricRenderTest.kt:1923)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$5(RobolectricRenderTest.kt:1935)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$6(RobolectricRenderTest.kt:1959)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$7(RobolectricRenderTest.kt:1966)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$8(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0(RobolectricRenderTest.kt:1870)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1(RobolectricRenderTest.kt:1869)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$0(RobolectricRenderTest.kt:1862)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17(RobolectricRenderTest.kt:1865)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1850)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2723)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151839 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:77)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRoundPreview(MediaCollectionsWidgetPreviews.kt:95)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
+      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRoundPreview(MediaCollectionsWidgetPreviews.kt:95)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
       "topAppFrame": {
         "file": "KeyboardDataProduct.kt",
         "line": 148,
@@ -51123,7 +52703,7 @@
       "phase": "render",
       "errorClass": "java.lang.reflect.InvocationTargetException",
       "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0$1(RobolectricRenderTest.kt:1886)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2860)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0$0(RobolectricRenderTest.kt:1876)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$1(RobolectricRenderTest.kt:1899)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$2(RobolectricRenderTest.kt:1906)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$3(RobolectricRenderTest.kt:1916)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$4(RobolectricRenderTest.kt:1923)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$5(RobolectricRenderTest.kt:1935)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$6(RobolectricRenderTest.kt:1959)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$7(RobolectricRenderTest.kt:1966)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0$8(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0$0(RobolectricRenderTest.kt:1969)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1$0(RobolectricRenderTest.kt:1870)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$1(RobolectricRenderTest.kt:1869)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17$0(RobolectricRenderTest.kt:1862)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$17(RobolectricRenderTest.kt:1865)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1850)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2723)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151839 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:77)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRectangularPreview(MediaCollectionsWidgetPreviews.kt:101)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
+      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRectangularPreview(MediaCollectionsWidgetPreviews.kt:101)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
       "topAppFrame": {
         "file": "KeyboardDataProduct.kt",
         "line": 148,
@@ -51269,7 +52849,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "google/horologist",
-    "ref": "fbd66e2440b1c234416dff89024976590486c476",
+    "ref": "37f011bec61619792b2f2956d015cf9a1390d78c",
     "module": ""
   }
 }

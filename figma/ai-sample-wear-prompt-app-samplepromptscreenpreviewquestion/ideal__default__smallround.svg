@@ -8,8 +8,8 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
+    <g id="Box">
+      <g id="SubcomposeLayout">
         <g id="LayoutNodeSubcompositionsState">
           <g id="Row">
             <image href="ideal__default__smallround.figma-raster/184.png" x="20" y="64" width="344" height="130"/>
@@ -42,8 +42,8 @@
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode" opacity="0.47">
-        <g id="ReusableComposeNode">
+      <g id="Box" opacity="0.47">
+        <g id="Box">
           <g transform="translate(363 137) scale(1 1)">
             <path d="M3.18,-1.13 A0,0 0 1 0 3.18,-1.13 A0,0 0 1 0 3.18,-1.13 Z" fill="none"/>
             <path d="M5.41,6.33 A183,183 0 0 1 11.98,52.23" fill="none" stroke="#C6C6C7" stroke-width="10" stroke-linecap="round"/>

@@ -3,26 +3,26 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="384" height="384" fill="#000000"/>
-      <g id="ReusableComposeNode">
+      <g id="Box">
         <clipPath id="clip-0"><rect x="0" y="0" width="384" height="384" rx="192" ry="192"/></clipPath>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="0" y="0" width="384" height="384" rx="192" ry="192" fill="#000000"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="Column">
+              <g id="Column">
                 <image href="ai-sample-wear-gemini-defaultpreview.figma-raster/11.png" x="92" y="0" width="200" height="384"/>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="0" y="18.9" font-size="20" font-family="Roboto Flex" font-weight="500" letter-spacing="0.4" style="font-variation-settings:&apos;wdth&apos; 104.0,&apos;wght&apos; 500.0" fill="#FFFFFF">Google Pixel Watch</text>
               </g>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 152.44 37.22 A 159.74 159.74 0 0 1 231.55 37.22" fill="none"/><text font-size="30" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>
