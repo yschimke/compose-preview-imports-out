@@ -3,51 +3,51 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="21" y="21" width="1008" height="2058" rx="63" ry="63"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="24" y="24" width="1002" height="2052" rx="60" ry="60" fill="#FFFFFF" stroke="#BBDEFB" stroke-width="5.25"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Box">
+          <g id="Box">
             <image href="ideal__default.figma-raster/74.png" x="21" y="21" width="1008" height="2058"/>
           </g>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="BasicText">
               <text x="525" y="101.23" font-size="63" font-family="Lato" font-weight="600" letter-spacing="1.31" text-anchor="middle" fill="#1D1B20">Wellness</text>
             </g>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+            <g id="FlowRow">
+              <g id="Column">
                 <image href="ideal__default.figma-raster/79.png" x="109" y="967" width="263" height="263"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="188" y="1035.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">Snoring</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="214" y="1131.1" font-size="94.5" font-family="Lato, sans-serif" fill="#1D1B20">0</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="215" y="1183.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">min</text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Column">
                 <image href="ideal__default.figma-raster/83.png" x="394" y="967" width="263" height="263"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="460" y="1035.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">Coughing</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="499" y="1131.1" font-size="94.5" font-family="Lato, sans-serif" fill="#1D1B20">0</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="487" y="1183.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">times</text>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Column">
                 <image href="ideal__default.figma-raster/87.png" x="679" y="967" width="263" height="263"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="732" y="1035.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">Respiration</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="784" y="1131.1" font-size="94.5" font-family="Lato, sans-serif" fill="#1D1B20">0</text>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="783" y="1183.36" font-size="31.5" font-family="Lato, sans-serif" fill="#1D1B20">rpm</text>
                 </g>
               </g>

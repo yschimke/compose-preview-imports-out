@@ -3,22 +3,22 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="21" y="21" width="1008" height="641" rx="63" ry="63"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="24" y="24" width="1002" height="635" rx="60" ry="60" fill="#FFFFFF" stroke="#F3A397" stroke-width="5.25"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Column">
+          <g id="BasicText">
             <text x="525" y="101.23" font-size="63" font-family="Lato" font-weight="600" letter-spacing="1.31" text-anchor="middle" fill="#1D1B20">Heart Rate</text>
           </g>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Row">
+            <g id="BasicText">
               <text x="483" y="227.1" font-size="94.5" font-family="Lato" font-weight="500" letter-spacing="1.31" text-anchor="middle" fill="#1D1B20">65</text>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="BasicText">
               <text x="540" y="229.49" font-size="42" font-family="Lato" font-weight="600" letter-spacing="1.31" fill="#1D1B20">bpm</text>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <image href="cards-heart-rate.figma-raster/147.png" x="63" y="293" width="924" height="179"/>
           </g>
         </g>

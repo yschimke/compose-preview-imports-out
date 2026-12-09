@@ -886,31 +886,6 @@
                     "previewId": "com.example.jetlagged.HomeScreenCardsKt.AverageTimeInBedCard_larger_screen",
                     "componentId": null,
                     "group": null
-                },
-                {
-                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_pixel_2",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_width_1280dp_height_800dp_dpi_240",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_width_673dp_height_841dp",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "com.example.jetlagged.sleep.JetLaggedHeaderKt.JetLaggedHeader",
-                    "componentId": null,
-                    "group": null
                 }
             ],
             "code": {
