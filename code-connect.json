@@ -4,110 +4,26 @@
   "label": "Compose",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
+    "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":app"
   },
-  "generatedAt": "2026-12-02T03:05:36.554Z",
+  "generatedAt": "2026-12-09T02:53:40.690Z",
   "mappings": [
     {
       "componentId": "Adaptive/Phone",
       "figmaLayerName": "Adaptive/Phone",
-      "componentName": "ReplyApp",
-      "source": "https://github.com/android/compose-samples/blob/2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5/app/src/main/java/com/example/reply/ui/ReplyApp.kt",
+      "componentName": "ReplyAppPreview",
+      "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/reply/ui/MainActivity.kt",
       "label": "Compose",
-      "confidence": "HIGH",
+      "confidence": "preview-fallback",
       "previewName": "ReplyAppPreview",
-      "codeSnippet": "ReplyApp(\n    windowSize = TODO(\"WindowSizeClass\"),\n    displayFeatures = TODO(\"List<DisplayFeature>\"),\n    replyHomeUIState = TODO(\"ReplyHomeUIState\"),\n)",
-      "imports": [
-        "import com.example.reply.ui.ReplyApp"
-      ],
-      "parameters": [
-        {
-          "name": "windowSize",
-          "type": "WindowSizeClass",
-          "typeFqn": "androidx.compose.material3.windowsizeclass.WindowSizeClass",
-          "hasDefault": false,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": null
-        },
-        {
-          "name": "displayFeatures",
-          "type": "List<DisplayFeature>",
-          "typeFqn": "kotlin.collections.List",
-          "hasDefault": false,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": null
-        },
-        {
-          "name": "replyHomeUIState",
-          "type": "ReplyHomeUIState",
-          "typeFqn": "com.example.reply.ui.ReplyHomeUIState",
-          "hasDefault": false,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": null
-        },
-        {
-          "name": "closeDetailScreen",
-          "type": "() -> Unit",
-          "typeFqn": "kotlin.Function0",
-          "hasDefault": true,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": "kotlin.Unit"
-        },
-        {
-          "name": "navigateToDetail",
-          "type": "(Long, ReplyContentType) -> Unit",
-          "typeFqn": "kotlin.Function2",
-          "hasDefault": true,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": "kotlin.Unit"
-        },
-        {
-          "name": "toggleSelectedEmail",
-          "type": "(Long) -> Unit",
-          "typeFqn": "kotlin.Function1",
-          "hasDefault": true,
-          "composableSlot": false,
-          "composableSlotReceiver": null,
-          "nullable": false,
-          "noArgConstructible": false,
-          "noArgFactory": null,
-          "scopeDslReceiver": null,
-          "lambdaReturnTypeFqn": "kotlin.Unit"
-        }
-      ],
       "figmaSvg": "figma/adaptive-phone.svg"
     },
     {
       "componentId": "States/Coming soon",
       "figmaLayerName": "States/Coming soon",
       "componentName": "EmptyComingSoon",
-      "source": "https://github.com/android/compose-samples/blob/2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5/app/src/main/java/com/example/reply/ui/EmptyComingSoon.kt",
+      "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/reply/ui/EmptyComingSoon.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "ComingSoonPreview",
