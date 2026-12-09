@@ -15,6 +15,22 @@
   ],
   "revisions": [
     {
+      "commit": "2f94f4d9cdd8fd6e479a6b536185c8ace24578cf",
+      "previews": [
+        "color-scheme__ideal__default",
+        "country-list__ideal__default",
+        "country-view__ideal__default",
+        "network-list__ideal__default",
+        "network-view__ideal__default",
+        "station-list__ideal__default",
+        "station-view-empty__ideal__default",
+        "station-view-full__ideal__default",
+        "station-view-mixed__ideal__default",
+        "station-view__ideal__default",
+        "typography__ideal__default"
+      ]
+    },
+    {
       "commit": "a49e95e40a1dab0a3c4dade093ecf11152111777",
       "previews": [
         "color-scheme__ideal__default",
@@ -160,22 +176,6 @@
     },
     {
       "commit": "fcac3f7e98a4c1120687011ae1390c3b0e22df65",
-      "previews": [
-        "color-scheme__ideal__default",
-        "country-list__ideal__default",
-        "country-view__ideal__default",
-        "network-list__ideal__default",
-        "network-view__ideal__default",
-        "station-list__ideal__default",
-        "station-view-empty__ideal__default",
-        "station-view-full__ideal__default",
-        "station-view-mixed__ideal__default",
-        "station-view__ideal__default",
-        "typography__ideal__default"
-      ]
-    },
-    {
-      "commit": "983e5e78af9228a7bcba95c350b10d466d446e13",
       "previews": [
         "color-scheme__ideal__default",
         "country-list__ideal__default",
