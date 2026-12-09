@@ -8,11 +8,11 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="11" y="11" width="63" height="63" rx="31.5" ry="31.5"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="14" y="14" width="57" height="57" rx="28.5" ry="28.5" fill="#FFFFFF" stroke="url(#gs-0)" stroke-width="5.25"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <image href="foundations-icon-button.figma-raster/35.png" x="11" y="11" width="63" height="63"/>
+        <g id="Box">
+          <image href="foundations-icon-button.figma-raster/44.png" x="11" y="11" width="63" height="63"/>
         </g>
       </g>
     </g>

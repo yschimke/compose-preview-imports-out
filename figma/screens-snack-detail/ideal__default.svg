@@ -22,64 +22,64 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="1050" height="2100"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1050" height="2100" fill="#FFFFFF"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <image href="ideal__default.figma-raster/279.png" x="0" y="0" width="1050" height="735"/>
+        <g id="Spacer">
+          <image href="ideal__default.figma-raster/143.png" x="0" y="0" width="1050" height="735"/>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Column">
+          <g id="Spacer">
           </g>
           <clipPath id="clip-1"><rect x="0" y="147" width="1050" height="1953"/></clipPath>
-          <g id="ReusableComposeNode">
+          <g id="Column">
             <g clip-path="url(#clip-1)">
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
               <clipPath id="clip-2"><rect x="0" y="964" width="1050" height="2533"/></clipPath>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="0" y="964" width="1050" height="2533" fill="#FFFFFF"/>
                 <g clip-path="url(#clip-2)">
-                  <g id="ReusableComposeNode">
-                    <g id="ReusableComposeNode">
+                  <g id="Column">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="63" y="1331.86" font-size="31.5" font-family="Montserrat" font-weight="600" letter-spacing="2.63" fill="#000000" fill-opacity="0.6">Details</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#000000" fill-opacity="0.6"><tspan x="63" y="1419" textLength="800" lengthAdjust="spacing">Lorem ipsum dolor sit amet, consectetur</tspan><tspan x="63" y="1493" textLength="909" lengthAdjust="spacing">adipiscing elit. Ut tempus, sem vitae convallis</tspan><tspan x="63" y="1567" textLength="805" lengthAdjust="spacing">imperdiet, lectus nunc pharetra diam, ac</tspan><tspan x="63" y="1641" textLength="846" lengthAdjust="spacing">rhoncus quam eros eu risus. Nulla pulvinar</tspan><tspan x="63" y="1715" textLength="920" lengthAdjust="spacing">condimentum erat, pulvinar tempus turpis bl…</tspan></text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="525" y="1799.17" font-size="36.75" font-family="Montserrat" font-weight="600" letter-spacing="3.28" text-anchor="middle" fill="#005687">SEE MORE</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text x="63" y="1946.86" font-size="31.5" font-family="Montserrat" font-weight="600" letter-spacing="2.63" fill="#000000" fill-opacity="0.6">Ingredients</text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="BasicText">
                       <text font-size="42" font-family="Karla" font-weight="400" letter-spacing="0.39" fill="#000000" fill-opacity="0.6"><tspan x="63" y="2003" textLength="832" lengthAdjust="spacing">Vanilla, Almond Flour, Eggs, Butter, Cream,</tspan><tspan x="63" y="2077" textLength="116" lengthAdjust="spacing">Sugar</tspan></text>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                       <g transform="translate(0 2130) scale(1 1)">
                         <path d="M0,1.31 L1050,1.31" fill="none" stroke="#000000" stroke-opacity="0.12" stroke-width="2.62"/>
                       </g>
                     </g>
-                    <g id="ReusableComposeNode">
-                      <g id="ReusableComposeNode">
-                        <g id="ReusableComposeNode">
+                    <g id="Column">
+                      <g id="Row">
+                        <g id="BasicText">
                           <text x="63" y="2224.61" font-size="52.5" font-family="Montserrat" font-weight="600" fill="#4B30ED">Customers also bought</text>
                         </g>
-                        <g id="ReusableComposeNode">
-                          <g id="ReusableComposeNode">
+                        <g id="Box">
+                          <g id="Box">
                             <g transform="translate(956 2176) scale(2.62 2.62)">
                               <path d="M20 11 H7.83 l5.59 -5.59 L12 4 l-8 8 l8 8 l1.41 -1.41 L7.83 13 H20 v-2 Z" fill="#4B30ED"/>
                             </g>
@@ -87,7 +87,7 @@
                         </g>
                       </g>
                       <clipPath id="clip-3"><rect x="0" y="2280" width="1050" height="451"/></clipPath>
-                      <g id="ReusableComposeNode">
+                      <g id="SubcomposeLayout">
                         <g clip-path="url(#clip-3)">
                           <g id="Box">
                             <rect x="43" y="2280" width="357" height="430" rx="52.5" ry="52.5" fill="#FFFFFF"/>
@@ -131,13 +131,13 @@
                         </g>
                       </g>
                     </g>
-                    <g id="ReusableComposeNode">
-                      <g id="ReusableComposeNode">
-                        <g id="ReusableComposeNode">
+                    <g id="Column">
+                      <g id="Row">
+                        <g id="BasicText">
                           <text x="63" y="2822.61" font-size="52.5" font-family="Montserrat" font-weight="600" fill="#4B30ED">Popular on Jetsnack</text>
                         </g>
-                        <g id="ReusableComposeNode">
-                          <g id="ReusableComposeNode">
+                        <g id="Box">
+                          <g id="Box">
                             <g transform="translate(956 2774) scale(2.62 2.62)">
                               <path d="M20 11 H7.83 l5.59 -5.59 L12 4 l-8 8 l8 8 l1.41 -1.41 L7.83 13 H20 v-2 Z" fill="#4B30ED"/>
                             </g>
@@ -145,7 +145,7 @@
                         </g>
                       </g>
                       <clipPath id="clip-4"><rect x="0" y="2878" width="1050" height="451"/></clipPath>
-                      <g id="ReusableComposeNode">
+                      <g id="SubcomposeLayout">
                         <g clip-path="url(#clip-4)">
                           <g id="Box">
                             <rect x="43" y="2878" width="357" height="430" rx="52.5" ry="52.5" fill="#FFFFFF"/>
@@ -189,7 +189,7 @@
                         </g>
                       </g>
                     </g>
-                    <g id="ReusableComposeNode">
+                    <g id="Spacer">
                     </g>
                   </g>
                 </g>
@@ -197,86 +197,86 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Column">
           <rect x="0" y="921" width="1050" height="336" fill="#FFFFFF"/>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="BasicText">
             <text x="63" y="1076.73" font-size="78.75" font-family="Montserrat" font-weight="600" font-style="italic" fill="#000000" fill-opacity="0.87">Cupcake</text>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="BasicText">
             <text x="63" y="1146.61" font-size="52.5" font-family="Karla" font-weight="700" font-style="italic" letter-spacing="0.26" fill="#000000" fill-opacity="0.6">A tag line</text>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="BasicText">
             <text x="63" y="1218.61" font-size="52.5" font-family="Montserrat" font-weight="600" fill="#4B30ED">$2.99</text>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
             <g transform="translate(0 1254) scale(1 1)">
               <path d="M0,1.31 L1050,1.31" fill="none" stroke="#000000" stroke-opacity="0.12" stroke-width="2.62"/>
             </g>
           </g>
         </g>
         <clipPath id="clip-5"><rect x="131" y="147" width="788" height="788" rx="394" ry="394"/></clipPath>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="131" y="147" width="788" height="788" rx="394" ry="394" fill="#FFFFFF"/>
           <g clip-path="url(#clip-5)">
-            <g id="ReusableComposeNode">
-              <image href="ideal__default.figma-raster/321.png" x="131" y="147" width="788" height="788"/>
+            <g id="CompositionLocalProvider">
+              <image href="ideal__default.figma-raster/185.png" x="131" y="147" width="788" height="788"/>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
           <rect x="27" y="11" width="126" height="126" rx="63" ry="63" fill="#121212" fill-opacity="0.32"/>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <g transform="translate(59 43) scale(2.62 2.62)">
               <path d="M20 11 H7.83 l5.59 -5.59 L12 4 l-8 8 l8 8 l1.41 -1.41 L7.83 13 H20 v-2 Z" fill="#FFFFFF"/>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="0" y="1950" width="1050" height="150" fill="#FFFFFF"/>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="Spacer">
               <g transform="translate(0 1950) scale(1 1)">
                 <path d="M0,1.31 L1050,1.31" fill="none" stroke="#000000" stroke-opacity="0.12" stroke-width="2.62"/>
               </g>
             </g>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+            <g id="Row">
+              <g id="Row">
+                <g id="BasicText">
                   <text x="63" y="2046.99" font-size="42" font-family="Montserrat" font-weight="400" letter-spacing="0.39" fill="#000000" fill-opacity="0.87">Qty</text>
                 </g>
                 <clipPath id="clip-6"><rect x="187" y="1995" width="63" height="63" rx="31.5" ry="31.5"/></clipPath>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                     <rect x="190" y="1998" width="57" height="57" rx="28.5" ry="28.5" fill="#FFFFFF" stroke="url(#gs-0)" stroke-width="5.25"/>
                   <g clip-path="url(#clip-6)">
-                    <g id="ReusableComposeNode">
-                      <image href="ideal__default.figma-raster/331.png" x="187" y="1995" width="63" height="63"/>
+                    <g id="Box">
+                      <image href="ideal__default.figma-raster/195.png" x="187" y="1995" width="63" height="63"/>
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="281" y="2046.8" font-size="47.25" font-family="Karla" font-weight="700" letter-spacing="0.26" text-anchor="middle" fill="#4B30ED">1</text>
                 </g>
                 <clipPath id="clip-7"><rect x="313" y="1995" width="63" height="63" rx="31.5" ry="31.5"/></clipPath>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                     <rect x="316" y="1998" width="57" height="57" rx="28.5" ry="28.5" fill="#FFFFFF" stroke="url(#gs-1)" stroke-width="5.25"/>
                   <g clip-path="url(#clip-7)">
-                    <g id="ReusableComposeNode">
-                      <image href="ideal__default.figma-raster/336.png" x="313" y="1995" width="63" height="63"/>
+                    <g id="Box">
+                      <image href="ideal__default.figma-raster/200.png" x="313" y="1995" width="63" height="63"/>
                     </g>
                   </g>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="418" y="1974" width="569" height="105" rx="52.5" ry="52.5" fill="url(#gf-2)"/>
-                <g id="ReusableComposeNode">
+                <g id="BasicText">
                   <text x="702" y="2038.17" font-size="36.75" font-family="Montserrat" font-weight="600" letter-spacing="3.28" text-anchor="middle" fill="#FFFFFF">ADD TO CART</text>
                 </g>
               </g>

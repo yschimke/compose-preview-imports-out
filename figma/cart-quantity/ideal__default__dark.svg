@@ -12,30 +12,30 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="313" height="63" fill="#121212"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+      <g id="Row">
+        <g id="BasicText">
           <text x="0" y="51.99" font-size="42" font-family="Montserrat" font-weight="400" letter-spacing="0.39" fill="#FFFFFF">Qty</text>
         </g>
         <clipPath id="clip-0"><rect x="124" y="0" width="63" height="63" rx="31.5" ry="31.5"/></clipPath>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="127" y="3" width="57" height="57" rx="28.5" ry="28.5" fill="#121212" stroke="url(#gs-0)" stroke-width="5.25"/>
           <g clip-path="url(#clip-0)">
-            <g id="ReusableComposeNode">
-              <image href="ideal__default__dark.figma-raster/58.png" x="124" y="0" width="63" height="63"/>
+            <g id="Box">
+              <image href="ideal__default__dark.figma-raster/67.png" x="124" y="0" width="63" height="63"/>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="218" y="51.8" font-size="47.25" font-family="Karla" font-weight="700" letter-spacing="0.26" text-anchor="middle" fill="#DED6FE">1</text>
         </g>
         <clipPath id="clip-1"><rect x="250" y="0" width="63" height="63" rx="31.5" ry="31.5"/></clipPath>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="253" y="3" width="57" height="57" rx="28.5" ry="28.5" fill="#121212" stroke="url(#gs-1)" stroke-width="5.25"/>
           <g clip-path="url(#clip-1)">
-            <g id="ReusableComposeNode">
-              <image href="ideal__default__dark.figma-raster/63.png" x="250" y="0" width="63" height="63"/>
+            <g id="Box">
+              <image href="ideal__default__dark.figma-raster/72.png" x="250" y="0" width="63" height="63"/>
             </g>
           </g>
         </g>
