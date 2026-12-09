@@ -6,7 +6,7 @@
     "repo": "android/wear-os-samples",
     "ref": "9a38e4453b61b50a287347339c06624b60c41e47"
   },
-  "generatedAt": "2026-12-02T04:29:25.896Z",
+  "generatedAt": "2026-12-09T03:57:09.017Z",
   "mappings": [
     {
       "componentId": "WatchFaceFormat/Complications",

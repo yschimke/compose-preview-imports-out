@@ -14,6 +14,21 @@
   ],
   "revisions": [
     {
+      "commit": "469564cbe00809c4eb22e5796f7641e3b6f11a3a",
+      "previews": [
+        "watchfaceformat-complications__ideal__default__compact",
+        "watchfaceformat-flavors__ideal__default__compact",
+        "watchfaceformat-photosmask__ideal__default__compact",
+        "watchfaceformat-photosmulti__ideal__default__compact",
+        "watchfaceformat-simpleanalog__ideal__default__compact",
+        "watchfaceformat-simpledigital__ideal__default__compact",
+        "watchfaceformat-weather__ideal__default__compact",
+        "watchfacepush-default__ideal__default__compact",
+        "watchfacepush-firefly__ideal__default__compact",
+        "watchfacepush-river__ideal__default__compact"
+      ]
+    },
+    {
       "commit": "325b71d7fde6e2ee80bf50c7afef4d01369d4739",
       "previews": [
         "watchfaceformat-complications__ideal__default__compact",
