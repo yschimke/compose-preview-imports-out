@@ -2173,7 +2173,7 @@
       "wireframe": "wireframes/main-header-title.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 282,
+      "bodyLine": 280,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "MainHeaderTitleOnlyPreview",
       "parameters": [
@@ -2271,7 +2271,7 @@
       "wireframe": "wireframes/main-header-back.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 267,
+      "bodyLine": 265,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "MainHeaderBackPreview",
       "parameters": [
@@ -2423,7 +2423,7 @@
       "wireframe": "wireframes/main-header-schedule.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 163,
+      "bodyLine": 164,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "MainHeaderSchedulePreview",
       "parameters": [
@@ -2462,7 +2462,8 @@
           "theme": "light",
           "livePreview": "https://preview.coo.ee/jetbrains-kotlinconf-app/p/main-header-search__ideal__default__light",
           "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderSearchStatePreview_Light",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/main-header-search__ideal__default__light.svg"
         },
         {
           "variant": "ideal",
@@ -2476,7 +2477,8 @@
           "previewParams": {
             "uiMode": 33
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/main-header-search__ideal__default__dark.svg"
         }
       ],
       "greenlines": [],
@@ -2519,7 +2521,7 @@
       "wireframe": "wireframes/main-header-search.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 247,
+      "bodyLine": 246,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "MainHeaderSearchStatePreview",
       "parameters": [
@@ -2657,7 +2659,8 @@
           "size": "expanded",
           "livePreview": "https://preview.coo.ee/jetbrains-kotlinconf-app/p/large-main-header__ideal__default__light__expanded",
           "previewId": "org.jetbrains.kotlinconf.ui.components.LargeMainHeaderKt.LargeMainHeaderPreview_Light",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/large-main-header__ideal__default__light__expanded.svg"
         },
         {
           "variant": "ideal",
@@ -2672,7 +2675,8 @@
           "previewParams": {
             "uiMode": 33
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/large-main-header__ideal__default__dark__expanded.svg"
         }
       ],
       "greenlines": [
@@ -2841,7 +2845,7 @@
       "wireframe": "wireframes/large-main-header.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeMainHeader.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 48,
+      "bodyLine": 49,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "LargeMainHeaderPreview",
       "parameters": [
@@ -5640,7 +5644,8 @@
           "theme": "light",
           "livePreview": "https://preview.coo.ee/jetbrains-kotlinconf-app/p/search-input-empty__ideal__default__light",
           "previewId": "org.jetbrains.kotlinconf.ui.components.SearchInputKt.SearchInputEmptyPreview_Light",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/search-input-empty__ideal__default__light.svg"
         },
         {
           "variant": "ideal",
@@ -5654,7 +5659,8 @@
           "previewParams": {
             "uiMode": 33
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/search-input-empty__ideal__default__dark.svg"
         }
       ],
       "greenlines": [],
@@ -5680,17 +5686,13 @@
       "wireframe": "wireframes/search-input-empty.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/SearchInput.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 61,
+      "bodyLine": 62,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "SearchInputEmptyPreview",
       "parameters": [
         {
-          "name": "searchValue",
-          "type": "String"
-        },
-        {
-          "name": "onSearchValueChange",
-          "type": "(String) -> Unit"
+          "name": "textFieldState",
+          "type": "TextFieldState"
         },
         {
           "name": "hint",
@@ -5724,7 +5726,8 @@
           "theme": "light",
           "livePreview": "https://preview.coo.ee/jetbrains-kotlinconf-app/p/search-input-text__ideal__default__light",
           "previewId": "org.jetbrains.kotlinconf.ui.components.SearchInputKt.SearchInputWithTextPreview_Light",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/search-input-text__ideal__default__light.svg"
         },
         {
           "variant": "ideal",
@@ -5738,7 +5741,8 @@
           "previewParams": {
             "uiMode": 33
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/search-input-text__ideal__default__dark.svg"
         }
       ],
       "greenlines": [],
@@ -5769,12 +5773,8 @@
       "sourceFunction": "SearchInputWithTextPreview",
       "parameters": [
         {
-          "name": "searchValue",
-          "type": "String"
-        },
-        {
-          "name": "onSearchValueChange",
-          "type": "(String) -> Unit"
+          "name": "textFieldState",
+          "type": "TextFieldState"
         },
         {
           "name": "hint",
@@ -5808,7 +5808,8 @@
           "theme": "light",
           "livePreview": "https://preview.coo.ee/jetbrains-kotlinconf-app/p/large-search-bar__ideal__default__light",
           "previewId": "org.jetbrains.kotlinconf.ui.components.LargeSearchBarKt.LargeSearchBarPreview_Light",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/large-search-bar__ideal__default__light.svg"
         },
         {
           "variant": "ideal",
@@ -5822,7 +5823,8 @@
           "previewParams": {
             "uiMode": 33
           },
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/jetbrains-kotlinconf-app/render/large-search-bar__ideal__default__dark.svg"
         }
       ],
       "greenlines": [],
@@ -5878,17 +5880,13 @@
       "wireframe": "wireframes/large-search-bar.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeSearchBar.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 130,
+      "bodyLine": 131,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "LargeSearchBarPreview",
       "parameters": [
         {
-          "name": "searchValue",
-          "type": "String"
-        },
-        {
-          "name": "onSearchValueChange",
-          "type": "(String) -> Unit"
+          "name": "textFieldState",
+          "type": "TextFieldState"
         },
         {
           "name": "onClear",
@@ -8021,17 +8019,13 @@
       "wireframe": "wireframes/feedback-form.svg",
       "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/FeedbackForm.kt",
       "sourceModule": ":app:ui-components",
-      "bodyLine": 296,
+      "bodyLine": 293,
       "sourceDirectory": "app/ui-components",
       "sourceFunction": "FeedbackFormPreview",
       "parameters": [
         {
-          "name": "feedbackText",
-          "type": "String"
-        },
-        {
-          "name": "onFeedbackTextChange",
-          "type": "(String) -> Unit"
+          "name": "feedbackTextState",
+          "type": "TextFieldState"
         },
         {
           "name": "emotion",
@@ -9568,8 +9562,8 @@
       ]
     }
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T03:37:37.502Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T03:14:01.042Z",
   "display": {
     "hero": "talk-card-live"
   },
@@ -9588,7 +9582,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "JetBrains/kotlinconf-app",
-    "ref": "146e891c150cd1062c6f6c78847ea0aa17fb379d",
+    "ref": "2e543d696f2916d1de652fd6df1772d370f7c65d",
     "module": ":app:ui-components"
   }
 }

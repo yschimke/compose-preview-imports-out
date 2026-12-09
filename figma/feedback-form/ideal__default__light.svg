@@ -5,9 +5,8 @@
         <rect x="0" y="0" width="1050" height="737" fill="#FFFFFF"/>
       <g id="Column">
         <g id="Box">
-            <rect x="21" y="21" width="1008" height="347" fill="#19191C" fill-opacity="0.05"/>
-          <g id="CoreTextFieldKt">
-            <image href="ideal__default__light.figma-raster/213.png" x="63" y="63" width="316" height="49"/>
+          <rect x="21" y="21" width="1008" height="347" fill="#19191C" fill-opacity="0.05"/>
+          <g id="BoxKt">
           </g>
           <g id="Empty">
             <text x="63" y="108.99" font-size="42" font-family="jetbrains_sans_regular.ttf:FontWeight(weight=400):Normal:SettingFloat(ital,0.0),SettingInt(wght,400, sans-serif" style="font-variation-settings:&apos;ital&apos; 0.0,&apos;wght&apos; 400.0" fill="#19191C" fill-opacity="0.3">Type something</text>
