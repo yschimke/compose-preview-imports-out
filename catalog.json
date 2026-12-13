@@ -2293,8 +2293,8 @@
     "androidx.compose.material3:material3 (expressive)",
     "androidx.compose.material3.adaptive:adaptive"
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T02:53:11.282Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-13T07:25:16.950Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Screen"
@@ -2323,7 +2323,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
+    "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":mobile"
   }
 }

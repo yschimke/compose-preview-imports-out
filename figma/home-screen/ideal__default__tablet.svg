@@ -12,12 +12,12 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1920" height="1200" fill="#151218"/>
-      <g id="ReusableComposeNode">
-        <image href="ideal__default__tablet.figma-raster/133.png" x="0" y="0" width="1920" height="1200"/>
+      <g id="Box">
+        <image href="ideal__default__tablet.figma-raster/11.png" x="0" y="0" width="1920" height="1200"/>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="SubcomposeLayout">
         <g id="LayoutNodeSubcompositionsState">
           <g id="Spacer">
           </g>
@@ -191,7 +191,7 @@
               <rect x="24" y="12" width="1872" height="84" rx="42" ry="42" fill="#312822"/>
             <g clip-path="url(#clip-0)">
               <g id="TextField">
-                <image href="ideal__default__tablet.figma-raster/142.png" x="24" y="12" width="1872" height="84"/>
+                <image href="ideal__default__tablet.figma-raster/20.png" x="24" y="12" width="1872" height="84"/>
               </g>
             </g>
           </g>
