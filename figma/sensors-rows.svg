@@ -3,25 +3,25 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <g id="LayoutNodeSubcompositionsState">
         <g id="Spacer">
         </g>
         <g id="Row">
-          <image href="sensors-rows.figma-raster/140.png" x="16" y="63" width="422" height="104"/>
+          <image href="sensors-rows.figma-raster/17.png" x="16" y="63" width="422" height="104"/>
         </g>
         <g id="Row">
-          <image href="sensors-rows.figma-raster/152.png" x="16" y="175" width="422" height="104"/>
+          <image href="sensors-rows.figma-raster/29.png" x="16" y="175" width="422" height="104"/>
         </g>
         <g id="Row">
-          <image href="sensors-rows.figma-raster/164.png" x="16" y="287" width="422" height="104"/>
+          <image href="sensors-rows.figma-raster/41.png" x="16" y="287" width="422" height="104"/>
         </g>
         <g id="Spacer">
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="CurvedLayout">
         <path id="curve-c0" d="M 191.93 34.74 A 195.42 195.42 0 0 1 262.06 34.74" fill="none"/><text font-size="28" font-weight="500" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
       </g>
     </g>

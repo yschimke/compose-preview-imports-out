@@ -202,7 +202,7 @@
           "height": 454,
           "size": "largeRound",
           "livePreview": "https://preview.coo.ee/home-assistant-wear/p/home-entity-list__ideal__default__largeround",
-          "previewId": "io.homeassistant.companion.android.EntityListViewPreviewsTest.PreviewEntityListView_wearos_large_round",
+          "previewId": "io.homeassistant.companion.android.home.views.EntityListViewKt.PreviewEntityListView_wearos_large_round",
           "previewParams": {
             "device": "id:wearos_large_round",
             "widthDp": 227,
@@ -245,14 +245,101 @@
           "figmaSvg": "https://preview.coo.ee/home-assistant-wear/render/home-entity-list__ideal__empty__largeround.svg"
         }
       ],
-      "greenlines": [],
-      "redlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "switch",
+          "detail": {
+            "role": "switch",
+            "bounds": {
+              "x": 362,
+              "y": 203,
+              "width": 48,
+              "height": 48
+            }
+          },
+          "bounds": {
+            "x": 362,
+            "y": 203,
+            "width": 48,
+            "height": 48
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "switch",
+          "detail": {
+            "role": "switch",
+            "bounds": {
+              "x": 362,
+              "y": 315,
+              "width": 48,
+              "height": 48
+            }
+          },
+          "bounds": {
+            "x": 362,
+            "y": 315,
+            "width": 48,
+            "height": 48
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 181,
+            "y": 104,
+            "width": 93,
+            "height": 38
+          },
+          "padding": {
+            "start": 14,
+            "top": 16,
+            "end": 14,
+            "bottom": 12
+          }
+        },
+        {
+          "bounds": {
+            "x": 16,
+            "y": 175,
+            "width": 422,
+            "height": 104
+          },
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 16,
+            "y": 287,
+            "width": 422,
+            "height": 104
+          },
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        }
+      ],
       "section": "Screens",
       "group": "Home",
       "caption": "Large-round Wear destination with mixed on/off entities.",
-      "sourceFile": "src/screenshotTest/kotlin/io/homeassistant/companion/android/EntityListViewPreviewsTest.kt",
+      "wireframe": "wireframes/home-entity-list.svg",
+      "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/home/views/EntityListView.kt",
       "sourceModule": ":wear",
-      "bodyLine": 19,
+      "bodyLine": 92,
       "sourceDirectory": "wear",
       "sourceFunction": "PreviewEntityListView",
       "parameters": [
@@ -332,17 +419,7 @@
       "sourceModule": ":wear",
       "bodyLine": 53,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewSensorsView",
-      "parameters": [
-        {
-          "name": "allManagers",
-          "type": "List<SensorManager>"
-        },
-        {
-          "name": "onClickSensorManager",
-          "type": "(SensorManager) -> Unit"
-        }
-      ]
+      "sourceFunction": "PreviewSensorsView"
     },
     {
       "componentId": "Entities/Detail panel",
@@ -617,39 +694,9 @@
       "wireframe": "wireframes/entities-detail-panel.svg",
       "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/home/views/DetailsPanelView.kt",
       "sourceModule": ":wear",
-      "bodyLine": 393,
+      "bodyLine": 397,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewDetailsPaneViewEntityLightOn",
-      "parameters": [
-        {
-          "name": "entity",
-          "type": "EntityDisplay"
-        },
-        {
-          "name": "onEntityToggled",
-          "type": "(String, String) -> Unit"
-        },
-        {
-          "name": "onFanSpeedChanged",
-          "type": "(Float) -> Unit"
-        },
-        {
-          "name": "onBrightnessChanged",
-          "type": "(Float) -> Unit"
-        },
-        {
-          "name": "onColorTempChanged",
-          "type": "(Float, Boolean) -> Unit"
-        },
-        {
-          "name": "isToastEnabled",
-          "type": "Boolean"
-        },
-        {
-          "name": "isHapticEnabled",
-          "type": "Boolean"
-        }
-      ]
+      "sourceFunction": "PreviewDetailsPaneViewEntityLightOn"
     },
     {
       "componentId": "Tiles/Shortcut selection",
@@ -935,7 +982,7 @@
       "wireframe": "wireframes/tiles-shortcut-order.svg",
       "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/home/views/SetShortcutsTileView.kt",
       "sourceModule": ":wear",
-      "bodyLine": 98,
+      "bodyLine": 99,
       "sourceDirectory": "wear",
       "sourceFunction": "PreviewSetTileShortcutsView",
       "parameters": [
@@ -1158,21 +1205,7 @@
       "sourceModule": ":wear",
       "bodyLine": 69,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewTemplateTileSettingView",
-      "parameters": [
-        {
-          "name": "templateContent",
-          "type": "String"
-        },
-        {
-          "name": "refreshInterval",
-          "type": "Int"
-        },
-        {
-          "name": "onClickRefreshInterval",
-          "type": "() -> Unit"
-        }
-      ]
+      "sourceFunction": "PreviewTemplateTileSettingView"
     },
     {
       "componentId": "Tiles/Refresh interval",
@@ -1271,17 +1304,7 @@
       "sourceModule": ":wear",
       "bodyLine": 108,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewRefreshIntervalPickerView",
-      "parameters": [
-        {
-          "name": "currentInterval",
-          "type": "Int"
-        },
-        {
-          "name": "onSelectInterval",
-          "type": "(Int) -> Unit"
-        }
-      ]
+      "sourceFunction": "PreviewRefreshIntervalPickerView"
     },
     {
       "componentId": "Tiles/Camera settings",
@@ -2162,17 +2185,7 @@
       "sourceModule": ":wear",
       "bodyLine": 304,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewSpeechBubble",
-      "parameters": [
-        {
-          "name": "text",
-          "type": "String"
-        },
-        {
-          "name": "isResponse",
-          "type": "Boolean"
-        }
-      ]
+      "sourceFunction": "PreviewSpeechBubble"
     },
     {
       "componentId": "Entities/Rows",
@@ -2579,22 +2592,16 @@
       "wireframe": "wireframes/components-time-text.svg",
       "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/home/views/TimeText.kt",
       "sourceModule": ":wear",
-      "bodyLine": 22,
+      "bodyLine": 33,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewTimeText",
-      "parameters": [
-        {
-          "name": "scalingLazyListState",
-          "type": "ScalingLazyListState"
-        }
-      ]
+      "sourceFunction": "PreviewTimeText"
     }
   ],
   "library": [
     "Wear Compose Material + Home Assistant surfaces"
   ],
-  "renderer": "compose-preview 2.61.2",
-  "generatedAt": "2026-10-15T11:52:17.274Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-13T07:45:46.573Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Entity list"
@@ -2614,7 +2621,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "42ade0d17b2e20ae4809f5bfa67dfed7401cf624",
+    "ref": "6f70bb0064e77ae7df98bb4d19ab8cac4d4c166c",
     "module": ":wear"
   }
 }
