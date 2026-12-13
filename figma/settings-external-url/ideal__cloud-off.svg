@@ -7,26 +7,26 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <text x="42" y="107.23" font-size="14" font-family="Roboto, sans-serif" fill="#000000">Use Home Assistant Cloud</text>
+    <g id="Column">
+      <g id="Row">
+        <g id="BasicText">
+          <text x="42" y="128.17" font-size="36.75" font-family="Roboto, sans-serif" fill="#000000">Use Home Assistant Link</text>
         </g>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Box">
+          <g id="Spacer">
             <g transform="translate(914 89) scale(1 1)">
               <path d="M18.38,26.5 L70.88,26.5" fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="36.75" stroke-linecap="round"/>
             </g>
           </g>
-          <g id="ReusableComposeNode" filter="url(#shadow-3)">
+          <g id="Spacer" filter="url(#shadow-3)">
             <rect x="914" y="89" width="53" height="53" rx="26.5" ry="26.5" fill="#ECECEC"/>
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
-        <image href="ideal__cloud-off.figma-raster/1128.png" x="42" y="252" width="966" height="147"/>
+      <g id="TextFieldLayout">
+        <image href="ideal__cloud-off.figma-raster/952.png" x="42" y="252" width="966" height="147"/>
       </g>
     </g>
   </g>

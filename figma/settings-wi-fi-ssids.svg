@@ -10,10 +10,10 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Column">
         <g id="Empty">
-          <text font-size="14" font-family="Roboto, sans-serif" fill="#000000"><tspan x="42" y="53" textLength="945" lengthAdjust="spacing">Indicate when you're connected to your home network, based on Wi-Fi, ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock</tspan><tspan x="42" y="67" textLength="80" lengthAdjust="spacing">when at home.</tspan></text>
+          <text font-size="36.75" font-family="Roboto, sans-serif" fill="#000000"><tspan x="42" y="53" textLength="946" lengthAdjust="spacing">Indicate when you're connected to your home network, based on Wi-Fi, Ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock</tspan><tspan x="42" y="67" textLength="80" lengthAdjust="spacing">when at home.</tspan></text>
         </g>
         <g id="Row">
           <g id="BoxKt">
@@ -27,7 +27,7 @@
         </g>
         <g id="Row">
           <g id="TextField">
-            <image href="settings-wi-fi-ssids.figma-raster/1357.png" x="42" y="403" width="777" height="147"/>
+            <image href="settings-wi-fi-ssids.figma-raster/1277.png" x="42" y="403" width="777" height="147"/>
           </g>
           <g id="Box" filter="url(#shadow-5)">
             <rect x="840" y="403" width="168" height="147" rx="10.5" ry="10.5" fill="#6200EE"/>
@@ -46,7 +46,7 @@
         <g id="Spacer">
         </g>
         <g id="Empty">
-          <text x="147" y="605.23" font-size="14" font-family="Roboto, sans-serif" fill="#000000">home-assistant-wifi</text>
+          <text x="147" y="626.17" font-size="36.75" font-family="Roboto, sans-serif" fill="#000000">home-assistant-wifi</text>
         </g>
         <g id="BoxKt">
           <g transform="translate(914 582) scale(2.58 2.58)">
@@ -56,7 +56,7 @@
       </g>
       <g id="Row">
         <g id="Empty">
-          <text x="42" y="731.23" font-size="14" font-family="Roboto, sans-serif" fill="#000000">wifi-one</text>
+          <text x="42" y="752.17" font-size="36.75" font-family="Roboto, sans-serif" fill="#000000">wifi-one</text>
         </g>
         <g id="BoxKt">
           <g transform="translate(914 708) scale(2.58 2.58)">
@@ -66,7 +66,7 @@
       </g>
       <g id="Row">
         <g id="Empty">
-          <text x="42" y="857.23" font-size="14" font-family="Roboto Mono" fill="#000000">1A:2B:3C:4D:5E:6F</text>
+          <text x="42" y="878.17" font-size="36.75" font-family="Roboto Mono" fill="#000000">1A:2B:3C:4D:5E:6F</text>
         </g>
         <g id="BoxKt">
           <g transform="translate(914 834) scale(2.58 2.58)">
@@ -121,7 +121,7 @@
       <g id="Row">
         <rect x="42" y="1348" width="966" height="214" rx="10.5" ry="10.5" fill="#DBEEF7"/>
         <g id="Empty">
-          <text font-size="14" font-family="Roboto, sans-serif" fill="#000000"><tspan x="63" y="1380" textLength="917" lengthAdjust="spacing">Make sure to set up your home network correctly. Adding public Wi-Fi networks or using multiple ethernet/VPN connections may unintentionally expose information about</tspan><tspan x="63" y="1394" textLength="167" lengthAdjust="spacing">or access to your app or server.</tspan></text>
+          <text font-size="36.75" font-family="Roboto, sans-serif" fill="#000000"><tspan x="63" y="1380" textLength="918" lengthAdjust="spacing">Make sure to set up your home network correctly. Adding public Wi-Fi networks or using multiple Ethernet/VPN connections may unintentionally expose information about</tspan><tspan x="63" y="1394" textLength="167" lengthAdjust="spacing">or access to your app or server.</tspan></text>
         </g>
       </g>
       <g id="Column">

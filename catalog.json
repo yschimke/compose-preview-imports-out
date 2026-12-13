@@ -331,7 +331,7 @@
             "width": 966,
             "height": 172
           },
-          "label": "Indicate when you're connected to your home network, based on Wi-Fi, ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock when at home.",
+          "label": "Indicate when you're connected to your home network, based on Wi-Fi, Ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock when at home.",
           "padding": {
             "start": 16,
             "top": 0,
@@ -561,7 +561,7 @@
             "width": 924,
             "height": 172
           },
-          "label": "Make sure to set up your home network correctly. Adding public Wi-Fi networks or using multiple ethernet/VPN connections may unintentionally expose information about or access to your app or server.",
+          "label": "Make sure to set up your home network correctly. Adding public Wi-Fi networks or using multiple Ethernet/VPN connections may unintentionally expose information about or access to your app or server.",
           "padding": {
             "start": 0,
             "top": 0,
@@ -729,7 +729,7 @@
             "width": 825,
             "height": 43
           },
-          "label": "Use Home Assistant Cloud",
+          "label": "Use Home Assistant Link",
           "padding": {
             "start": 0,
             "top": 0,
@@ -2597,30 +2597,14 @@
       "sourceModule": ":app",
       "bodyLine": 58,
       "sourceDirectory": "app",
-      "sourceFunction": "IconDialogPreview",
-      "parameters": [
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "iconFilter",
-          "type": "IconFilter",
-          "hasDefault": true
-        },
-        {
-          "name": "onSelect",
-          "type": "(MdiIcon) -> Unit"
-        }
-      ]
+      "sourceFunction": "IconDialogPreview"
     }
   ],
   "library": [
     "Jetpack Compose Material + Home Assistant theme"
   ],
-  "renderer": "compose-preview 2.61.2",
-  "generatedAt": "2026-10-15T11:55:44.259Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-13T07:36:29.459Z",
   "display": {
     "surface": "light",
     "hero": "Settings/Wear companion"
@@ -2640,7 +2624,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "42ade0d17b2e20ae4809f5bfa67dfed7401cf624",
+    "ref": "6f70bb0064e77ae7df98bb4d19ab8cac4d4c166c",
     "module": ":app"
   }
 }

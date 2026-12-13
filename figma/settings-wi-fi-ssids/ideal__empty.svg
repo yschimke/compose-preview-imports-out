@@ -10,10 +10,10 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Column">
         <g id="Empty">
-          <text font-size="14" font-family="Roboto, sans-serif" fill="#000000"><tspan x="42" y="53" textLength="945" lengthAdjust="spacing">Indicate when you're connected to your home network, based on Wi-Fi, ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock</tspan><tspan x="42" y="67" textLength="80" lengthAdjust="spacing">when at home.</tspan></text>
+          <text font-size="36.75" font-family="Roboto, sans-serif" fill="#000000"><tspan x="42" y="53" textLength="946" lengthAdjust="spacing">Indicate when you're connected to your home network, based on Wi-Fi, Ethernet or VPN. This can be used to, for example, use the internal connection URL or disable the app lock</tspan><tspan x="42" y="67" textLength="80" lengthAdjust="spacing">when at home.</tspan></text>
         </g>
         <g id="Row">
           <g id="BoxKt">
@@ -27,7 +27,7 @@
         </g>
         <g id="Row">
           <g id="TextField">
-            <image href="ideal__empty.figma-raster/1681.png" x="42" y="403" width="777" height="147"/>
+            <image href="ideal__empty.figma-raster/2413.png" x="42" y="403" width="777" height="147"/>
           </g>
           <g id="Box" filter="url(#shadow-5)">
             <rect x="840" y="403" width="168" height="147" rx="10.5" ry="10.5" fill="#6200EE"/>
