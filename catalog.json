@@ -1914,8 +1914,8 @@
     "androidx.wear.compose:compose-material3",
     "androidx.wear.compose:compose-foundation"
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T02:51:20.464Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-13T07:26:07.591Z",
   "display": {
     "surface": "dark",
     "hero": "Episode/Latest"
@@ -1944,7 +1944,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/compose-samples",
-    "ref": "2ae1a3287e3c3ec1fde3efef4ab83badf1ff98c5",
+    "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":wear"
   }
 }

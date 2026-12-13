@@ -2,7 +2,7 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Row">
         <image href="ideal__loading__smallround.figma-raster/185.png" x="0" y="51" width="384" height="94"/>
       </g>

@@ -3,9 +3,9 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Row">
-        <image href="library-screen.figma-raster/502.png" x="119" y="61" width="217" height="90"/>
+        <image href="library-screen.figma-raster/484.png" x="119" y="61" width="217" height="90"/>
       </g>
       <g id="Row">
         <rect x="0" y="161" width="454" height="104" rx="52" ry="52" fill="#332E3C"/>
@@ -42,7 +42,7 @@
         </g>
       </g>
       <g id="Row">
-        <image href="library-screen.figma-raster/523.png" x="171" y="386" width="113" height="70"/>
+        <image href="library-screen.figma-raster/505.png" x="171" y="386" width="113" height="70"/>
       </g>
     </g>
   </g>

@@ -3,9 +3,9 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g id="Row">
-        <image href="ideal__default__smallround.figma-raster/33.png" x="116" y="51" width="153" height="94"/>
+        <image href="ideal__default__smallround.figma-raster/52.png" x="116" y="51" width="153" height="94"/>
       </g>
       <g id="ButtonGroupKt">
         <g id="Box">
@@ -30,7 +30,7 @@
           <rect x="22" y="298" width="340" height="92" rx="45.99" ry="45.99" fill="#332E3C"/>
         </g>
         <g id="AsyncImageKt">
-          <image href="ideal__default__smallround.figma-raster/45.png" x="47" y="316" width="57" height="56"/>
+          <image href="ideal__default__smallround.figma-raster/64.png" x="47" y="316" width="57" height="56"/>
         </g>
         <g id="Spacer" opacity="0.65">
         </g>
