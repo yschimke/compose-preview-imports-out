@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1050" height="267" viewBox="0 0 1050 267" text-rendering="geometricPrecision" font-family="sans-serif">
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1050" height="267" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+      <g id="Column">
+        <g id="Spacer">
           <image href="waveform-playback-view.figma-raster/338.png" x="0" y="0" width="1050" height="89"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Spacer">
           <image href="waveform-playback-view.figma-raster/339.png" x="0" y="89" width="1050" height="89"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Spacer">
           <image href="waveform-playback-view.figma-raster/340.png" x="0" y="178" width="1050" height="89"/>
         </g>
       </g>

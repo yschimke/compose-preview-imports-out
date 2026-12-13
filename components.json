@@ -12452,11 +12452,6 @@
                     "group": null
                 },
                 {
-                    "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemTextFieldValuePreview_Text_field_List_item_-_textfieldvalue",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "io.element.android.libraries.designsystem.components.media.WaveformPlaybackViewKt.WaveformPlaybackViewPreview_Day",
                     "componentId": null,
                     "group": null
@@ -12903,6 +12898,16 @@
                 },
                 {
                     "previewId": "io.element.android.libraries.designsystem.theme.components.SearchFieldKt.SearchFieldsLightPreview_Search_views",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.element.android.libraries.designsystem.theme.components.SecureTextFieldKt.SecureTextFieldsDarkPreview_TextFields",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.element.android.libraries.designsystem.theme.components.SecureTextFieldKt.SecureTextFieldsLightPreview_TextFields",
                     "componentId": null,
                     "group": null
                 },
@@ -22470,7 +22475,7 @@
                 "name": "TextFieldListItem",
                 "origin": "PROJECT",
                 "jvmName": "TextFieldListItem",
-                "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Ljava/lang/String;IILjava/lang/String;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;Landroidx/compose/runtime/Composer;II)V",
+                "descriptor": "(Ljava/lang/String;Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/ui/Modifier;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/input/KeyboardActionHandler;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/list/TextFieldListItem.kt",
                 "docs": "unavailable",
                 "receiver": null
@@ -22490,9 +22495,9 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
-                    "name": "text",
-                    "type": "String",
-                    "typeFqn": "kotlin.String",
+                    "name": "state",
+                    "type": "TextFieldState",
+                    "typeFqn": "androidx.compose.foundation.text.input.TextFieldState",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -22501,19 +22506,6 @@
                     "noArgFactory": null,
                     "scopeDslReceiver": null,
                     "lambdaReturnTypeFqn": null
-                },
-                {
-                    "name": "onTextChange",
-                    "type": "(String) -> Unit",
-                    "typeFqn": "kotlin.Function1",
-                    "hasDefault": false,
-                    "composableSlot": false,
-                    "composableSlotReceiver": null,
-                    "nullable": false,
-                    "noArgConstructible": false,
-                    "noArgFactory": null,
-                    "scopeDslReceiver": null,
-                    "lambdaReturnTypeFqn": "kotlin.Unit"
                 },
                 {
                     "name": "modifier",
@@ -22581,6 +22573,19 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
+                    "name": "supportingText",
+                    "type": "String?",
+                    "typeFqn": "kotlin.String",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
                     "name": "keyboardOptions",
                     "type": "KeyboardOptions",
                     "typeFqn": "androidx.compose.foundation.text.KeyboardOptions",
@@ -22594,13 +22599,13 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
-                    "name": "keyboardActions",
-                    "type": "KeyboardActions",
-                    "typeFqn": "androidx.compose.foundation.text.KeyboardActions",
+                    "name": "onKeyboardAction",
+                    "type": "KeyboardActionHandler?",
+                    "typeFqn": "androidx.compose.foundation.text.input.KeyboardActionHandler",
                     "hasDefault": true,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
-                    "nullable": false,
+                    "nullable": true,
                     "noArgConstructible": false,
                     "noArgFactory": null,
                     "scopeDslReceiver": null,
@@ -22616,11 +22621,9 @@
                 }
             ],
             "code": {
-                "call": "TextFieldListItem(placeholder = null, text = \"\", onTextChange = {})",
-                "imports": [
-                    "io.element.android.libraries.designsystem.components.list.TextFieldListItem"
-                ],
-                "refusedReason": null,
+                "call": null,
+                "imports": [],
+                "refusedReason": "no placeholder can be written for required parameter `state: TextFieldState`",
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -24264,6 +24267,11 @@
                     "group": null
                 },
                 {
+                    "previewId": "io.element.android.libraries.designsystem.theme.components.SecureTextFieldKt.SecureTextFieldsDarkPreview_TextFields",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "io.element.android.libraries.designsystem.theme.components.TextFieldKt.TextFieldsDarkPreview_TextFields",
                     "componentId": null,
                     "group": null
@@ -24761,6 +24769,11 @@
                     "group": null
                 },
                 {
+                    "previewId": "io.element.android.libraries.designsystem.theme.components.SecureTextFieldKt.SecureTextFieldsLightPreview_TextFields",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "io.element.android.libraries.designsystem.theme.components.TextFieldKt.TextFieldsLightPreview_TextFields",
                     "componentId": null,
                     "group": null
@@ -24948,11 +24961,6 @@
                 },
                 {
                     "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemEmptyPreview_Text_field_List_item_-_empty",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemTextFieldValuePreview_Text_field_List_item_-_textfieldvalue",
                     "componentId": null,
                     "group": null
                 },

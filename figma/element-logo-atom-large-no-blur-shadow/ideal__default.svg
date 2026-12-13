@@ -6,18 +6,18 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="730" height="730" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="Box">
           <rect x="0" y="0" width="730" height="730" fill="#E1E6EC"/>
-        <g id="ReusableComposeNode">
+        <g id="Box">
             <rect x="159" y="159" width="413" height="413" rx="114.5" ry="114.5" fill="none" stroke="#FFFFFF" stroke-width="1.31"/>
-          <g id="ReusableComposeNode" filter="url(#shadow-158)">
+          <g id="Box" filter="url(#shadow-158)">
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <rect x="158" y="158" width="415" height="415" rx="115.5" ry="115.5" fill="#FFFFFF" fill-opacity="0.4"/>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Image">
             <image href="ideal__default.figma-raster/102.png" x="221" y="221" width="289" height="289"/>
           </g>
         </g>

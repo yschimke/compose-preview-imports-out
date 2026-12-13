@@ -38,15 +38,15 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **238** |
-| Rendered images (PNG) | **313** |
-| Editable wireframes (SVG) | **226** |
-| Editable design vectors (figma-svg) | **237** |
-| Components with a11y greenlines | **90** |
+| Components | **237** |
+| Rendered images (PNG) | **312** |
+| Editable wireframes (SVG) | **225** |
+| Editable design vectors (figma-svg) | **236** |
+| Components with a11y greenlines | **99** |
 | Library | — |
-| Renderer | compose-preview 2.107.3 |
+| Renderer | compose-preview 2.109.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-02 |
+| Generated | 2026-12-13 |
 
 ## Components by group
 
@@ -56,7 +56,7 @@ customising the live render are two ends of one workflow.
 | Atoms | 17 |
 | Dialogs | 15 |
 | Components | 15 |
-| List items | 11 |
+| List items | 10 |
 | Preferences | 10 |
 | Avatars | 10 |
 | Molecules | 6 |

@@ -14506,7 +14506,7 @@
       "wireframe": "wireframes/filled-text-field-dark.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/FilledTextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 196,
+      "bodyLine": 99,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "FilledTextFieldDarkPreview",
       "parameters": [
@@ -14548,7 +14548,7 @@
       "wireframe": "wireframes/filled-text-field-light.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/FilledTextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 191,
+      "bodyLine": 94,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "FilledTextFieldLightPreview",
       "parameters": [
@@ -14590,7 +14590,7 @@
       "wireframe": "wireframes/filled-text-field-value-light.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/FilledTextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 223,
+      "bodyLine": 125,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "FilledTextFieldValueLightPreview",
       "parameters": [
@@ -14632,7 +14632,7 @@
       "wireframe": "wireframes/filled-text-field-value-text-field-dark.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/FilledTextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 228,
+      "bodyLine": 130,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "FilledTextFieldValueTextFieldDarkPreview",
       "parameters": [
@@ -16849,7 +16849,7 @@
       "wireframe": "wireframes/list-item-primary-action-with-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 429,
+      "bodyLine": 492,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemPrimaryActionWithIconPreview"
     },
@@ -16950,7 +16950,7 @@
       "wireframe": "wireframes/list-item-single-line-both-icons.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 420,
+      "bodyLine": 483,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineBothIconsPreview"
     },
@@ -17136,7 +17136,7 @@
       "wireframe": "wireframes/list-item-single-line-leading-checkbox.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 358,
+      "bodyLine": 421,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineLeadingCheckboxPreview"
     },
@@ -17237,7 +17237,7 @@
       "wireframe": "wireframes/list-item-single-line-leading-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 400,
+      "bodyLine": 463,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineLeadingIconPreview"
     },
@@ -17342,7 +17342,7 @@
       "wireframe": "wireframes/list-item-single-line-leading-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 372,
+      "bodyLine": 435,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineLeadingRadioButtonPreview"
     },
@@ -17600,7 +17600,7 @@
       "wireframe": "wireframes/list-item-single-line-leading-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 386,
+      "bodyLine": 449,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineLeadingSwitchPreview"
     },
@@ -17701,7 +17701,7 @@
       "wireframe": "wireframes/list-item-single-line-simple.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 288,
+      "bodyLine": 351,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineSimplePreview"
     },
@@ -17887,7 +17887,7 @@
       "wireframe": "wireframes/list-item-single-line-trailing-check-box.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 302,
+      "bodyLine": 365,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineTrailingCheckBoxPreview"
     },
@@ -17988,7 +17988,7 @@
       "wireframe": "wireframes/list-item-single-line-trailing-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 344,
+      "bodyLine": 407,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineTrailingIconPreview"
     },
@@ -18093,7 +18093,7 @@
       "wireframe": "wireframes/list-item-single-line-trailing-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 316,
+      "bodyLine": 379,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineTrailingRadioButtonPreview"
     },
@@ -18351,7 +18351,7 @@
       "wireframe": "wireframes/list-item-single-line-trailing-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 330,
+      "bodyLine": 393,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemSingleLineTrailingSwitchPreview"
     },
@@ -18452,7 +18452,7 @@
       "wireframe": "wireframes/list-item-three-lines-both-icons.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 406,
+      "bodyLine": 469,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesBothIconsPreview"
     },
@@ -18638,7 +18638,7 @@
       "wireframe": "wireframes/list-item-three-lines-leading-checkbox.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 350,
+      "bodyLine": 413,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesLeadingCheckboxPreview"
     },
@@ -18739,7 +18739,7 @@
       "wireframe": "wireframes/list-item-three-lines-leading-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 392,
+      "bodyLine": 455,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesLeadingIconPreview"
     },
@@ -18844,7 +18844,7 @@
       "wireframe": "wireframes/list-item-three-lines-leading-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 364,
+      "bodyLine": 427,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesLeadingRadioButtonPreview"
     },
@@ -19102,7 +19102,7 @@
       "wireframe": "wireframes/list-item-three-lines-leading-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 378,
+      "bodyLine": 441,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesLeadingSwitchPreview"
     },
@@ -19203,7 +19203,7 @@
       "wireframe": "wireframes/list-item-three-lines-simple.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 280,
+      "bodyLine": 343,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesSimplePreview"
     },
@@ -19389,7 +19389,7 @@
       "wireframe": "wireframes/list-item-three-lines-trailing-check-box.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 294,
+      "bodyLine": 357,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesTrailingCheckBoxPreview"
     },
@@ -19490,7 +19490,7 @@
       "wireframe": "wireframes/list-item-three-lines-trailing-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 336,
+      "bodyLine": 399,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesTrailingIconPreview"
     },
@@ -19595,7 +19595,7 @@
       "wireframe": "wireframes/list-item-three-lines-trailing-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 308,
+      "bodyLine": 371,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesTrailingRadioButtonPreview"
     },
@@ -19853,7 +19853,7 @@
       "wireframe": "wireframes/list-item-three-lines-trailing-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 322,
+      "bodyLine": 385,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemThreeLinesTrailingSwitchPreview"
     },
@@ -19954,7 +19954,7 @@
       "wireframe": "wireframes/list-item-two-lines-both-icons-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 501,
+      "bodyLine": 564,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesBothIconsErrorPreview"
     },
@@ -20055,7 +20055,7 @@
       "wireframe": "wireframes/list-item-two-lines-both-icons.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 413,
+      "bodyLine": 476,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesBothIconsPreview"
     },
@@ -20241,7 +20241,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-checkbox-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 473,
+      "bodyLine": 536,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingCheckboxErrorPreview"
     },
@@ -20427,7 +20427,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-checkbox.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 354,
+      "bodyLine": 417,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingCheckboxPreview"
     },
@@ -20528,7 +20528,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-icon-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 494,
+      "bodyLine": 557,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingIconErrorPreview"
     },
@@ -20629,7 +20629,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 396,
+      "bodyLine": 459,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingIconPreview"
     },
@@ -20734,7 +20734,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-radio-button-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 480,
+      "bodyLine": 543,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingRadioButtonErrorPreview"
     },
@@ -20839,7 +20839,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 368,
+      "bodyLine": 431,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingRadioButtonPreview"
     },
@@ -21097,7 +21097,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-switch-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 487,
+      "bodyLine": 550,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingSwitchErrorPreview"
     },
@@ -21355,7 +21355,7 @@
       "wireframe": "wireframes/list-item-two-lines-leading-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 382,
+      "bodyLine": 445,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesLeadingSwitchPreview"
     },
@@ -21456,7 +21456,7 @@
       "wireframe": "wireframes/list-item-two-lines-simple-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 438,
+      "bodyLine": 501,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesSimpleErrorPreview"
     },
@@ -21557,7 +21557,7 @@
       "wireframe": "wireframes/list-item-two-lines-simple.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 284,
+      "bodyLine": 347,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesSimplePreview"
     },
@@ -21743,7 +21743,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-check-box-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 444,
+      "bodyLine": 507,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingCheckBoxErrorPreview"
     },
@@ -21929,7 +21929,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-check-box.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 298,
+      "bodyLine": 361,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingCheckBoxPreview"
     },
@@ -22030,7 +22030,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-icon-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 465,
+      "bodyLine": 528,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingIconErrorPreview"
     },
@@ -22131,7 +22131,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-icon.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 340,
+      "bodyLine": 403,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingIconPreview"
     },
@@ -22236,7 +22236,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-radio-button-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 451,
+      "bodyLine": 514,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingRadioButtonErrorPreview"
     },
@@ -22341,7 +22341,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-radio-button.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 312,
+      "bodyLine": 375,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingRadioButtonPreview"
     },
@@ -22599,7 +22599,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-switch-error.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 458,
+      "bodyLine": 521,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingSwitchErrorPreview"
     },
@@ -22857,7 +22857,7 @@
       "wireframe": "wireframes/list-item-two-lines-trailing-switch.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/ListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 326,
+      "bodyLine": 389,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListItemTwoLinesTrailingSwitchPreview"
     },
@@ -24118,7 +24118,8 @@
           "height": 453,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/navigation-bar__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.theme.components.NavigationBarKt.NavigationBarPreview_App_Bars",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/navigation-bar__ideal__default.svg"
         }
       ],
       "greenlines": [
@@ -27736,7 +27737,8 @@
           "height": 2625,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/text-fields-dark__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.theme.components.TextFieldKt.TextFieldsDarkPreview_TextFields",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/text-fields-dark__ideal__default.svg"
         }
       ],
       "greenlines": [],
@@ -27855,7 +27857,7 @@
       "wireframe": "wireframes/text-fields-dark.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/TextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 372,
+      "bodyLine": 260,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "TextFieldsDarkPreview",
       "parameters": [
@@ -27887,7 +27889,8 @@
           "height": 2625,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/text-fields-light__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.theme.components.TextFieldKt.TextFieldsLightPreview_TextFields",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/text-fields-light__ideal__default.svg"
         }
       ],
       "greenlines": [],
@@ -28006,7 +28009,7 @@
       "wireframe": "wireframes/text-fields-light.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/theme/components/TextField.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 368,
+      "bodyLine": 256,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "TextFieldsLightPreview",
       "parameters": [
@@ -33153,7 +33156,8 @@
           "height": 1701,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/list-dialog-content__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.components.dialogs.ListDialogKt.ListDialogContentPreview_Dialogs",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/list-dialog-content__ideal__default.svg"
         }
       ],
       "greenlines": [
@@ -33413,7 +33417,7 @@
       "wireframe": "wireframes/list-dialog-content.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/dialogs/ListDialog.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 110,
+      "bodyLine": 111,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "ListDialogContentPreview"
     },
@@ -34593,7 +34597,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/mutiple-selection-list-item__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -34616,6 +34661,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34631,6 +34677,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34686,7 +34733,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/mutiple-selection-list-item-selected__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -34709,6 +34797,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34724,6 +34813,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34779,7 +34869,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/mutiple-selection-list-item-selected-trailing-content__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -34802,6 +34933,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34817,6 +34949,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34872,7 +35005,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/single-selection-list-item-custom-formattert__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -34895,6 +35069,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34910,6 +35085,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -34965,7 +35141,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/single-selection-list-item__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 147
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 147
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 169,
+              "width": 1028,
+              "height": 147
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 169,
+            "width": 1028,
+            "height": 147
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -34988,6 +35205,7 @@
             "width": 1028,
             "height": 147
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35003,6 +35221,7 @@
             "width": 1028,
             "height": 147
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35080,7 +35299,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/single-selection-list-item-selected-in-supporting-text__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -35103,6 +35363,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35118,6 +35379,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35173,7 +35435,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/single-selection-list-item-selected-in-trailing-content__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -35196,6 +35499,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35211,6 +35515,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35266,7 +35571,48 @@
           "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/single-selection-list-item-unselected-with-supporting-text__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 211,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 211,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -35289,6 +35635,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35304,6 +35651,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -35355,7 +35703,8 @@
           "height": 317,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/text-field-list-item-empty__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemEmptyPreview_Text_field_List_item_-_empty",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/text-field-list-item-empty__ideal__default.svg"
         }
       ],
       "greenlines": [],
@@ -35398,7 +35747,7 @@
       "wireframe": "wireframes/text-field-list-item-empty.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/list/TextFieldListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 82,
+      "bodyLine": 56,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "TextFieldListItemEmptyPreview",
       "parameters": [
@@ -35435,7 +35784,8 @@
           "height": 317,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/text-field-list-item__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemPreview_Text_field_List_item_-_text",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/text-field-list-item__ideal__default.svg"
         }
       ],
       "greenlines": [],
@@ -35478,7 +35828,7 @@
       "wireframe": "wireframes/text-field-list-item.svg",
       "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/list/TextFieldListItem.kt",
       "sourceModule": ":libraries:designsystem",
-      "bodyLine": 94,
+      "bodyLine": 67,
       "sourceDirectory": "libraries/designsystem",
       "sourceFunction": "TextFieldListItemPreview",
       "parameters": [
@@ -35487,12 +35837,8 @@
           "type": "String?"
         },
         {
-          "name": "text",
-          "type": "String"
-        },
-        {
-          "name": "onTextChange",
-          "type": "(String) -> Unit"
+          "name": "state",
+          "type": "TextFieldState"
         },
         {
           "name": "modifier",
@@ -35520,94 +35866,19 @@
           "hasDefault": true
         },
         {
+          "name": "supportingText",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
           "name": "keyboardOptions",
           "type": "KeyboardOptions",
           "hasDefault": true
         },
         {
-          "name": "keyboardActions",
-          "type": "KeyboardActions",
+          "name": "onKeyboardAction",
+          "type": "KeyboardActionHandler?",
           "hasDefault": true
-        }
-      ]
-    },
-    {
-      "componentId": "text-field-list-item-text-field-value",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/text-field-list-item-text-field-value/ideal__default.png",
-          "state": "default",
-          "width": 1050,
-          "height": 317,
-          "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/text-field-list-item-text-field-value__ideal__default",
-          "previewId": "io.element.android.libraries.designsystem.components.list.TextFieldListItemKt.TextFieldListItemTextFieldValuePreview_Text_field_List_item_-_textfieldvalue",
-          "density": 2.625
-        }
-      ],
-      "greenlines": [],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 11,
-            "y": 11,
-            "width": 1028,
-            "height": 295
-          },
-          "padding": {
-            "start": 4,
-            "top": 4,
-            "end": 4,
-            "bottom": 4
-          }
-        },
-        {
-          "bounds": {
-            "x": 11,
-            "y": 11,
-            "width": 1028,
-            "height": 142
-          },
-          "cornerRadius": 4
-        },
-        {
-          "bounds": {
-            "x": 11,
-            "y": 164,
-            "width": 1028,
-            "height": 142
-          },
-          "cornerRadius": 4
-        }
-      ],
-      "group": "List items",
-      "caption": "Text field list item — text field value. TextFieldListItem.kt",
-      "wireframe": "wireframes/text-field-list-item-text-field-value.svg",
-      "sourceFile": "src/main/kotlin/io/element/android/libraries/designsystem/components/list/TextFieldListItem.kt",
-      "sourceModule": ":libraries:designsystem",
-      "bodyLine": 106,
-      "sourceDirectory": "libraries/designsystem",
-      "sourceFunction": "TextFieldListItemTextFieldValuePreview",
-      "parameters": [
-        {
-          "name": "showBackground",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "vertical",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "drawableFallbackForImages",
-          "type": "Int",
-          "hasDefault": true
-        },
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
         }
       ]
     },
@@ -36364,10 +36635,132 @@
           "height": 2079,
           "livePreview": "https://preview.coo.ee/element-hq-element-x-android/p/preference-dropdown__ideal__default",
           "previewId": "io.element.android.libraries.designsystem.components.preferences.PreferenceDropdownKt.PreferenceDropdownPreview_Preferences",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/element-hq-element-x-android/render/preference-dropdown__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 11,
+              "width": 1028,
+              "height": 660
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 11,
+            "width": 1028,
+            "height": 660
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 671,
+              "width": 1028,
+              "height": 462
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 671,
+            "width": 1028,
+            "height": 462
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 1133,
+              "width": 1028,
+              "height": 323
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 1133,
+            "width": 1028,
+            "height": 323
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 1467,
+              "width": 1028,
+              "height": 223
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 1467,
+            "width": 1028,
+            "height": 223
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 1690,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 1690,
+            "width": 1028,
+            "height": 189
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 11,
+              "y": 1879,
+              "width": 1028,
+              "height": 189
+            }
+          },
+          "bounds": {
+            "x": 11,
+            "y": 1879,
+            "width": 1028,
+            "height": 189
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
@@ -36390,6 +36783,7 @@
             "width": 1028,
             "height": 660
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -36405,6 +36799,7 @@
             "width": 1028,
             "height": 462
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -36420,6 +36815,7 @@
             "width": 1028,
             "height": 323
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -36435,6 +36831,7 @@
             "width": 1028,
             "height": 223
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -36450,6 +36847,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -36465,6 +36863,7 @@
             "width": 1028,
             "height": 189
           },
+          "role": "Button",
           "padding": {
             "start": 16,
             "top": 10,
@@ -45256,8 +45655,8 @@
       ]
     }
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T03:22:30.673Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-13T07:37:03.940Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -45273,7 +45672,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "element-hq/element-x-android",
-    "ref": "b3f6920210cb4827198b01149008ffa63dd515bb",
+    "ref": "ecec98d33b7786b41c9bba420da893f431036f67",
     "module": ":libraries:designsystem"
   }
 }

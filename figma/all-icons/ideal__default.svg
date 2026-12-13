@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1501" viewBox="0 0 1050 1501" text-rendering="geometricPrecision" font-family="sans-serif">
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="1050" height="1501" fill="#FFFFFF"/>
-      <g id="ReusableComposeNode">
+      <g id="SubcomposeLayout">
         <g id="BoxKt">
           <g transform="translate(18.5 5) scale(2.62 2.62)">
             <path d="m12 4.236 l-6 3 L6 12 c 0 5.156 4.239 7.254 6 7.898 c 1.761 -0.644 6 -2.742 6 -7.898 L18 7.236 Z M11.106 2.447 a 2 2 0 0 1 1.788 0 l6 3 A 2 2 0 0 1 20 7.236 L20 12 c 0 6.742 -5.773 9.246 -7.51 9.846 c -0.32 0.111 -0.66 0.111 -0.98 0 C 9.774 21.246 4 18.743 4 12 L4 7.236 a 2 2 0 0 1 1.106 -1.789 Z" fill="#1B1D22" fill-rule="evenodd"/>
