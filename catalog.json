@@ -479,7 +479,17 @@
       "sourceModule": ":feature:home",
       "bodyLine": 34,
       "sourceDirectory": "feature/home",
-      "sourceFunction": "HomePreview"
+      "sourceFunction": "HomePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "feed",
@@ -551,7 +561,17 @@
       "sourceModule": ":feature:feed",
       "bodyLine": 30,
       "sourceDirectory": "feature/feed",
-      "sourceFunction": "FeedPreview"
+      "sourceFunction": "FeedPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "list",
@@ -743,7 +763,17 @@
       "sourceModule": ":feature:list",
       "bodyLine": 30,
       "sourceDirectory": "feature/list",
-      "sourceFunction": "ListPreview"
+      "sourceFunction": "ListPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "posts",
@@ -873,7 +903,17 @@
       "sourceModule": ":feature:posts",
       "bodyLine": 31,
       "sourceDirectory": "feature/posts",
-      "sourceFunction": "PostsPreview"
+      "sourceFunction": "PostsPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "post-detail",
@@ -1060,7 +1100,17 @@
       "sourceModule": ":feature:post-detail",
       "bodyLine": 30,
       "sourceDirectory": "feature/post-detail",
-      "sourceFunction": "PostDetailPreview"
+      "sourceFunction": "PostDetailPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "quote-thread",
@@ -1208,7 +1258,17 @@
       "sourceModule": ":feature:quote-thread",
       "bodyLine": 30,
       "sourceDirectory": "feature/quote-thread",
-      "sourceFunction": "QuoteThreadPreview"
+      "sourceFunction": "QuoteThreadPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "gallery",
@@ -1252,7 +1312,17 @@
       "sourceModule": ":feature:gallery",
       "bodyLine": 31,
       "sourceDirectory": "feature/gallery",
-      "sourceFunction": "GalleryPreview"
+      "sourceFunction": "GalleryPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "profile",
@@ -1943,7 +2013,17 @@
       "sourceModule": ":feature:profile",
       "bodyLine": 36,
       "sourceDirectory": "feature/profile",
-      "sourceFunction": "ProfilePreview"
+      "sourceFunction": "ProfilePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "edit-profile",
@@ -2350,7 +2430,17 @@
       "sourceModule": ":feature:edit-profile",
       "bodyLine": 33,
       "sourceDirectory": "feature/edit-profile",
-      "sourceFunction": "EditProfilePreview"
+      "sourceFunction": "EditProfilePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "profiles",
@@ -2376,7 +2466,17 @@
       "sourceModule": ":feature:profiles",
       "bodyLine": 35,
       "sourceDirectory": "feature/profiles",
-      "sourceFunction": "ProfilesPreview"
+      "sourceFunction": "ProfilesPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "search",
@@ -2502,7 +2602,17 @@
       "sourceModule": ":feature:search",
       "bodyLine": 30,
       "sourceDirectory": "feature/search",
-      "sourceFunction": "SearchPreview"
+      "sourceFunction": "SearchPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "compose",
@@ -2815,7 +2925,17 @@
       "sourceModule": ":feature:compose",
       "bodyLine": 37,
       "sourceDirectory": "feature/compose",
-      "sourceFunction": "ComposePreview"
+      "sourceFunction": "ComposePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "messages",
@@ -2948,7 +3068,17 @@
       "sourceModule": ":feature:messages",
       "bodyLine": 30,
       "sourceDirectory": "feature/messages",
-      "sourceFunction": "MessagesPreview"
+      "sourceFunction": "MessagesPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "message-list",
@@ -3227,7 +3357,17 @@
       "sourceModule": ":feature:conversation",
       "bodyLine": 35,
       "sourceDirectory": "feature/conversation",
-      "sourceFunction": "ConversationRoutePreview"
+      "sourceFunction": "ConversationRoutePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "conversation-font-scale",
@@ -3405,28 +3545,19 @@
           "bounds": {
             "x": 0,
             "y": 0,
-            "width": 1050,
-            "height": 2100
+            "width": 0,
+            "height": 0
           },
           "cornerRadius": 16
         },
         {
           "bounds": {
-            "x": 462,
-            "y": 42,
-            "width": 126,
-            "height": 126
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
           },
-          "cornerRadius": 24
-        },
-        {
-          "bounds": {
-            "x": 462,
-            "y": 42,
-            "width": 126,
-            "height": 126
-          },
-          "cornerRadius": 24
+          "cornerRadius": 16
         },
         {
           "bounds": {
@@ -3521,7 +3652,17 @@
       "sourceModule": ":feature:notifications",
       "bodyLine": 30,
       "sourceDirectory": "feature/notifications",
-      "sourceFunction": "NotificationsPreview"
+      "sourceFunction": "NotificationsPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "notification-settings",
@@ -3654,7 +3795,17 @@
       "sourceModule": ":feature:notification-settings",
       "bodyLine": 30,
       "sourceDirectory": "feature/notification-settings",
-      "sourceFunction": "NotificationSettingsPreview"
+      "sourceFunction": "NotificationSettingsPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "inference",
@@ -4131,7 +4282,17 @@
       "sourceModule": ":feature:inference",
       "bodyLine": 42,
       "sourceDirectory": "feature/inference",
-      "sourceFunction": "InferencePreview"
+      "sourceFunction": "InferencePreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "model-card-memory-warning",
@@ -4270,7 +4431,43 @@
       "sourceModule": ":feature:inference",
       "bodyLine": 94,
       "sourceDirectory": "feature/inference",
-      "sourceFunction": "ModelCardMemoryWarningPreview"
+      "sourceFunction": "ModelCardMemoryWarningPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "engineState",
+          "type": "EngineState?"
+        },
+        {
+          "name": "item",
+          "type": "ModelItem"
+        },
+        {
+          "name": "downloadEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onLoad",
+          "type": "(LoadedModel) -> Unit"
+        },
+        {
+          "name": "onDownload",
+          "type": "(External) -> Unit"
+        },
+        {
+          "name": "onCancel",
+          "type": "(External) -> Unit"
+        },
+        {
+          "name": "onDelete",
+          "type": "(External) -> Unit"
+        }
+      ]
     },
     {
       "componentId": "inference-sheet",
@@ -4306,7 +4503,13 @@
       "sourceModule": ":ui:sheets",
       "bodyLine": 13,
       "sourceDirectory": "ui/sheets",
-      "sourceFunction": "InferenceSheetPreview"
+      "sourceFunction": "InferenceSheetPreview",
+      "parameters": [
+        {
+          "name": "state",
+          "type": "InferenceSheetState"
+        }
+      ]
     },
     {
       "componentId": "splash",
@@ -4331,7 +4534,17 @@
       "sourceModule": ":feature:splash",
       "bodyLine": 30,
       "sourceDirectory": "feature/splash",
-      "sourceFunction": "SplashPreview"
+      "sourceFunction": "SplashPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "sign-in",
@@ -4684,7 +4897,17 @@
       "sourceModule": ":feature:auth",
       "bodyLine": 30,
       "sourceDirectory": "feature/auth",
-      "sourceFunction": "SignInPreview"
+      "sourceFunction": "SignInPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "settings",
@@ -4802,7 +5025,17 @@
       "sourceModule": ":feature:settings",
       "bodyLine": 30,
       "sourceDirectory": "feature/settings",
-      "sourceFunction": "SettingsPreview"
+      "sourceFunction": "SettingsPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "moderation",
@@ -4997,7 +5230,17 @@
       "sourceModule": ":feature:moderation",
       "bodyLine": 30,
       "sourceDirectory": "feature/moderation",
-      "sourceFunction": "ModerationPreview"
+      "sourceFunction": "ModerationPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "atmosphere-app",
@@ -5083,7 +5326,17 @@
       "sourceModule": ":feature:atmosphereapp",
       "bodyLine": 30,
       "sourceDirectory": "feature/atmosphereapp",
-      "sourceFunction": "AtmosphereAppPreview"
+      "sourceFunction": "AtmosphereAppPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "tasks",
@@ -5264,7 +5517,17 @@
       "sourceModule": ":feature:tasks",
       "bodyLine": 30,
       "sourceDirectory": "feature/tasks",
-      "sourceFunction": "TasksPreview"
+      "sourceFunction": "TasksPreview",
+      "parameters": [
+        {
+          "name": "route",
+          "type": "Route"
+        },
+        {
+          "name": "paneScaffoldState",
+          "type": "PaneScaffoldState"
+        }
+      ]
     },
     {
       "componentId": "morphing-loader",
@@ -5289,7 +5552,18 @@
       "sourceModule": ":ui:core",
       "bodyLine": 40,
       "sourceDirectory": "ui/core",
-      "sourceFunction": "MorphingLoaderPreview"
+      "sourceFunction": "MorphingLoaderPreview",
+      "parameters": [
+        {
+          "name": "state",
+          "type": "MorphingLoaderState"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "morphing-loader-hidden-trace",
@@ -5314,7 +5588,18 @@
       "sourceModule": ":ui:core",
       "bodyLine": 90,
       "sourceDirectory": "ui/core",
-      "sourceFunction": "MorphingLoaderHiddenTracePreview"
+      "sourceFunction": "MorphingLoaderHiddenTracePreview",
+      "parameters": [
+        {
+          "name": "state",
+          "type": "MorphingLoaderState"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "halo",
@@ -5359,7 +5644,43 @@
       "sourceModule": ":ui:core",
       "bodyLine": 45,
       "sourceDirectory": "ui/core",
-      "sourceFunction": "HaloPreview"
+      "sourceFunction": "HaloPreview",
+      "parameters": [
+        {
+          "name": "shape",
+          "type": "Shape"
+        },
+        {
+          "name": "colors",
+          "type": "List<Color>",
+          "hasDefault": true
+        },
+        {
+          "name": "width",
+          "type": "Dp",
+          "hasDefault": true
+        },
+        {
+          "name": "mode",
+          "type": "HaloMode",
+          "hasDefault": true
+        },
+        {
+          "name": "repeatable",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "passes",
+          "type": "Int",
+          "hasDefault": true
+        },
+        {
+          "name": "durationMillis",
+          "type": "Int",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "androidApp/AppAndroidPreview",
@@ -5906,8 +6227,8 @@
       "sourceFunction": "MatteControlsDarkPreview"
     }
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T04:19:59.638Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T04:33:20.967Z",
   "display": {
     "hero": "home"
   },
@@ -6082,7 +6403,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "tunjid/heron",
-    "ref": "b07f7e51684e772b2cb9a49ae2a4dabf53009a40",
+    "ref": "b014d7953228737ffd1d99b6a6f2adaa4288acf7",
     "module": ""
   }
 }
