@@ -7,26 +7,116 @@
     "ref": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
     "module": ":app"
   },
-  "generatedAt": "2026-12-09T02:45:07.510Z",
+  "generatedAt": "2026-12-16T02:41:47.504Z",
   "mappings": [
     {
       "componentId": "Conversation/Screen",
       "figmaLayerName": "Conversation/Screen",
-      "componentName": "ConversationPreview",
+      "componentName": "ConversationContent",
       "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/conversation/Conversation.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ConversationPreview",
+      "codeSnippet": "ConversationContent(\n    uiState = TODO(\"ConversationUiState\"),\n    navigateToProfile = TODO(\"(String) -> Unit\"),\n)",
+      "imports": [
+        "import com.example.compose.jetchat.conversation.ConversationContent"
+      ],
+      "parameters": [
+        {
+          "name": "uiState",
+          "type": "ConversationUiState",
+          "typeFqn": "com.example.compose.jetchat.conversation.ConversationUiState",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "navigateToProfile",
+          "type": "(String) -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "typeFqn": "androidx.compose.ui.Modifier",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onNavIconPressed",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        },
+        {
+          "name": "onMessageLikeToggled",
+          "type": "(String) -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/conversation-screen.svg"
     },
     {
       "componentId": "Profile/Screen",
       "figmaLayerName": "Profile/Screen",
-      "componentName": "ProfilePreview340",
-      "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/profile/Previews.kt",
+      "componentName": "ProfileScreen",
+      "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/profile/Profile.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ProfilePreview340",
+      "codeSnippet": "ProfileScreen(\n    userData = TODO(\"ProfileScreenState\"),\n)",
+      "imports": [
+        "import com.example.compose.jetchat.profile.ProfileScreen"
+      ],
+      "parameters": [
+        {
+          "name": "userData",
+          "type": "ProfileScreenState",
+          "typeFqn": "com.example.compose.jetchat.profile.ProfileScreenState",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        }
+      ],
       "figmaSvg": "figma/profile-screen.svg"
     },
     {
@@ -184,41 +274,286 @@
     {
       "componentId": "Profile/FAB",
       "figmaLayerName": "Profile/FAB",
-      "componentName": "ProfileFabPreview",
+      "componentName": "ProfileFab",
       "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/profile/Profile.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ProfileFabPreview",
+      "codeSnippet": "ProfileFab(\n    extended = TODO(\"Boolean\"),\n    userIsMe = TODO(\"Boolean\"),\n)",
+      "imports": [
+        "import com.example.compose.jetchat.profile.ProfileFab"
+      ],
+      "parameters": [
+        {
+          "name": "extended",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "userIsMe",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "typeFqn": "androidx.compose.ui.Modifier",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onFabClicked",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/compose-samples-jetchat/render/profile-fab__ideal__default.svg"
     },
     {
       "componentId": "Chrome/App bar",
       "figmaLayerName": "Chrome/App bar",
-      "componentName": "JetchatAppBarPreview",
+      "componentName": "JetchatAppBar",
       "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/components/JetchatAppBar.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "JetchatAppBarPreview",
+      "codeSnippet": "JetchatAppBar(\n    title = { },\n)",
+      "imports": [
+        "import com.example.compose.jetchat.components.JetchatAppBar"
+      ],
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "typeFqn": "androidx.compose.ui.Modifier",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "scrollBehavior",
+          "type": "TopAppBarScrollBehavior?",
+          "typeFqn": "androidx.compose.material3.TopAppBarScrollBehavior",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": true,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onNavIconPressed",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        },
+        {
+          "name": "title",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        },
+        {
+          "name": "actions",
+          "type": "RowScope.() -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": true,
+          "composableSlot": true,
+          "composableSlotReceiver": "androidx.compose.foundation.layout.RowScope",
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        },
+        {
+          "name": "navigationIcon",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/compose-samples-jetchat/render/chrome-app-bar__ideal__default.svg"
     },
     {
       "componentId": "Chrome/Drawer",
       "figmaLayerName": "Chrome/Drawer",
-      "componentName": "DrawerPreview",
+      "componentName": "JetchatDrawerContent",
       "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "DrawerPreview",
+      "codeSnippet": "JetchatDrawerContent(\n    selectedKey = TODO(\"NavKey\"),\n    onNavigate = TODO(\"(NavKey) -> Unit\"),\n)",
+      "imports": [
+        "import com.example.compose.jetchat.components.JetchatDrawerContent"
+      ],
+      "parameters": [
+        {
+          "name": "selectedKey",
+          "type": "NavKey",
+          "typeFqn": "androidx.navigation3.runtime.NavKey",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onNavigate",
+          "type": "(NavKey) -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/chrome-drawer.svg"
     },
     {
       "componentId": "Chrome/Channel bar",
       "figmaLayerName": "Chrome/Channel bar",
-      "componentName": "ChannelBarPrev",
+      "componentName": "ChannelNameBar",
       "source": "https://github.com/android/compose-samples/blob/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/app/src/main/java/com/example/compose/jetchat/conversation/Conversation.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ChannelBarPrev",
+      "codeSnippet": "ChannelNameBar(\n    channelName = TODO(\"String\"),\n    channelMembers = TODO(\"Int\"),\n)",
+      "imports": [
+        "import com.example.compose.jetchat.conversation.ChannelNameBar"
+      ],
+      "parameters": [
+        {
+          "name": "channelName",
+          "type": "String",
+          "typeFqn": "kotlin.String",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "channelMembers",
+          "type": "Int",
+          "typeFqn": "kotlin.Int",
+          "hasDefault": false,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "typeFqn": "androidx.compose.ui.Modifier",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "scrollBehavior",
+          "type": "TopAppBarScrollBehavior?",
+          "typeFqn": "androidx.compose.material3.TopAppBarScrollBehavior",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": true,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onNavIconPressed",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/chrome-channel-bar.svg"
     }
   ]
