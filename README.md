@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **6** |
 | Components with a11y greenlines | **4** |
 | Library | `Jetpack Compose Material + Home Assistant theme` |
-| Renderer | compose-preview 2.109.2 |
+| Renderer | compose-preview 2.112.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-13 |
+| Generated | 2026-12-16 |
 
 ## Components by group
 

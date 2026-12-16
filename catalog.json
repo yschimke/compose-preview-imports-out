@@ -2597,14 +2597,30 @@
       "sourceModule": ":app",
       "bodyLine": 58,
       "sourceDirectory": "app",
-      "sourceFunction": "IconDialogPreview"
+      "sourceFunction": "IconDialogPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "iconFilter",
+          "type": "IconFilter",
+          "hasDefault": true
+        },
+        {
+          "name": "onSelect",
+          "type": "(MdiIcon) -> Unit"
+        }
+      ]
     }
   ],
   "library": [
     "Jetpack Compose Material + Home Assistant theme"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-13T07:36:29.459Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T03:06:40.021Z",
   "display": {
     "surface": "light",
     "hero": "Settings/Wear companion"
@@ -2624,7 +2640,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "6f70bb0064e77ae7df98bb4d19ab8cac4d4c166c",
+    "ref": "f353b3cb394d1cdb6a4d4462aad2b3699db4764e",
     "module": ":app"
   }
 }
