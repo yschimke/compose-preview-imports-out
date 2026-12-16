@@ -873,7 +873,36 @@
       "sourceModule": ":app",
       "bodyLine": 74,
       "sourceDirectory": "Reply/app",
-      "sourceFunction": "ReplyAppPreview"
+      "sourceFunction": "ReplyAppPreview",
+      "parameters": [
+        {
+          "name": "windowSize",
+          "type": "WindowSizeClass"
+        },
+        {
+          "name": "displayFeatures",
+          "type": "List<DisplayFeature>"
+        },
+        {
+          "name": "replyHomeUIState",
+          "type": "ReplyHomeUIState"
+        },
+        {
+          "name": "closeDetailScreen",
+          "type": "() -> Unit",
+          "hasDefault": true
+        },
+        {
+          "name": "navigateToDetail",
+          "type": "(Long, ReplyContentType) -> Unit",
+          "hasDefault": true
+        },
+        {
+          "name": "toggleSelectedEmail",
+          "type": "(Long) -> Unit",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "States/Coming soon",
@@ -945,8 +974,8 @@
     "androidx.compose.material3:material3",
     "androidx.compose.material3.adaptive:adaptive"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T02:53:40.141Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T02:46:52.556Z",
   "display": {
     "surface": "light",
     "hero": "Adaptive/Phone"
