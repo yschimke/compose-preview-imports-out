@@ -19,6 +19,26 @@
   ],
   "revisions": [
     {
+      "commit": "71f5cddbde5dccebdfd383ea942dfde06eb1e550",
+      "previews": [
+        "chrome-time-text__ideal__default__compact",
+        "chrome-time-text__ideal__disconnected__compact",
+        "episodes-episode-chip__ideal__default",
+        "playback-marquee-media-display__ideal__default",
+        "screens-playback-effects__ideal__default__compact",
+        "screens-settings__ideal__checked__compact",
+        "screens-settings__ideal__default__compact",
+        "sign-in-phone-instructions__ideal__default",
+        "sign-in-phone-instructions__ideal__login-failed",
+        "sign-in-phone-instructions__ideal__no-connection",
+        "sign-in-phone-instructions__ideal__success",
+        "sign-in-phone-instructions__ideal__syncing",
+        "states-loading__ideal__default__compact",
+        "states-no-content__ideal__default__compact",
+        "states-notification__ideal__default"
+      ]
+    },
+    {
       "commit": "d9588ba8ebf66f0e215ec7e1535e4cd17af88007",
       "previews": [
         "chrome-time-text__ideal__default__compact",
@@ -200,26 +220,6 @@
     },
     {
       "commit": "956d131787f2b02d7a11b2cd25f93417c8b84133",
-      "previews": [
-        "chrome-time-text__ideal__default__compact",
-        "chrome-time-text__ideal__disconnected__compact",
-        "episodes-episode-chip__ideal__default",
-        "playback-marquee-media-display__ideal__default",
-        "screens-playback-effects__ideal__default__compact",
-        "screens-settings__ideal__checked__compact",
-        "screens-settings__ideal__default__compact",
-        "sign-in-phone-instructions__ideal__default",
-        "sign-in-phone-instructions__ideal__login-failed",
-        "sign-in-phone-instructions__ideal__no-connection",
-        "sign-in-phone-instructions__ideal__success",
-        "sign-in-phone-instructions__ideal__syncing",
-        "states-loading__ideal__default__compact",
-        "states-no-content__ideal__default__compact",
-        "states-notification__ideal__default"
-      ]
-    },
-    {
-      "commit": "f449a372606c53120eba77888c380802df8874d7",
       "previews": [
         "chrome-time-text__ideal__default__compact",
         "chrome-time-text__ideal__disconnected__compact",
