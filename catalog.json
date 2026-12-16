@@ -59,7 +59,49 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 65,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewPrimaryButtonEnabled"
+      "sourceFunction": "PreviewPrimaryButtonEnabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "primary-button-disabled",
@@ -117,7 +159,49 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 71,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewPrimaryButtonDisabled"
+      "sourceFunction": "PreviewPrimaryButtonDisabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "variant-button",
@@ -175,7 +259,48 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 53,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewVariantButtonEnabled"
+      "sourceFunction": "PreviewVariantButtonEnabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "background",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "icon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "variant-button-disabled",
@@ -233,7 +358,48 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 59,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewVariantButtonDisabled"
+      "sourceFunction": "PreviewVariantButtonDisabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "background",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "icon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "negative-button",
@@ -291,7 +457,43 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 41,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewNegativeButtonEnabled"
+      "sourceFunction": "PreviewNegativeButtonEnabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "negative-button-disabled",
@@ -349,7 +551,43 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 47,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewNegativeButtonDisabled"
+      "sourceFunction": "PreviewNegativeButtonDisabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "text-button",
@@ -407,7 +645,59 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 77,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewTextButtonEnabled"
+      "sourceFunction": "PreviewTextButtonEnabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "textStyle",
+          "type": "TextStyle",
+          "hasDefault": true
+        },
+        {
+          "name": "textDecoration",
+          "type": "TextDecoration",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "text-button-disabled",
@@ -465,7 +755,59 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 83,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewTextButtonDisabled"
+      "sourceFunction": "PreviewTextButtonDisabled",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ButtonColors",
+          "hasDefault": true
+        },
+        {
+          "name": "textStyle",
+          "type": "TextStyle",
+          "hasDefault": true
+        },
+        {
+          "name": "textDecoration",
+          "type": "TextDecoration",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isLoading",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingIcon",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "checkbox",
@@ -494,29 +836,32 @@
       "sourceFunction": "PreviewCheckbox",
       "parameters": [
         {
+          "name": "checked",
+          "type": "Boolean"
+        },
+        {
+          "name": "onCheckedChange",
+          "type": "((Boolean) -> Unit)?"
+        },
+        {
           "name": "modifier",
           "type": "Modifier",
           "hasDefault": true
         },
         {
-          "name": "spacing",
-          "type": "Dp",
+          "name": "enabled",
+          "type": "Boolean",
           "hasDefault": true
         },
         {
-          "name": "verticalAlignment",
-          "type": "Vertical",
+          "name": "colors",
+          "type": "CheckboxColors",
           "hasDefault": true
         },
         {
-          "name": "horizontalAlignment",
-          "type": "Horizontal",
+          "name": "interactionSource",
+          "type": "MutableInteractionSource?",
           "hasDefault": true
-        },
-        {
-          "name": "content",
-          "type": "ColumnScope.() -> Unit",
-          "composableSlot": true
         }
       ]
     },
@@ -628,28 +973,37 @@
       "sourceFunction": "PreviewMullvadSwitch",
       "parameters": [
         {
+          "name": "checked",
+          "type": "Boolean"
+        },
+        {
+          "name": "onCheckedChange",
+          "type": "((Boolean) -> Unit)?"
+        },
+        {
           "name": "modifier",
           "type": "Modifier",
           "hasDefault": true
         },
         {
-          "name": "spacing",
-          "type": "Dp",
+          "name": "enabled",
+          "type": "Boolean",
           "hasDefault": true
         },
         {
-          "name": "verticalAlignment",
-          "type": "Vertical",
+          "name": "colors",
+          "type": "SwitchColors",
           "hasDefault": true
         },
         {
-          "name": "horizontalAlignment",
-          "type": "Horizontal",
+          "name": "interactionSource",
+          "type": "MutableInteractionSource",
           "hasDefault": true
         },
         {
           "name": "content",
-          "type": "ColumnScope.() -> Unit",
+          "type": "(() -> Unit)?",
+          "hasDefault": true,
           "composableSlot": true
         }
       ]
@@ -1143,29 +1497,51 @@
       "sourceFunction": "PreviewMullvadFeatureChip",
       "parameters": [
         {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "state",
+          "type": "ChipState"
+        },
+        {
           "name": "modifier",
           "type": "Modifier",
           "hasDefault": true
         },
         {
-          "name": "spacing",
-          "type": "Dp",
+          "name": "icon",
+          "type": "ImageVector?",
           "hasDefault": true
         },
         {
-          "name": "verticalAlignment",
-          "type": "Vertical",
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "containerColor",
+          "type": "Color",
           "hasDefault": true
         },
         {
-          "name": "horizontalAlignment",
-          "type": "Horizontal",
+          "name": "borderColor",
+          "type": "Color",
           "hasDefault": true
         },
         {
-          "name": "content",
-          "type": "ColumnScope.() -> Unit",
-          "composableSlot": true
+          "name": "highlightBorderColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "labelColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "iconColor",
+          "type": "Color",
+          "hasDefault": true
         }
       ]
     },
@@ -1284,7 +1660,81 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 350,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewLeadingListItem"
+      "sourceFunction": "PreviewLeadingListItem",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "hierarchy",
+          "type": "Hierarchy",
+          "hasDefault": true
+        },
+        {
+          "name": "position",
+          "type": "Position",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ListItemColors",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundAlpha",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "testTag",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "mainClickArea",
+          "type": "ListItemClickArea",
+          "hasDefault": true
+        },
+        {
+          "name": "onClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onLongClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "list-item-leading-content",
@@ -1401,7 +1851,81 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 305,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewLeadingContentListItem"
+      "sourceFunction": "PreviewLeadingContentListItem",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "hierarchy",
+          "type": "Hierarchy",
+          "hasDefault": true
+        },
+        {
+          "name": "position",
+          "type": "Position",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ListItemColors",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundAlpha",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "testTag",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "mainClickArea",
+          "type": "ListItemClickArea",
+          "hasDefault": true
+        },
+        {
+          "name": "onClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onLongClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "list-item-trailing",
@@ -1503,7 +2027,81 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 385,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewTrailingListItem"
+      "sourceFunction": "PreviewTrailingListItem",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "hierarchy",
+          "type": "Hierarchy",
+          "hasDefault": true
+        },
+        {
+          "name": "position",
+          "type": "Position",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ListItemColors",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundAlpha",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "testTag",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "mainClickArea",
+          "type": "ListItemClickArea",
+          "hasDefault": true
+        },
+        {
+          "name": "onClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onLongClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "list-item-hierarchy",
@@ -1605,7 +2203,81 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 419,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewHierarchyListItem"
+      "sourceFunction": "PreviewHierarchyListItem",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "hierarchy",
+          "type": "Hierarchy",
+          "hasDefault": true
+        },
+        {
+          "name": "position",
+          "type": "Position",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ListItemColors",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundAlpha",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "testTag",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "mainClickArea",
+          "type": "ListItemClickArea",
+          "hasDefault": true
+        },
+        {
+          "name": "onClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onLongClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "list-item-positions",
@@ -1707,7 +2379,81 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 454,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewListItemPositions"
+      "sourceFunction": "PreviewListItemPositions",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "hierarchy",
+          "type": "Hierarchy",
+          "hasDefault": true
+        },
+        {
+          "name": "position",
+          "type": "Position",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "ListItemColors",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundAlpha",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "testTag",
+          "type": "String?",
+          "hasDefault": true
+        },
+        {
+          "name": "mainClickArea",
+          "type": "ListItemClickArea",
+          "hasDefault": true
+        },
+        {
+          "name": "onClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "onLongClick",
+          "type": "(() -> Unit)?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "trailingContent",
+          "type": "(BoxScope.() -> Unit)?",
+          "hasDefault": true,
+          "composableSlot": true
+        },
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "list-header",
@@ -1772,28 +2518,19 @@
       "sourceFunction": "PreviewListHeader",
       "parameters": [
         {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        },
+        {
           "name": "modifier",
           "type": "Modifier",
           "hasDefault": true
         },
         {
-          "name": "spacing",
-          "type": "Dp",
-          "hasDefault": true
-        },
-        {
-          "name": "verticalAlignment",
-          "type": "Vertical",
-          "hasDefault": true
-        },
-        {
-          "name": "horizontalAlignment",
-          "type": "Horizontal",
-          "hasDefault": true
-        },
-        {
-          "name": "content",
-          "type": "ColumnScope.() -> Unit",
+          "name": "trailingContent",
+          "type": "(RowScope.() -> Unit)?",
+          "hasDefault": true,
           "composableSlot": true
         }
       ]
@@ -1837,38 +2574,11 @@
       "sourceModule": ":lib:ui:designsystem",
       "bodyLine": 20,
       "sourceDirectory": "android/lib/ui/designsystem",
-      "sourceFunction": "PreviewMullvadProgressIndicator",
-      "parameters": [
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "spacing",
-          "type": "Dp",
-          "hasDefault": true
-        },
-        {
-          "name": "verticalAlignment",
-          "type": "Vertical",
-          "hasDefault": true
-        },
-        {
-          "name": "horizontalAlignment",
-          "type": "Horizontal",
-          "hasDefault": true
-        },
-        {
-          "name": "content",
-          "type": "ColumnScope.() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "PreviewMullvadProgressIndicator"
     }
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T03:39:57.877Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T03:41:20.507Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -1884,7 +2594,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "mullvad/mullvadvpn-app",
-    "ref": "4a6cc05840d493a82fd24ee3cb02808f7064bf27",
+    "ref": "7e96b01962ab2c6a71a4de233e8449cf80dedd71",
     "module": ":lib:ui:designsystem"
   }
 }
