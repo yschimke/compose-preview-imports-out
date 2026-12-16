@@ -15,7 +15,7 @@
     <g id="Box">
         <rect x="0" y="0" width="1078" height="2337" fill="#151218"/>
       <g id="Box">
-        <image href="home-screen.figma-raster/35.png" x="0" y="0" width="1078" height="2337"/>
+        <image href="home-screen.figma-raster/7.png" x="0" y="0" width="1078" height="2337"/>
       </g>
       <g id="SubcomposeLayout">
         <g id="LayoutNodeSubcompositionsState">
@@ -191,7 +191,7 @@
               <rect x="44" y="22" width="990" height="154" rx="77" ry="77" fill="#312822"/>
             <g clip-path="url(#clip-0)">
               <g id="TextField">
-                <image href="home-screen.figma-raster/44.png" x="44" y="22" width="990" height="154"/>
+                <image href="home-screen.figma-raster/16.png" x="44" y="22" width="990" height="154"/>
               </g>
             </g>
           </g>
