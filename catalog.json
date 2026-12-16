@@ -419,7 +419,17 @@
       "sourceModule": ":wear",
       "bodyLine": 53,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewSensorsView"
+      "sourceFunction": "PreviewSensorsView",
+      "parameters": [
+        {
+          "name": "allManagers",
+          "type": "List<SensorManager>"
+        },
+        {
+          "name": "onClickSensorManager",
+          "type": "(SensorManager) -> Unit"
+        }
+      ]
     },
     {
       "componentId": "Entities/Detail panel",
@@ -696,7 +706,37 @@
       "sourceModule": ":wear",
       "bodyLine": 397,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewDetailsPaneViewEntityLightOn"
+      "sourceFunction": "PreviewDetailsPaneViewEntityLightOn",
+      "parameters": [
+        {
+          "name": "entity",
+          "type": "EntityDisplay"
+        },
+        {
+          "name": "onEntityToggled",
+          "type": "(String, String) -> Unit"
+        },
+        {
+          "name": "onFanSpeedChanged",
+          "type": "(Float) -> Unit"
+        },
+        {
+          "name": "onBrightnessChanged",
+          "type": "(Float) -> Unit"
+        },
+        {
+          "name": "onColorTempChanged",
+          "type": "(Float, Boolean) -> Unit"
+        },
+        {
+          "name": "isToastEnabled",
+          "type": "Boolean"
+        },
+        {
+          "name": "isHapticEnabled",
+          "type": "Boolean"
+        }
+      ]
     },
     {
       "componentId": "Tiles/Shortcut selection",
@@ -1205,7 +1245,21 @@
       "sourceModule": ":wear",
       "bodyLine": 69,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewTemplateTileSettingView"
+      "sourceFunction": "PreviewTemplateTileSettingView",
+      "parameters": [
+        {
+          "name": "templateContent",
+          "type": "String"
+        },
+        {
+          "name": "refreshInterval",
+          "type": "Int"
+        },
+        {
+          "name": "onClickRefreshInterval",
+          "type": "() -> Unit"
+        }
+      ]
     },
     {
       "componentId": "Tiles/Refresh interval",
@@ -1304,7 +1358,17 @@
       "sourceModule": ":wear",
       "bodyLine": 108,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewRefreshIntervalPickerView"
+      "sourceFunction": "PreviewRefreshIntervalPickerView",
+      "parameters": [
+        {
+          "name": "currentInterval",
+          "type": "Int"
+        },
+        {
+          "name": "onSelectInterval",
+          "type": "(Int) -> Unit"
+        }
+      ]
     },
     {
       "componentId": "Tiles/Camera settings",
@@ -2185,7 +2249,17 @@
       "sourceModule": ":wear",
       "bodyLine": 304,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewSpeechBubble"
+      "sourceFunction": "PreviewSpeechBubble",
+      "parameters": [
+        {
+          "name": "text",
+          "type": "String"
+        },
+        {
+          "name": "isResponse",
+          "type": "Boolean"
+        }
+      ]
     },
     {
       "componentId": "Entities/Rows",
@@ -2594,14 +2668,20 @@
       "sourceModule": ":wear",
       "bodyLine": 33,
       "sourceDirectory": "wear",
-      "sourceFunction": "PreviewTimeText"
+      "sourceFunction": "PreviewTimeText",
+      "parameters": [
+        {
+          "name": "scalingLazyListState",
+          "type": "ScalingLazyListState"
+        }
+      ]
     }
   ],
   "library": [
     "Wear Compose Material + Home Assistant surfaces"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-13T07:45:46.573Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T03:07:28.684Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Entity list"
@@ -2621,7 +2701,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "6f70bb0064e77ae7df98bb4d19ab8cac4d4c166c",
+    "ref": "f353b3cb394d1cdb6a4d4462aad2b3699db4764e",
     "module": ":wear"
   }
 }
