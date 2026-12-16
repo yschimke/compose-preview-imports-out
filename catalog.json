@@ -1261,8 +1261,8 @@
       "sourceFunction": "wfp_river"
     }
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T03:57:08.709Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T04:02:28.276Z",
   "display": {
     "surface": "dark",
     "hero": "WatchFaceFormat/Complications"
@@ -1336,7 +1336,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/wear-os-samples",
-    "ref": "9a38e4453b61b50a287347339c06624b60c41e47",
+    "ref": "99f6fd9d9fc2bcd69c36dac06e57b3880c5f8ba3",
     "module": ""
   }
 }
