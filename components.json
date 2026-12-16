@@ -2559,16 +2559,6 @@
             ],
             "bindings": [
                 {
-                    "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderBackPreview_Dark",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderBackPreview_Light",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderTitleOnlyPreview_Dark",
                     "componentId": null,
                     "group": null
@@ -4990,16 +4980,6 @@
             ],
             "bindings": [
                 {
-                    "previewId": "org.jetbrains.kotlinconf.ui.components.TalkCardKt.TalkCardLivePreview_Dark",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "org.jetbrains.kotlinconf.ui.components.TalkCardKt.TalkCardLivePreview_Light",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "org.jetbrains.kotlinconf.ui.components.TalkCardKt.TalkCardUpcomingPreview_Dark",
                     "componentId": null,
                     "group": null
@@ -5433,6 +5413,16 @@
             ],
             "slots": [],
             "bindings": [
+                {
+                    "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderBackPreview_Dark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "org.jetbrains.kotlinconf.ui.components.MainHeaderKt.MainHeaderBackPreview_Light",
+                    "componentId": null,
+                    "group": null
+                },
                 {
                     "previewId": "org.jetbrains.kotlinconf.ui.components.TopMenuButtonKt.TopMenuButtonLargeSelectedPreview_Dark",
                     "componentId": null,
