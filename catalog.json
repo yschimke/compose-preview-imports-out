@@ -2063,7 +2063,7 @@
       "wireframe": "wireframes/slider.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/slider/BitwardenSlider.kt",
       "sourceModule": ":ui",
-      "bodyLine": 180,
+      "bodyLine": 195,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenSlider_preview",
       "parameters": [
@@ -7402,8 +7402,8 @@
       "sourceFunction": "BitwardenTypography_preview"
     }
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T02:33:10.538Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T02:31:12.802Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -7419,7 +7419,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "bitwarden/android",
-    "ref": "f4123077364d71608e7e72e9a81c66a3a3f561bf",
+    "ref": "27da686017dcee2c673daf0db7a8afa32829c6b6",
     "module": ":ui"
   }
 }
