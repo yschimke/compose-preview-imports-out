@@ -52655,8 +52655,8 @@
   "library": [
     "com.google.android.horologist"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T03:33:34.200Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T03:40:25.829Z",
   "display": {
     "hero": "PlayerScreenPreviewUamp",
     "surface": "dark"
@@ -52849,7 +52849,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "google/horologist",
-    "ref": "37f011bec61619792b2f2956d015cf9a1390d78c",
+    "ref": "097a316be367aacc7660884575450a863f44e802",
     "module": ""
   }
 }
