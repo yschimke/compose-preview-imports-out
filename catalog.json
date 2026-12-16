@@ -1093,7 +1093,44 @@
       "sourceModule": ":app",
       "bodyLine": 167,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "SearchResultPreview"
+      "sourceFunction": "SearchResultPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "shape",
+          "type": "Shape",
+          "hasDefault": true
+        },
+        {
+          "name": "color",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "border",
+          "type": "BorderStroke?",
+          "hasDefault": true
+        },
+        {
+          "name": "elevation",
+          "type": "Dp",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Screens/Profile",
@@ -1146,7 +1183,14 @@
       "sourceModule": ":app",
       "bodyLine": 75,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "ProfilePreview"
+      "sourceFunction": "ProfilePreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Screens/Snack detail",
@@ -1828,7 +1872,21 @@
       "sourceModule": ":app",
       "bodyLine": 607,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "SnackDetailPreview"
+      "sourceFunction": "SnackDetailPreview",
+      "parameters": [
+        {
+          "name": "snackId",
+          "type": "Long"
+        },
+        {
+          "name": "origin",
+          "type": "String"
+        },
+        {
+          "name": "upPress",
+          "type": "() -> Unit"
+        }
+      ]
     },
     {
       "componentId": "Screens/Filter",
@@ -2644,7 +2702,21 @@
       "sourceModule": ":app",
       "bodyLine": 309,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "FilterScreenPreview"
+      "sourceFunction": "FilterScreenPreview",
+      "parameters": [
+        {
+          "name": "sharedTransitionScope",
+          "type": "SharedTransitionScope"
+        },
+        {
+          "name": "animatedVisibilityScope",
+          "type": "AnimatedVisibilityScope"
+        },
+        {
+          "name": "onDismiss",
+          "type": "() -> Unit"
+        }
+      ]
     },
     {
       "componentId": "Foundations/Button",
@@ -2766,7 +2838,68 @@
       "sourceModule": ":app",
       "bodyLine": 110,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "ButtonPreview"
+      "sourceFunction": "ButtonPreview",
+      "parameters": [
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "enabled",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "interactionSource",
+          "type": "MutableInteractionSource",
+          "hasDefault": true
+        },
+        {
+          "name": "shape",
+          "type": "Shape",
+          "hasDefault": true
+        },
+        {
+          "name": "border",
+          "type": "BorderStroke?",
+          "hasDefault": true
+        },
+        {
+          "name": "backgroundGradient",
+          "type": "List<Color>",
+          "hasDefault": true
+        },
+        {
+          "name": "disabledBackgroundGradient",
+          "type": "List<Color>",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "disabledContentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentPadding",
+          "type": "PaddingValues",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "RowScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Foundations/Card",
@@ -2844,7 +2977,44 @@
       "sourceModule": ":app",
       "bodyLine": 58,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "CardPreview"
+      "sourceFunction": "CardPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "shape",
+          "type": "Shape",
+          "hasDefault": true
+        },
+        {
+          "name": "color",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "border",
+          "type": "BorderStroke?",
+          "hasDefault": true
+        },
+        {
+          "name": "elevation",
+          "type": "Dp",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Foundations/Divider",
@@ -2890,7 +3060,24 @@
       "sourceModule": ":app",
       "bodyLine": 50,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "DividerPreview"
+      "sourceFunction": "DividerPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "color",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "thickness",
+          "type": "Dp",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Foundations/Icon button",
@@ -2946,7 +3133,31 @@
       "sourceModule": ":app",
       "bodyLine": 102,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "GradientTintedIconButtonPreview"
+      "sourceFunction": "GradientTintedIconButtonPreview",
+      "parameters": [
+        {
+          "name": "iconResourceId",
+          "type": "Int"
+        },
+        {
+          "name": "onClick",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "contentDescription",
+          "type": "String?"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "colors",
+          "type": "List<Color>",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Snack/Card",
@@ -3176,7 +3387,23 @@
       "sourceModule": ":app",
       "bodyLine": 177,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "FilterEnabledPreview"
+      "sourceFunction": "FilterEnabledPreview",
+      "parameters": [
+        {
+          "name": "filter",
+          "type": "Filter"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "shape",
+          "type": "Shape",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Search/Category",
@@ -3330,7 +3557,44 @@
       "sourceModule": ":app",
       "bodyLine": 244,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "SearchBarPreview"
+      "sourceFunction": "SearchBarPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "shape",
+          "type": "Shape",
+          "hasDefault": true
+        },
+        {
+          "name": "color",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "border",
+          "type": "BorderStroke?",
+          "hasDefault": true
+        },
+        {
+          "name": "elevation",
+          "type": "Dp",
+          "hasDefault": true
+        },
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Cart/Quantity",
@@ -3425,7 +3689,26 @@
       "sourceModule": ":app",
       "bodyLine": 86,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "QuantitySelectorPreview"
+      "sourceFunction": "QuantitySelectorPreview",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "Int"
+        },
+        {
+          "name": "decreaseItemCount",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "increaseItemCount",
+          "type": "() -> Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Chrome/Bottom nav",
@@ -3584,7 +3867,36 @@
       "sourceModule": ":app",
       "bodyLine": 422,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "JetsnackBottomNavPreview"
+      "sourceFunction": "JetsnackBottomNavPreview",
+      "parameters": [
+        {
+          "name": "tabs",
+          "type": "Array<HomeSections>"
+        },
+        {
+          "name": "currentRoute",
+          "type": "String"
+        },
+        {
+          "name": "navigateToRoute",
+          "type": "(String) -> Unit"
+        },
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "color",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
+          "name": "contentColor",
+          "type": "Color",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Chrome/Destination bar",
@@ -3681,7 +3993,14 @@
       "sourceModule": ":app",
       "bodyLine": 113,
       "sourceDirectory": "Jetsnack/app",
-      "sourceFunction": "PreviewDestinationBar"
+      "sourceFunction": "PreviewDestinationBar",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        }
+      ]
     },
     {
       "componentId": "Widget/Image text list",
@@ -3714,8 +4033,8 @@
     "custom design system (JetsnackTheme)",
     "androidx.glance:glance-appwidget"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T02:50:33.560Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-16T02:46:52.041Z",
   "display": {
     "surface": "light",
     "hero": "Screens/App shell"
