@@ -1160,7 +1160,7 @@
       "wireframe": "wireframes/inputs-form-field.svg",
       "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/FormField.kt",
       "sourceModule": ":modules:services:compose",
-      "bodyLine": 119,
+      "bodyLine": 149,
       "sourceDirectory": "modules/services/compose",
       "sourceFunction": "FormFieldLightPreview"
     },
@@ -1256,7 +1256,7 @@
       "wireframe": "wireframes/inputs-email-and-password-fields.svg",
       "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/EmailAndPasswordFields.kt",
       "sourceModule": ":modules:services:compose",
-      "bodyLine": 219,
+      "bodyLine": 223,
       "sourceDirectory": "modules/services/compose",
       "sourceFunction": "UserPasswordFieldsLightPreview",
       "parameters": [
@@ -1402,7 +1402,7 @@
       "wireframe": "wireframes/inputs-search-bar.svg",
       "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/SearchBar.kt",
       "sourceModule": ":modules:services:compose",
-      "bodyLine": 383,
+      "bodyLine": 384,
       "sourceDirectory": "modules/services/compose",
       "sourceFunction": "SearchBarPreview",
       "parameters": [
@@ -2619,7 +2619,7 @@
       "wireframe": "wireframes/content-auto-resize-text.svg",
       "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/AutoResizeText.kt",
       "sourceModule": ":modules:services:compose",
-      "bodyLine": 180,
+      "bodyLine": 182,
       "sourceDirectory": "modules/services/compose",
       "sourceFunction": "AutoResizePreview",
       "parameters": [
@@ -3465,7 +3465,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 16, 3:54 AM",
+          "label": "Dec 23, 4:21 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -3491,7 +3491,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 16, 3:54 AM",
+          "label": "Dec 23, 4:21 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -3517,7 +3517,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 16, 3:54 AM",
+          "label": "Dec 23, 4:21 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -7026,8 +7026,8 @@
   "library": [
     "Compose Material 2 + Pocket Casts theme roles"
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:55:04.966Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T04:22:19.389Z",
   "display": {
     "surface": "light",
     "hero": "Insights/Calendar heat map"
@@ -7112,7 +7112,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "Automattic/pocket-casts-android",
-    "ref": "78f3d7c913fdeff3437c5932fd7f5244db084c80",
+    "ref": "8f9eed5050244239247cc634a09bbc6a32b0ebfb",
     "module": ":modules:services:compose"
   }
 }

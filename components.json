@@ -15,7 +15,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;JJFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -301,7 +302,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -671,7 +673,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1026,7 +1029,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1351,7 +1355,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJLandroidx/compose/foundation/BorderStroke;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1628,7 +1633,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/CheckboxColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1888,7 +1894,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2106,7 +2113,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2326,7 +2334,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2876,7 +2885,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/foundation/text/input/InputTransformation;Landroidx/compose/foundation/text/input/OutputTransformation;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/input/KeyboardActionHandler;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material/TextFieldColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3152,16 +3162,6 @@
             "bindings": [
                 {
                     "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.DialogKt.FormFieldDialogPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.FormFieldKt.FormFieldDarkPreview_Dark",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.FormFieldKt.FormFieldLightPreview_Light",
                     "componentId": null,
                     "group": null
                 }
@@ -4485,7 +4485,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJILandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4709,7 +4710,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/RadioButtonColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4914,7 +4916,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJLandroidx/compose/foundation/BorderStroke;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5546,7 +5549,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/SwitchColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5796,7 +5800,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6240,16 +6245,6 @@
                 },
                 {
                     "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.ExpandableTextKt.ExpandedTextPreviewShort",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.FormFieldKt.FormFieldDarkPreview_Dark",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "au.com.shiftyjelly.pocketcasts.compose.components.FormFieldKt.FormFieldLightPreview_Light",
                     "componentId": null,
                     "group": null
                 },
@@ -6948,7 +6943,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/ui/theme/Theme$ThemeType;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/Theme.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7341,7 +7337,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)Lau/com/shiftyjelly/pocketcasts/compose/ad/AdColors;",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/ad/AdColors.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],
@@ -7413,7 +7410,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/ad/AdColors$ReportSheet;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/ad/AdReportContent.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7506,7 +7504,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/ad/AdColors$ReportSheet;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/ad/AdReportReasonsColumn.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7586,7 +7585,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Ljava/lang/String;Lau/com/shiftyjelly/pocketcasts/compose/bars/NavigationButton;Lkotlin/jvm/functions/Function0;Lau/com/shiftyjelly/pocketcasts/compose/bars/ThemedTopAppBar$Style;JJJZILandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/bars/ThemedTopAppBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7791,7 +7791,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/bottomsheet/BottomSheetContentState;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/bottomsheet/BottomSheetContent.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7871,7 +7872,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/ui/theme/Theme$ThemeType;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/buttons/ButtonTabs.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7930,7 +7932,8 @@
                 "descriptor": "(FLkotlin/jvm/functions/Function0;JLandroidx/compose/ui/Modifier;JLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/buttons/CircleButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8055,7 +8058,8 @@
                 "descriptor": "(Ljava/lang/String;JLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/graphics/Brush;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/buttons/GradientRowButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8187,7 +8191,8 @@
                 "descriptor": "(IILkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLau/com/shiftyjelly/pocketcasts/compose/buttons/TimePlayButtonColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/buttons/TimePlayButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8308,7 +8313,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;FJLandroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/AnimatedPlayPauseButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8427,7 +8433,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JFFFJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/AnimatedPlayPauseButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8574,7 +8581,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;FJJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;ILandroidx/compose/ui/Alignment;JILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Ljava/lang/Float;ZLandroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/AutoResizeText.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8851,7 +8859,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JJJJJLandroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Banner.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9053,7 +9062,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Dialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9185,7 +9195,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Dialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9254,7 +9265,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/util/List;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Dialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9360,7 +9372,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/window/DialogProperties;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Dialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9466,7 +9479,8 @@
                 "descriptor": "(Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/ExpandableText.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9530,7 +9544,8 @@
                 "descriptor": "(ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/FolderColorPicker.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9617,7 +9632,8 @@
                 "descriptor": "(Ljava/lang/String;FLandroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/shadow/Shadow;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/NetworkImage.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9710,7 +9726,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;IIJLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/NumberStepper.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9850,7 +9867,8 @@
                 "descriptor": "(Landroidx/compose/foundation/pager/PagerState;Landroidx/compose/ui/Modifier;JJFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PagerDotIndicator.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9956,7 +9974,8 @@
                 "descriptor": "(Landroidx/compose/foundation/pager/PagerState;FLandroidx/compose/ui/Modifier;JJZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PagerProgressingIndicator.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10075,7 +10094,8 @@
                 "descriptor": "(Ljava/util/List;FLandroidx/compose/ui/Modifier;FFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PlaylistArtwork.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10191,7 +10211,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PocketCastsPill.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10247,7 +10268,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PocketCastsPill.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10316,7 +10338,8 @@
                 "descriptor": "(ILandroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/PodcastSelectedText.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10403,7 +10426,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/ui/Modifier;ZLjava/lang/String;Lau/com/shiftyjelly/pocketcasts/compose/components/SearchBarStyle;Landroidx/compose/material/TextFieldColors;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/SearchBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10587,7 +10611,8 @@
                 "descriptor": "(Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ILau/com/shiftyjelly/pocketcasts/compose/components/SegmentedTabBarColors;FLandroidx/compose/foundation/BorderStroke;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/SegmentedTabBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10732,7 +10757,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Settings.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10814,7 +10840,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;ZZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/Settings.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10941,7 +10968,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/Pair;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/SparkleImage.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11010,7 +11038,8 @@
                 "descriptor": "(Ljava/lang/String;Lau/com/shiftyjelly/pocketcasts/payment/SubscriptionTier;Landroidx/compose/ui/Modifier;FZLau/com/shiftyjelly/pocketcasts/compose/components/UserAvatarConfig;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/components/UserAvatar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11141,7 +11170,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/models/entity/PodcastEpisode;ZLandroidx/compose/ui/Modifier;Lau/com/shiftyjelly/pocketcasts/repositories/podcast/EpisodeRowData;ZZLjava/util/List;Ljava/util/List;Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;JLandroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/episode/PodcastEpisodeRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11357,7 +11387,8 @@
                 "descriptor": "(JLjava/util/List;Landroidx/compose/ui/Modifier;FLandroidx/compose/ui/unit/Dp;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/folder/FolderImageSmall.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11463,7 +11494,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/images/CountBadgeStyle;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/CountBadge.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11532,7 +11564,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/HorizontalLogo.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11593,7 +11626,8 @@
                 "descriptor": "(IIILandroidx/compose/ui/graphics/Brush;Landroidx/compose/ui/Modifier;JFJFLandroidx/compose/ui/graphics/Color;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/SubscriptionBadge.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11764,7 +11798,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/payment/SubscriptionTier;Lau/com/shiftyjelly/pocketcasts/compose/images/SubscriptionBadgeDisplayMode;Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/SubscriptionBadge.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11908,7 +11943,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/VerticalLogo.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11969,7 +12005,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/images/VerticalLogoPlus.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12030,7 +12067,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/podcast/ListPodcastSubscribeRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12164,7 +12202,8 @@
                 "descriptor": "(Ljava/util/List;Ljava/util/Set;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/podcast/PodcastSelectGrid.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12296,7 +12335,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/models/entity/Podcast;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/podcast/PodcastSelectImage.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12402,7 +12442,8 @@
                 "descriptor": "(ILjava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZLandroidx/compose/foundation/layout/PaddingValues;JJJJLkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/rearrange/MenuActionRearrange.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12631,7 +12672,8 @@
                 "descriptor": "(Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowState;Landroidx/compose/ui/Modifier;Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowAction;Lau/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRowAction;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/au/com/shiftyjelly/pocketcasts/compose/swipe/SwipeRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
