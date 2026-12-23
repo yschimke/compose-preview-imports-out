@@ -129,13 +129,6 @@
               }
             },
             {
-              "name": "dwf.complication.0.type",
-              "default": {
-                "kind": "int",
-                "value": 0
-              }
-            },
-            {
               "name": "dwf.complication.1.type",
               "default": {
                 "kind": "int",
@@ -157,10 +150,10 @@
               }
             },
             {
-              "name": "dwf.complication.4.type",
+              "name": "dwf.complication.0.type",
               "default": {
                 "kind": "int",
-                "value": 2
+                "value": 0
               }
             },
             {
@@ -528,6 +521,13 @@
               }
             },
             {
+              "name": "dwf.complication.4.type",
+              "default": {
+                "kind": "int",
+                "value": 2
+              }
+            },
+            {
               "name": "dwf.is_ambient",
               "default": {
                 "kind": "bool",
@@ -590,13 +590,6 @@
               }
             },
             {
-              "name": "dwf.complication.0.has_monochromatic_image",
-              "default": {
-                "kind": "bool",
-                "value": true
-              }
-            },
-            {
               "name": "dwf.complication.0.title",
               "default": {
                 "kind": "string",
@@ -604,10 +597,10 @@
               }
             },
             {
-              "name": "dwf.complication.0.type",
+              "name": "dwf.complication.0.has_monochromatic_image",
               "default": {
-                "kind": "int",
-                "value": 1
+                "kind": "bool",
+                "value": true
               }
             },
             {
@@ -643,6 +636,13 @@
               "default": {
                 "kind": "color",
                 "argb": "#FFCCCCCC"
+              }
+            },
+            {
+              "name": "dwf.complication.0.type",
+              "default": {
+                "kind": "int",
+                "value": 1
               }
             },
             {
@@ -1261,8 +1261,8 @@
       "sourceFunction": "wfp_river"
     }
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T04:02:28.276Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T04:27:12.953Z",
   "display": {
     "surface": "dark",
     "hero": "WatchFaceFormat/Complications"
@@ -1336,7 +1336,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "android/wear-os-samples",
-    "ref": "99f6fd9d9fc2bcd69c36dac06e57b3880c5f8ba3",
+    "ref": "38242717a0b173bf7e1fd562e14277907056da91",
     "module": ""
   }
 }

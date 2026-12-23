@@ -14,6 +14,21 @@
   ],
   "revisions": [
     {
+      "commit": "f0208cfcd85150657979ad922c1d2f6dfcbe6b86",
+      "previews": [
+        "watchfaceformat-complications__ideal__default__compact",
+        "watchfaceformat-flavors__ideal__default__compact",
+        "watchfaceformat-photosmask__ideal__default__compact",
+        "watchfaceformat-photosmulti__ideal__default__compact",
+        "watchfaceformat-simpleanalog__ideal__default__compact",
+        "watchfaceformat-simpledigital__ideal__default__compact",
+        "watchfaceformat-weather__ideal__default__compact",
+        "watchfacepush-default__ideal__default__compact",
+        "watchfacepush-firefly__ideal__default__compact",
+        "watchfacepush-river__ideal__default__compact"
+      ]
+    },
+    {
       "commit": "3713c7cc1a2b7de15cf6427e09aa97fedb7c431c",
       "previews": [
         "watchfaceformat-complications__ideal__default__compact",
@@ -150,21 +165,6 @@
     },
     {
       "commit": "5908dde8fba1fae5eb06148733d8a8f586264760",
-      "previews": [
-        "watchfaceformat-complications__ideal__default__compact",
-        "watchfaceformat-flavors__ideal__default__compact",
-        "watchfaceformat-photosmask__ideal__default__compact",
-        "watchfaceformat-photosmulti__ideal__default__compact",
-        "watchfaceformat-simpleanalog__ideal__default__compact",
-        "watchfaceformat-simpledigital__ideal__default__compact",
-        "watchfaceformat-weather__ideal__default__compact",
-        "watchfacepush-default__ideal__default__compact",
-        "watchfacepush-firefly__ideal__default__compact",
-        "watchfacepush-river__ideal__default__compact"
-      ]
-    },
-    {
-      "commit": "3a9ac0fb19da10c0b3d7e5480c86d2f9401c1c9b",
       "previews": [
         "watchfaceformat-complications__ideal__default__compact",
         "watchfaceformat-flavors__ideal__default__compact",
