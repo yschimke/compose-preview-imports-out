@@ -44,30 +44,30 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **409** |
 | Components with a11y greenlines | **257** |
 | Library | `com.google.android.horologist` |
-| Renderer | compose-preview 2.112.0 |
+| Renderer | compose-preview 2.115.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-16 |
+| Generated | 2026-12-23 |
 
 ## Components by group
 
 | Group | Count |
 | --- | ---: |
 | Previews | 201 |
-| Devices - Large Round | 130 |
+| Devices - Large Round | 125 |
+| Devices - Small Round | 11 |
 | Toggles | 9 |
 | Playback controls | 9 |
 | Auth | 8 |
 | Chips | 7 |
 | Media components | 7 |
 | Devices - Small Square | 7 |
-| Devices - Small Round | 6 |
 | Audio | 5 |
 | Phone sheets | 4 |
 | 1-Keyframes | 4 |
 | Pickers | 3 |
 | Health | 3 |
 | Fonts - Largest | 3 |
-| Fonts - Large | 2 |
+| Fonts - Small | 2 |
 | Locales | 1 |
 
 ## What's in this branch

@@ -8,42 +8,42 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
+    <g id="Column">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="BasicText">
         <text x="149" y="62.71" font-size="37.2" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.94" fill="#FDE293">Hour</text>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/256.png" x="48" y="80" width="84" height="176"/>
+      <g id="AutoCenteringRow">
+        <g id="SubcomposeLayout">
+          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/1995.png" x="48" y="80" width="84" height="176"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="132" y="189.7" font-size="60" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="1.98" fill="#FFFFFF">:</text>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/259.png" x="150" y="80" width="84" height="176"/>
+        <g id="SubcomposeLayout">
+          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/1998.png" x="150" y="80" width="84" height="176"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="234" y="189.7" font-size="60" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="1.98" fill="#FFFFFF">:</text>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/262.png" x="252" y="80" width="84" height="176"/>
+        <g id="SubcomposeLayout">
+          <image href="composables-timepickerpreviewsmalldevicewithlargefontbold.figma-raster/2001.png" x="252" y="80" width="84" height="176"/>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Box">
         <rect x="140" y="264" width="104" height="104" rx="52" ry="52" fill="#AECBFA"/>
-        <g id="ReusableComposeNode" data-material-icon="check" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/check/v1/24px.svg">
+        <g id="Box" data-material-icon="check" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/check/v1/24px.svg">
           <g transform="translate(168 292) scale(2 2)">
             <use href="#material-icon-materialicons-check" xlink:href="#material-icon-materialicons-check"/>
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
     </g>
   </g>

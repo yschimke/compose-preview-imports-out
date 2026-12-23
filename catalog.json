@@ -23475,7 +23475,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-installappcustompromptdemoscreenpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/inappprompts/custom/installapp/InstallAppCustomPromptDemoScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 173,
+      "bodyLine": 176,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "InstallAppCustomPromptDemoScreenPreview",
       "parameters": [
@@ -23565,7 +23565,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-installappcustompromptdemoscreenpreviewwithprompt.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/inappprompts/custom/installapp/InstallAppCustomPromptDemoScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 184,
+      "bodyLine": 187,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "InstallAppCustomPromptDemoScreenPreviewWithPrompt",
       "parameters": [
@@ -23655,7 +23655,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-installtilecustompromptdemoscreenpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/inappprompts/custom/installtile/InstallTileCustomPromptDemoScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 173,
+      "bodyLine": 175,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "InstallTileCustomPromptDemoScreenPreview",
       "parameters": [
@@ -23745,7 +23745,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-installtilecustompromptdemoscreenpreviewwithprompt.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/inappprompts/custom/installtile/InstallTileCustomPromptDemoScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 184,
+      "bodyLine": 186,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "InstallTileCustomPromptDemoScreenPreviewWithPrompt",
       "parameters": [
@@ -25581,7 +25581,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-nodeslistenerscreenpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/nodeslistener/NodesListenerScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 128,
+      "bodyLine": 131,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "NodesListenerScreenPreview",
       "parameters": [
@@ -25652,7 +25652,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-nodeslistenerscreenpreviewemptynodes.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/nodeslistener/NodesListenerScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 143,
+      "bodyLine": 146,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "NodesListenerScreenPreviewEmptyNodes",
       "parameters": [
@@ -25708,7 +25708,7 @@
       "wireframe": "wireframes/datalayer-sample-phone-nodeslistenerscreenpreviewapinotavailable.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/datalayer/sample/screens/nodeslistener/NodesListenerScreen.kt",
       "sourceModule": ":datalayer:sample:phone",
-      "bodyLine": 149,
+      "bodyLine": 152,
       "sourceDirectory": "datalayer/sample/phone",
       "sourceFunction": "NodesListenerScreenPreviewApiNotAvailable",
       "parameters": [
@@ -28853,16 +28853,16 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 69,
+              "x": 36,
               "y": 140,
-              "width": 246,
+              "width": 312,
               "height": 104
             }
           },
           "bounds": {
-            "x": 69,
+            "x": 36,
             "y": 140,
-            "width": 246,
+            "width": 312,
             "height": 104
           }
         }
@@ -28875,7 +28875,7 @@
             "width": 384,
             "height": 384
           },
-          "label": "تم ضبط مستوى الصوت على %٥٠",
+          "label": "Volume set to 50%",
           "gap": 8
         },
         {
@@ -28894,9 +28894,9 @@
         },
         {
           "bounds": {
-            "x": 69,
+            "x": 36,
             "y": 140,
-            "width": 246,
+            "width": 312,
             "height": 104
           },
           "role": "Button",
@@ -29421,6 +29421,49 @@
       "images": [
         {
           "variant": "ideal",
+          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround__fontscale-0.94.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "0.94"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround__fontscale-0.94"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround",
+          "previewId": "module_3a6d656469613a617564696f2d7569__module_6d656469613a617564696f2d7569__com.google.android.horologist.audio.ui.VolumeScreenPreviewKt.VolumeScreenLongLabelPreview_Fonts_-_Normal",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_small_round",
+            "widthDp": 192,
+            "heightDp": 192
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround__fontscale-1.06.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "1.06"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround__fontscale-1.06"
+        },
+        {
+          "variant": "ideal",
           "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround__fontscale-1.12.png",
           "state": "default",
           "width": 384,
@@ -29454,49 +29497,6 @@
             "fontScale": "1.24"
           },
           "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround__fontscale-1.24"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround__fontscale-1.06.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "1.06"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround__fontscale-1.06"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround",
-          "previewId": "module_3a6d656469613a617564696f2d7569__module_6d656469613a617564696f2d7569__com.google.android.horologist.audio.ui.VolumeScreenPreviewKt.VolumeScreenLongLabelPreview_Fonts_-_Normal",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_small_round",
-            "widthDp": 192,
-            "heightDp": 192
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround.svg"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-audio-ui-volumescreenlonglabelpreview/ideal__default__smallround__fontscale-0.94.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "0.94"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-audio-ui-volumescreenlonglabelpreview__ideal__default__smallround__fontscale-0.94"
         }
       ],
       "greenlines": [
@@ -29508,16 +29508,16 @@
             "role": "button",
             "bounds": {
               "x": 36,
-              "y": 139,
+              "y": 140,
               "width": 312,
-              "height": 106
+              "height": 104
             }
           },
           "bounds": {
             "x": 36,
-            "y": 139,
+            "y": 140,
             "width": 312,
-            "height": 106
+            "height": 104
           }
         }
       ],
@@ -29549,9 +29549,9 @@
         {
           "bounds": {
             "x": 36,
-            "y": 139,
+            "y": 140,
             "width": 312,
-            "height": 106
+            "height": 104
           },
           "role": "Button",
           "padding": {
@@ -29578,7 +29578,7 @@
         }
       ],
       "section": ":media:audio-ui",
-      "group": "Fonts - Large",
+      "group": "Fonts - Small",
       "wireframe": "wireframes/media-audio-ui-volumescreenlonglabelpreview.svg",
       "sourceFile": "src/debug/java/com/google/android/horologist/audio/ui/VolumeScreenPreview.kt",
       "sourceModule": ":media:audio-ui",
@@ -37698,6 +37698,30 @@
         },
         {
           "variant": "ideal",
+          "path": "images/media-ui-playerscreenpreviewdevices/ideal__default__smallround__fontscale-0.94.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "0.94"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-playerscreenpreviewdevices__ideal__default__smallround__fontscale-0.94"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-ui-playerscreenpreviewdevices/ideal__default__smallround__fontscale-1.06.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "1.06"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-playerscreenpreviewdevices__ideal__default__smallround__fontscale-1.06"
+        },
+        {
+          "variant": "ideal",
           "path": "images/media-ui-playerscreenpreviewdevices/ideal__default__smallround__fontscale-1.12.png",
           "state": "default",
           "width": 384,
@@ -37731,30 +37755,6 @@
             "fontScale": "1.24"
           },
           "livePreview": "https://preview.coo.ee/horologist/p/media-ui-playerscreenpreviewdevices__ideal__default__smallround__fontscale-1.24"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-playerscreenpreviewdevices/ideal__default__smallround__fontscale-1.06.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "1.06"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-playerscreenpreviewdevices__ideal__default__smallround__fontscale-1.06"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-playerscreenpreviewdevices/ideal__default__smallround__fontscale-0.94.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "0.94"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-playerscreenpreviewdevices__ideal__default__smallround__fontscale-0.94"
         }
       ],
       "greenlines": [
@@ -44904,6 +44904,49 @@
       "images": [
         {
           "variant": "ideal",
+          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround__fontscale-0.94.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "0.94"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround__fontscale-0.94"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround",
+          "previewId": "module_3a6d656469613a75692d6d6174657269616c33__module_6d656469613a75692d6d6174657269616c33__com.google.android.horologist.media.ui.material3.components.display.DisplayPreviewKt.TextMediaDisplayLongTextPreview_Fonts_-_Normal",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_small_round",
+            "widthDp": 192,
+            "heightDp": 192
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround__fontscale-1.06.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "1.06"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround__fontscale-1.06"
+        },
+        {
+          "variant": "ideal",
           "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround__fontscale-1.12.png",
           "state": "default",
           "width": 384,
@@ -44937,55 +44980,12 @@
             "fontScale": "1.24"
           },
           "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround__fontscale-1.24"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround__fontscale-1.06.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "1.06"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround__fontscale-1.06"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround",
-          "previewId": "module_3a6d656469613a75692d6d6174657269616c33__module_6d656469613a75692d6d6174657269616c33__com.google.android.horologist.media.ui.material3.components.display.DisplayPreviewKt.TextMediaDisplayLongTextPreview_Fonts_-_Normal",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_small_round",
-            "widthDp": 192,
-            "heightDp": 192
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround.svg"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-material3-textmediadisplaylongtextpreview/ideal__default__smallround__fontscale-0.94.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "0.94"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-textmediadisplaylongtextpreview__ideal__default__smallround__fontscale-0.94"
         }
       ],
       "greenlines": [],
       "redlines": [],
       "section": ":media:ui-material3",
-      "group": "Fonts - Large",
+      "group": "Fonts - Small",
       "wireframe": "wireframes/media-ui-material3-textmediadisplaylongtextpreview.svg",
       "sourceFile": "src/debug/java/com/google/android/horologist/media/ui/material3/components/display/DisplayPreview.kt",
       "sourceModule": ":media:ui-material3",
@@ -46201,6 +46201,30 @@
         },
         {
           "variant": "ideal",
+          "path": "images/media-ui-material3-playerscreenlongtextpreview/ideal__default__smallround__fontscale-0.94.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "0.94"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-playerscreenlongtextpreview__ideal__default__smallround__fontscale-0.94"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/media-ui-material3-playerscreenlongtextpreview/ideal__default__smallround__fontscale-1.06.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "props": {
+            "fontScale": "1.06"
+          },
+          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-playerscreenlongtextpreview__ideal__default__smallround__fontscale-1.06"
+        },
+        {
+          "variant": "ideal",
           "path": "images/media-ui-material3-playerscreenlongtextpreview/ideal__default__smallround__fontscale-1.12.png",
           "state": "default",
           "width": 384,
@@ -46234,30 +46258,6 @@
             "fontScale": "1.24"
           },
           "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-playerscreenlongtextpreview__ideal__default__smallround__fontscale-1.24"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-material3-playerscreenlongtextpreview/ideal__default__smallround__fontscale-1.06.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "1.06"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-playerscreenlongtextpreview__ideal__default__smallround__fontscale-1.06"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/media-ui-material3-playerscreenlongtextpreview/ideal__default__smallround__fontscale-0.94.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "props": {
-            "fontScale": "0.94"
-          },
-          "livePreview": "https://preview.coo.ee/horologist/p/media-ui-material3-playerscreenlongtextpreview__ideal__default__smallround__fontscale-0.94"
         }
       ],
       "greenlines": [
@@ -49740,25 +49740,6 @@
       "images": [
         {
           "variant": "ideal",
-          "path": "images/sample-auditmenuscreenpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-auditmenuscreenpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.AuditMenuScreenKt.AuditMenuScreenPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-auditmenuscreenpreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
           "path": "images/sample-auditmenuscreenpreview/ideal__default__smallround.png",
           "state": "default",
           "width": 384,
@@ -49775,6 +49756,25 @@
           },
           "density": 2,
           "figmaSvg": "https://preview.coo.ee/horologist/render/sample-auditmenuscreenpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-auditmenuscreenpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-auditmenuscreenpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.AuditMenuScreenKt.AuditMenuScreenPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-auditmenuscreenpreview__ideal__default__largeround.svg"
         }
       ],
       "greenlines": [
@@ -49785,16 +49785,16 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 24,
-              "y": 248,
-              "width": 406,
+              "x": 20,
+              "y": 236,
+              "width": 344,
               "height": 104
             }
           },
           "bounds": {
-            "x": 24,
-            "y": 248,
-            "width": 406,
+            "x": 20,
+            "y": 236,
+            "width": 344,
             "height": 104
           }
         },
@@ -49805,119 +49805,99 @@
           "detail": {
             "role": "button",
             "bounds": {
-              "x": 51,
-              "y": 360,
-              "width": 351,
-              "height": 89
+              "x": 63,
+              "y": 348,
+              "width": 257,
+              "height": 36
             }
           },
           "bounds": {
-            "x": 51,
-            "y": 360,
-            "width": 351,
-            "height": 89
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 0,
-              "y": 0,
-              "width": 0,
-              "height": 0
-            }
-          },
-          "bounds": {
-            "x": 0,
-            "y": 0,
-            "width": 0,
-            "height": 0
+            "x": 63,
+            "y": 348,
+            "width": 257,
+            "height": 36
           }
         }
       ],
       "redlines": [
         {
           "bounds": {
-            "x": 62,
-            "y": 78,
-            "width": 329,
-            "height": 33
+            "x": 50,
+            "y": 65,
+            "width": 283,
+            "height": 34
           },
           "padding": {
-            "start": 16.571,
+            "start": 14.016,
             "top": 0,
-            "end": 16.571,
+            "end": 14.016,
             "bottom": 8
           }
         },
         {
           "bounds": {
-            "x": 85,
-            "y": 78,
-            "width": 283,
-            "height": 33
+            "x": 70,
+            "y": 65,
+            "width": 243,
+            "height": 34
           },
           "label": "Large Screens",
           "padding": {
-            "start": 11.804,
+            "start": 9.984,
             "top": 0,
-            "end": 11.804,
+            "end": 9.984,
             "bottom": 0
           }
         },
         {
           "bounds": {
-            "x": 124,
-            "y": 135,
+            "x": 89,
+            "y": 123,
             "width": 206,
             "height": 24
           },
-          "label": "DP: 227 FontScale: 1.0",
+          "label": "DP: 192 FontScale: 1.0",
           "padding": {
-            "start": 11.804,
+            "start": 9.984,
             "top": 0,
-            "end": 11.804,
+            "end": 9.984,
             "bottom": 0
           }
         },
         {
           "bounds": {
-            "x": 57,
-            "y": 191,
-            "width": 340,
+            "x": 48,
+            "y": 179,
+            "width": 288,
             "height": 33
           },
           "padding": {
-            "start": 16.571,
+            "start": 14.016,
             "top": 12,
-            "end": 16.571,
+            "end": 14.016,
             "bottom": 8
           }
         },
         {
           "bounds": {
-            "x": 81,
-            "y": 191,
-            "width": 292,
+            "x": 68,
+            "y": 179,
+            "width": 248,
             "height": 33
           },
           "label": "Lists",
           "padding": {
-            "start": 11.804,
+            "start": 9.984,
             "top": 0,
-            "end": 11.804,
+            "end": 9.984,
             "bottom": 0
           }
         },
         {
           "bounds": {
-            "x": 24,
-            "y": 248,
-            "width": 406,
+            "x": 20,
+            "y": 236,
+            "width": 344,
             "height": 104
           },
           "role": "Button",
@@ -49931,26 +49911,10 @@
         },
         {
           "bounds": {
-            "x": 51,
-            "y": 360,
-            "width": 351,
-            "height": 89
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 0,
-            "y": 0,
-            "width": 0,
-            "height": 0
+            "x": 63,
+            "y": 348,
+            "width": 257,
+            "height": 36
           },
           "role": "Button",
           "padding": {
@@ -49963,7 +49927,7 @@
         }
       ],
       "section": ":sample",
-      "group": "Devices - Large Round",
+      "group": "Devices - Small Round",
       "wireframe": "wireframes/sample-auditmenuscreenpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/audit/AuditMenuScreen.kt",
       "sourceModule": ":sample",
@@ -49987,24 +49951,6 @@
       "images": [
         {
           "variant": "ideal",
-          "path": "images/sample-cardsauditpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-cardsauditpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.CardsAuditKt.CardsAuditPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2
-        },
-        {
-          "variant": "ideal",
           "path": "images/sample-cardsauditpreview/ideal__default__smallround.png",
           "state": "default",
           "width": 384,
@@ -50020,16 +49966,34 @@
             "heightDp": 192
           },
           "density": 2
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-cardsauditpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-cardsauditpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.CardsAuditKt.CardsAuditPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2
         }
       ],
       "greenlines": [],
       "redlines": [
         {
           "bounds": {
-            "x": 24,
-            "y": 99,
-            "width": 406,
-            "height": 232
+            "x": 20,
+            "y": 84,
+            "width": 344,
+            "height": 233
           },
           "padding": {
             "start": 12,
@@ -50041,7 +50005,7 @@
         }
       ],
       "section": ":sample",
-      "group": "Devices - Large Round",
+      "group": "Devices - Small Round",
       "wireframe": "wireframes/sample-cardsauditpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/audit/CardsAudit.kt",
       "sourceModule": ":sample",
@@ -50060,25 +50024,6 @@
       "images": [
         {
           "variant": "ideal",
-          "path": "images/sample-curvedtimetextauditpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-curvedtimetextauditpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.CurvedTimeTextAuditKt.CurvedTimeTextAuditPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-curvedtimetextauditpreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
           "path": "images/sample-curvedtimetextauditpreview/ideal__default__smallround.png",
           "state": "default",
           "width": 384,
@@ -50095,12 +50040,31 @@
           },
           "density": 2,
           "figmaSvg": "https://preview.coo.ee/horologist/render/sample-curvedtimetextauditpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-curvedtimetextauditpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-curvedtimetextauditpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.CurvedTimeTextAuditKt.CurvedTimeTextAuditPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-curvedtimetextauditpreview__ideal__default__largeround.svg"
         }
       ],
       "greenlines": [],
       "redlines": [],
       "section": ":sample",
-      "group": "Devices - Large Round",
+      "group": "Devices - Small Round",
       "wireframe": "wireframes/sample-curvedtimetextauditpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/audit/CurvedTimeTextAudit.kt",
       "sourceModule": ":sample",
@@ -50119,25 +50083,6 @@
       "images": [
         {
           "variant": "ideal",
-          "path": "images/sample-pageindicatorleft5plusauditpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-pageindicatorleft5plusauditpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.PageIndicatorAuditKt.PageIndicatorLeft5PlusAuditPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorleft5plusauditpreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
           "path": "images/sample-pageindicatorleft5plusauditpreview/ideal__default__smallround.png",
           "state": "default",
           "width": 384,
@@ -50154,14 +50099,33 @@
           },
           "density": 2,
           "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorleft5plusauditpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-pageindicatorleft5plusauditpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-pageindicatorleft5plusauditpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.PageIndicatorAuditKt.PageIndicatorLeft5PlusAuditPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorleft5plusauditpreview__ideal__default__largeround.svg"
         }
       ],
       "greenlines": [],
       "redlines": [
         {
           "bounds": {
-            "x": 168,
-            "y": 421,
+            "x": 133,
+            "y": 350,
             "width": 15,
             "height": 15
           },
@@ -50169,8 +50133,8 @@
         },
         {
           "bounds": {
-            "x": 189,
-            "y": 426,
+            "x": 154,
+            "y": 356,
             "width": 13,
             "height": 13
           },
@@ -50178,8 +50142,8 @@
         },
         {
           "bounds": {
-            "x": 210,
-            "y": 429,
+            "x": 175,
+            "y": 358,
             "width": 13,
             "height": 13
           },
@@ -50187,8 +50151,8 @@
         },
         {
           "bounds": {
-            "x": 230,
-            "y": 429,
+            "x": 195,
+            "y": 358,
             "width": 13,
             "height": 13
           },
@@ -50196,8 +50160,8 @@
         },
         {
           "bounds": {
-            "x": 251,
-            "y": 426,
+            "x": 216,
+            "y": 356,
             "width": 13,
             "height": 13
           },
@@ -50205,8 +50169,8 @@
         },
         {
           "bounds": {
-            "x": 274,
-            "y": 425,
+            "x": 239,
+            "y": 354,
             "width": 7,
             "height": 7
           },
@@ -50223,7 +50187,7 @@
         }
       ],
       "section": ":sample",
-      "group": "Devices - Large Round",
+      "group": "Devices - Small Round",
       "wireframe": "wireframes/sample-pageindicatorleft5plusauditpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/audit/PageIndicatorAudit.kt",
       "sourceModule": ":sample",
@@ -50242,25 +50206,6 @@
       "images": [
         {
           "variant": "ideal",
-          "path": "images/sample-pageindicatorright5plusauditpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-pageindicatorright5plusauditpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.PageIndicatorAuditKt.PageIndicatorRight5PlusAuditPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorright5plusauditpreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
           "path": "images/sample-pageindicatorright5plusauditpreview/ideal__default__smallround.png",
           "state": "default",
           "width": 384,
@@ -50277,14 +50222,33 @@
           },
           "density": 2,
           "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorright5plusauditpreview__ideal__default__smallround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-pageindicatorright5plusauditpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-pageindicatorright5plusauditpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.audit.PageIndicatorAuditKt.PageIndicatorRight5PlusAuditPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-pageindicatorright5plusauditpreview__ideal__default__largeround.svg"
         }
       ],
       "greenlines": [],
       "redlines": [
         {
           "bounds": {
-            "x": 172,
-            "y": 425,
+            "x": 137,
+            "y": 354,
             "width": 7,
             "height": 7
           },
@@ -50292,8 +50256,8 @@
         },
         {
           "bounds": {
-            "x": 189,
-            "y": 426,
+            "x": 154,
+            "y": 356,
             "width": 13,
             "height": 13
           },
@@ -50301,8 +50265,8 @@
         },
         {
           "bounds": {
-            "x": 210,
-            "y": 429,
+            "x": 175,
+            "y": 358,
             "width": 13,
             "height": 13
           },
@@ -50310,8 +50274,8 @@
         },
         {
           "bounds": {
-            "x": 230,
-            "y": 429,
+            "x": 195,
+            "y": 358,
             "width": 13,
             "height": 13
           },
@@ -50319,8 +50283,8 @@
         },
         {
           "bounds": {
-            "x": 251,
-            "y": 426,
+            "x": 216,
+            "y": 356,
             "width": 13,
             "height": 13
           },
@@ -50328,8 +50292,8 @@
         },
         {
           "bounds": {
-            "x": 270,
-            "y": 421,
+            "x": 235,
+            "y": 350,
             "width": 15,
             "height": 15
           },
@@ -50346,7 +50310,7 @@
         }
       ],
       "section": ":sample",
-      "group": "Devices - Large Round",
+      "group": "Devices - Small Round",
       "wireframe": "wireframes/sample-pageindicatorright5plusauditpreview.svg",
       "sourceFile": "src/main/java/com/google/android/horologist/audit/PageIndicatorAudit.kt",
       "sourceModule": ":sample",
@@ -50357,584 +50321,6 @@
         {
           "name": "route",
           "type": "Audit"
-        }
-      ]
-    },
-    {
-      "componentId": "sample/:sample::FillMaxRectanglePreview",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/sample-sample-fillmaxrectanglepreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-sample-fillmaxrectanglepreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.FillMaxRectangleScreenKt.FillMaxRectanglePreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-sample-fillmaxrectanglepreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/sample-sample-fillmaxrectanglepreview/ideal__default__smallround.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-sample-fillmaxrectanglepreview__ideal__default__smallround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.FillMaxRectangleScreenKt.FillMaxRectanglePreview_Devices_-_Small_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_small_round",
-            "widthDp": 192,
-            "heightDp": 192
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-sample-fillmaxrectanglepreview__ideal__default__smallround.svg"
-        }
-      ],
-      "greenlines": [],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 66,
-            "y": 66,
-            "width": 322,
-            "height": 322
-          },
-          "padding": {
-            "start": 33.24416,
-            "top": 33.24416,
-            "end": 33.24416,
-            "bottom": 33.24416
-          }
-        }
-      ],
-      "section": ":sample",
-      "group": "Devices - Large Round",
-      "wireframe": "wireframes/sample-sample-fillmaxrectanglepreview.svg",
-      "sourceFile": "src/main/java/com/google/android/horologist/sample/FillMaxRectangleScreen.kt",
-      "sourceModule": ":sample",
-      "bodyLine": 34,
-      "sourceDirectory": "sample",
-      "sourceFunction": "FillMaxRectanglePreview"
-    },
-    {
-      "componentId": "sample/MenuScreenPreview",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/sample-menuscreenpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-menuscreenpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.MenuScreenKt.MenuScreenPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-menuscreenpreview__ideal__default__largeround.svg"
-        },
-        {
-          "variant": "ideal",
-          "path": "images/sample-menuscreenpreview/ideal__default__smallround.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-menuscreenpreview__ideal__default__smallround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.MenuScreenKt.MenuScreenPreview_Devices_-_Small_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_small_round",
-            "widthDp": 192,
-            "heightDp": 192
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-menuscreenpreview__ideal__default__smallround.svg"
-        }
-      ],
-      "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 24,
-              "y": 180,
-              "width": 406,
-              "height": 104
-            }
-          },
-          "bounds": {
-            "x": 24,
-            "y": 180,
-            "width": 406,
-            "height": 104
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 25,
-              "y": 292,
-              "width": 403,
-              "height": 103
-            }
-          },
-          "bounds": {
-            "x": 25,
-            "y": 292,
-            "width": 403,
-            "height": 103
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 72,
-              "y": 403,
-              "width": 309,
-              "height": 51
-            }
-          },
-          "bounds": {
-            "x": 72,
-            "y": 403,
-            "width": 309,
-            "height": 51
-          }
-        }
-      ],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 166,
-            "y": 106,
-            "width": 121,
-            "height": 35
-          },
-          "padding": {
-            "start": 14,
-            "top": 0,
-            "end": 14,
-            "bottom": 0
-          }
-        },
-        {
-          "bounds": {
-            "x": 24,
-            "y": 180,
-            "width": 406,
-            "height": 104
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 25,
-            "y": 292,
-            "width": 403,
-            "height": 103
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 72,
-            "y": 403,
-            "width": 309,
-            "height": 51
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        }
-      ],
-      "section": ":sample",
-      "group": "Devices - Large Round",
-      "wireframe": "wireframes/sample-menuscreenpreview.svg",
-      "sourceFile": "src/main/java/com/google/android/horologist/sample/MenuScreen.kt",
-      "sourceModule": ":sample",
-      "bodyLine": 226,
-      "sourceDirectory": "sample",
-      "sourceFunction": "MenuScreenPreview",
-      "parameters": [
-        {
-          "name": "modifier",
-          "type": "Modifier",
-          "hasDefault": true
-        },
-        {
-          "name": "navigateToRoute",
-          "type": "(String) -> Unit"
-        }
-      ]
-    },
-    {
-      "componentId": "sample/ScrollAwayScreenPreview",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/sample-scrollawayscreenpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-scrollawayscreenpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.ScrollAwayScreenKt.ScrollAwayScreenPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2
-        }
-      ],
-      "greenlines": [],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 0,
-            "y": 0,
-            "width": 454,
-            "height": 227
-          },
-          "padding": {
-            "start": 12,
-            "top": 12,
-            "end": 12,
-            "bottom": 12
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 0,
-            "y": 227,
-            "width": 454,
-            "height": 227
-          },
-          "padding": {
-            "start": 12,
-            "top": 12,
-            "end": 12,
-            "bottom": 12
-          },
-          "cornerRadius": 26
-        }
-      ],
-      "section": ":sample",
-      "group": "Devices - Large Round",
-      "wireframe": "wireframes/sample-scrollawayscreenpreview.svg",
-      "sourceFile": "src/main/java/com/google/android/horologist/sample/ScrollAwayScreen.kt",
-      "sourceModule": ":sample",
-      "bodyLine": 118,
-      "sourceDirectory": "sample",
-      "sourceFunction": "ScrollAwayScreenPreview",
-      "parameters": [
-        {
-          "name": "scrollState",
-          "type": "LazyListState"
-        }
-      ]
-    },
-    {
-      "componentId": "sample/ScratchPreview",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/sample-scratchpreview/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-scratchpreview__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.scratch.ScratchPreviewKt.ScratchPreview_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2,
-          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-scratchpreview__ideal__default__largeround.svg"
-        }
-      ],
-      "greenlines": [],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 192,
-            "y": 138,
-            "width": 71,
-            "height": 35
-          },
-          "padding": {
-            "start": 14,
-            "top": 0,
-            "end": 14,
-            "bottom": 0
-          }
-        }
-      ],
-      "section": ":sample",
-      "group": "Devices - Large Round",
-      "wireframe": "wireframes/sample-scratchpreview.svg",
-      "sourceFile": "src/main/java/com/google/android/horologist/scratch/ScratchPreview.kt",
-      "sourceModule": ":sample",
-      "bodyLine": 36,
-      "sourceDirectory": "sample",
-      "sourceFunction": "ScratchPreview"
-    },
-    {
-      "componentId": "sample/Standard",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/sample-standard/ideal__default__largeround.png",
-          "state": "default",
-          "width": 454,
-          "height": 454,
-          "size": "largeRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-standard__ideal__default__largeround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.screensizes.ScalingLazyColumnDecoderKt.Standard_Devices_-_Large_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_large_round",
-            "widthDp": 227,
-            "heightDp": 227
-          },
-          "density": 2
-        },
-        {
-          "variant": "ideal",
-          "path": "images/sample-standard/ideal__default__smallround.png",
-          "state": "default",
-          "width": 384,
-          "height": 384,
-          "size": "smallRound",
-          "livePreview": "https://preview.coo.ee/horologist/p/sample-standard__ideal__default__smallround",
-          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.screensizes.ScalingLazyColumnDecoderKt.Standard_Devices_-_Small_Round",
-          "previewParams": {
-            "showBackground": true,
-            "backgroundColor": 4278190080,
-            "device": "id:wearos_small_round",
-            "widthDp": 192,
-            "heightDp": 192
-          },
-          "density": 2
-        }
-      ],
-      "greenlines": [
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 20,
-              "y": 63,
-              "width": 414,
-              "height": 104
-            }
-          },
-          "bounds": {
-            "x": 20,
-            "y": 63,
-            "width": 414,
-            "height": 104
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 20,
-              "y": 175,
-              "width": 414,
-              "height": 104
-            }
-          },
-          "bounds": {
-            "x": 20,
-            "y": 175,
-            "width": 414,
-            "height": 104
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 20,
-              "y": 287,
-              "width": 414,
-              "height": 104
-            }
-          },
-          "bounds": {
-            "x": 20,
-            "y": 287,
-            "width": 414,
-            "height": 104
-          }
-        },
-        {
-          "kind": "a11y",
-          "severity": "info",
-          "message": "button",
-          "detail": {
-            "role": "button",
-            "bounds": {
-              "x": 65,
-              "y": 398,
-              "width": 323,
-              "height": 56
-            }
-          },
-          "bounds": {
-            "x": 65,
-            "y": 398,
-            "width": 323,
-            "height": 56
-          }
-        }
-      ],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 20,
-            "y": 63,
-            "width": 414,
-            "height": 104
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 20,
-            "y": 175,
-            "width": 414,
-            "height": 104
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 20,
-            "y": 287,
-            "width": 414,
-            "height": 104
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        },
-        {
-          "bounds": {
-            "x": 65,
-            "y": 398,
-            "width": 323,
-            "height": 56
-          },
-          "role": "Button",
-          "padding": {
-            "start": 14,
-            "top": 6,
-            "end": 14,
-            "bottom": 6
-          },
-          "cornerRadius": 26
-        }
-      ],
-      "section": ":sample",
-      "group": "Devices - Large Round",
-      "wireframe": "wireframes/sample-standard.svg",
-      "sourceFile": "src/main/java/com/google/android/horologist/screensizes/ScalingLazyColumnDecoder.kt",
-      "sourceModule": ":sample",
-      "bodyLine": 185,
-      "sourceDirectory": "sample",
-      "sourceFunction": "Standard",
-      "parameters": [
-        {
-          "name": "factory",
-          "type": "Factory"
         }
       ]
     },
@@ -52650,70 +52036,595 @@
           "composableSlot": true
         }
       ]
+    },
+    {
+      "componentId": "sample/:sample::FillMaxRectanglePreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-sample-fillmaxrectanglepreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-sample-fillmaxrectanglepreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.FillMaxRectangleScreenKt.FillMaxRectanglePreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-sample-fillmaxrectanglepreview__ideal__default__largeround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-sample-fillmaxrectanglepreview/ideal__default__smallround.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-sample-fillmaxrectanglepreview__ideal__default__smallround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.FillMaxRectangleScreenKt.FillMaxRectanglePreview_Devices_-_Small_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_small_round",
+            "widthDp": 192,
+            "heightDp": 192
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-sample-fillmaxrectanglepreview__ideal__default__smallround.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 66,
+            "y": 66,
+            "width": 322,
+            "height": 322
+          },
+          "padding": {
+            "start": 33.24416,
+            "top": 33.24416,
+            "end": 33.24416,
+            "bottom": 33.24416
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "Devices - Large Round",
+      "wireframe": "wireframes/sample-sample-fillmaxrectanglepreview.svg",
+      "sourceFile": "src/main/java/com/google/android/horologist/sample/FillMaxRectangleScreen.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 34,
+      "sourceDirectory": "sample",
+      "sourceFunction": "FillMaxRectanglePreview"
+    },
+    {
+      "componentId": "sample/MenuScreenPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-menuscreenpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-menuscreenpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.MenuScreenKt.MenuScreenPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-menuscreenpreview__ideal__default__largeround.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-menuscreenpreview/ideal__default__smallround.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-menuscreenpreview__ideal__default__smallround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.MenuScreenKt.MenuScreenPreview_Devices_-_Small_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_small_round",
+            "widthDp": 192,
+            "heightDp": 192
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-menuscreenpreview__ideal__default__smallround.svg"
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 24,
+              "y": 180,
+              "width": 406,
+              "height": 104
+            }
+          },
+          "bounds": {
+            "x": 24,
+            "y": 180,
+            "width": 406,
+            "height": 104
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 25,
+              "y": 292,
+              "width": 403,
+              "height": 103
+            }
+          },
+          "bounds": {
+            "x": 25,
+            "y": 292,
+            "width": 403,
+            "height": 103
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 72,
+              "y": 403,
+              "width": 309,
+              "height": 51
+            }
+          },
+          "bounds": {
+            "x": 72,
+            "y": 403,
+            "width": 309,
+            "height": 51
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 166,
+            "y": 106,
+            "width": 121,
+            "height": 35
+          },
+          "padding": {
+            "start": 14,
+            "top": 0,
+            "end": 14,
+            "bottom": 0
+          }
+        },
+        {
+          "bounds": {
+            "x": 24,
+            "y": 180,
+            "width": 406,
+            "height": 104
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 25,
+            "y": 292,
+            "width": 403,
+            "height": 103
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 72,
+            "y": 403,
+            "width": 309,
+            "height": 51
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        }
+      ],
+      "section": ":sample",
+      "group": "Devices - Large Round",
+      "wireframe": "wireframes/sample-menuscreenpreview.svg",
+      "sourceFile": "src/main/java/com/google/android/horologist/sample/MenuScreen.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 226,
+      "sourceDirectory": "sample",
+      "sourceFunction": "MenuScreenPreview",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "navigateToRoute",
+          "type": "(String) -> Unit"
+        }
+      ]
+    },
+    {
+      "componentId": "sample/ScrollAwayScreenPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-scrollawayscreenpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-scrollawayscreenpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.sample.ScrollAwayScreenKt.ScrollAwayScreenPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 454,
+            "height": 227
+          },
+          "padding": {
+            "start": 12,
+            "top": 12,
+            "end": 12,
+            "bottom": 12
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 0,
+            "y": 227,
+            "width": 454,
+            "height": 227
+          },
+          "padding": {
+            "start": 12,
+            "top": 12,
+            "end": 12,
+            "bottom": 12
+          },
+          "cornerRadius": 26
+        }
+      ],
+      "section": ":sample",
+      "group": "Devices - Large Round",
+      "wireframe": "wireframes/sample-scrollawayscreenpreview.svg",
+      "sourceFile": "src/main/java/com/google/android/horologist/sample/ScrollAwayScreen.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 118,
+      "sourceDirectory": "sample",
+      "sourceFunction": "ScrollAwayScreenPreview",
+      "parameters": [
+        {
+          "name": "scrollState",
+          "type": "LazyListState"
+        }
+      ]
+    },
+    {
+      "componentId": "sample/ScratchPreview",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-scratchpreview/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-scratchpreview__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.scratch.ScratchPreviewKt.ScratchPreview_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2,
+          "figmaSvg": "https://preview.coo.ee/horologist/render/sample-scratchpreview__ideal__default__largeround.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 192,
+            "y": 138,
+            "width": 71,
+            "height": 35
+          },
+          "padding": {
+            "start": 14,
+            "top": 0,
+            "end": 14,
+            "bottom": 0
+          }
+        }
+      ],
+      "section": ":sample",
+      "group": "Devices - Large Round",
+      "wireframe": "wireframes/sample-scratchpreview.svg",
+      "sourceFile": "src/main/java/com/google/android/horologist/scratch/ScratchPreview.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 36,
+      "sourceDirectory": "sample",
+      "sourceFunction": "ScratchPreview"
+    },
+    {
+      "componentId": "sample/Standard",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/sample-standard/ideal__default__largeround.png",
+          "state": "default",
+          "width": 454,
+          "height": 454,
+          "size": "largeRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-standard__ideal__default__largeround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.screensizes.ScalingLazyColumnDecoderKt.Standard_Devices_-_Large_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_large_round",
+            "widthDp": 227,
+            "heightDp": 227
+          },
+          "density": 2
+        },
+        {
+          "variant": "ideal",
+          "path": "images/sample-standard/ideal__default__smallround.png",
+          "state": "default",
+          "width": 384,
+          "height": 384,
+          "size": "smallRound",
+          "livePreview": "https://preview.coo.ee/horologist/p/sample-standard__ideal__default__smallround",
+          "previewId": "module_3a73616d706c65__module_73616d706c65__com.google.android.horologist.screensizes.ScalingLazyColumnDecoderKt.Standard_Devices_-_Small_Round",
+          "previewParams": {
+            "showBackground": true,
+            "backgroundColor": 4278190080,
+            "device": "id:wearos_small_round",
+            "widthDp": 192,
+            "heightDp": 192
+          },
+          "density": 2
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 20,
+              "y": 63,
+              "width": 414,
+              "height": 104
+            }
+          },
+          "bounds": {
+            "x": 20,
+            "y": 63,
+            "width": 414,
+            "height": 104
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 20,
+              "y": 175,
+              "width": 414,
+              "height": 104
+            }
+          },
+          "bounds": {
+            "x": 20,
+            "y": 175,
+            "width": 414,
+            "height": 104
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 20,
+              "y": 287,
+              "width": 414,
+              "height": 104
+            }
+          },
+          "bounds": {
+            "x": 20,
+            "y": 287,
+            "width": 414,
+            "height": 104
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button",
+          "detail": {
+            "role": "button",
+            "bounds": {
+              "x": 65,
+              "y": 398,
+              "width": 323,
+              "height": 56
+            }
+          },
+          "bounds": {
+            "x": 65,
+            "y": 398,
+            "width": 323,
+            "height": 56
+          }
+        }
+      ],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 20,
+            "y": 63,
+            "width": 414,
+            "height": 104
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 20,
+            "y": 175,
+            "width": 414,
+            "height": 104
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 20,
+            "y": 287,
+            "width": 414,
+            "height": 104
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        },
+        {
+          "bounds": {
+            "x": 65,
+            "y": 398,
+            "width": 323,
+            "height": 56
+          },
+          "role": "Button",
+          "padding": {
+            "start": 14,
+            "top": 6,
+            "end": 14,
+            "bottom": 6
+          },
+          "cornerRadius": 26
+        }
+      ],
+      "section": ":sample",
+      "group": "Devices - Large Round",
+      "wireframe": "wireframes/sample-standard.svg",
+      "sourceFile": "src/main/java/com/google/android/horologist/screensizes/ScalingLazyColumnDecoder.kt",
+      "sourceModule": ":sample",
+      "bodyLine": 185,
+      "sourceDirectory": "sample",
+      "sourceFunction": "Standard",
+      "parameters": [
+        {
+          "name": "factory",
+          "type": "Factory"
+        }
+      ]
     }
   ],
   "library": [
     "com.google.android.horologist"
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:40:25.829Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T03:53:31.616Z",
   "display": {
     "hero": "PlayerScreenPreviewUamp",
     "surface": "dark"
   },
-  "failures": [
-    {
-      "id": "render-failed--media-sample-mediacollectionwidgetsquirclepreview--module-3a6d656469613a73616d706c65-module-6d656469613a73616d706c65-com-google-android-horologist-mediasample-data-service-tile-mediacollectionswidgetpreviewskt-mediacollectionwidgetsquirclepreview-squircle-preview",
-      "componentId": "media/sample/MediaCollectionWidgetSquirclePreview",
-      "preview": "module_3a6d656469613a73616d706c65__module_6d656469613a73616d706c65__com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetSquirclePreview_Squircle Preview",
-      "phase": "render",
-      "errorClass": "java.lang.reflect.InvocationTargetException",
-      "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetSquirclePreview(MediaCollectionsWidgetPreviews.kt:89)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
-      "topAppFrame": {
-        "file": "KeyboardDataProduct.kt",
-        "line": 148,
-        "function": "AroundComposable$lambda$2"
-      },
-      "group": "Previews",
-      "section": ":media:sample",
-      "sourceFile": "src/debug/java/com/google/android/horologist/mediasample/data/service/tile/MediaCollectionsWidgetPreviews.kt"
-    },
-    {
-      "id": "render-failed--media-sample-mediacollectionwidgetroundpreview--module-3a6d656469613a73616d706c65-module-6d656469613a73616d706c65-com-google-android-horologist-mediasample-data-service-tile-mediacollectionswidgetpreviewskt-mediacollectionwidgetroundpreview-round-preview",
-      "componentId": "media/sample/MediaCollectionWidgetRoundPreview",
-      "preview": "module_3a6d656469613a73616d706c65__module_6d656469613a73616d706c65__com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRoundPreview_Round Preview",
-      "phase": "render",
-      "errorClass": "java.lang.reflect.InvocationTargetException",
-      "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRoundPreview(MediaCollectionsWidgetPreviews.kt:95)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
-      "topAppFrame": {
-        "file": "KeyboardDataProduct.kt",
-        "line": 148,
-        "function": "AroundComposable$lambda$2"
-      },
-      "group": "Previews",
-      "section": ":media:sample",
-      "sourceFile": "src/debug/java/com/google/android/horologist/mediasample/data/service/tile/MediaCollectionsWidgetPreviews.kt"
-    },
-    {
-      "id": "render-failed--media-sample-mediacollectionwidgetrectangularpreview--module-3a6d656469613a73616d706c65-module-6d656469613a73616d706c65-com-google-android-horologist-mediasample-data-service-tile-mediacollectionswidgetpreviewskt-mediacollectionwidgetrectangularpreview-widget-picker-preview",
-      "componentId": "media/sample/MediaCollectionWidgetRectangularPreview",
-      "preview": "module_3a6d656469613a73616d706c65__module_6d656469613a73616d706c65__com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRectangularPreview_Widget Picker Preview",
-      "phase": "render",
-      "errorClass": "java.lang.reflect.InvocationTargetException",
-      "message": "",
-      "stackTrace": "java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)\n\tat androidx.compose.runtime.reflect.ComposableMethod.invoke(ComposableMethod.jvmAndAndroid.kt:149)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render$lambda$1(PreviewRenderStrategy.kt:180)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.ComposePreviewStrategy.Render(PreviewRenderStrategy.kt:188)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0$1(RobolectricRenderTest.kt:1908)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.MeasuredWrapBox(RobolectricRenderTest.kt:2890)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.access$MeasuredWrapBox(RobolectricRenderTest.kt:880)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0$0(RobolectricRenderTest.kt:1898)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$0(RobolectricRenderTest.kt:1922)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$1(RobolectricRenderTest.kt:1929)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$2(RobolectricRenderTest.kt:1936)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$3(RobolectricRenderTest.kt:1946)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$4(RobolectricRenderTest.kt:1953)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$5(RobolectricRenderTest.kt:1965)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$6(RobolectricRenderTest.kt:1989)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$7(RobolectricRenderTest.kt:1996)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0$8(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable$lambda$2(KeyboardDataProduct.kt:148)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.daemon.KeyboardOverrideExtension.AroundComposable(KeyboardDataProduct.kt:95)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0$0(RobolectricRenderTest.kt:1999)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1$0(RobolectricRenderTest.kt:1892)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:428)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$1(RobolectricRenderTest.kt:1891)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18$0(RobolectricRenderTest.kt:1884)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:131)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate$lambda$18(RobolectricRenderTest.kt:1887)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.ui.platform.ComposeView.Content(ComposeView.android.kt:615)\n\tat androidx.compose.ui.platform.AbstractComposeView.ensureCompositionCreated$lambda$0$0(ComposeView.android.kt:335)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.CompositionLocalsKt.ProvideCommonCompositionLocals(CompositionLocals.kt:255)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$lambda$4(ComposeViewContext.android.kt:518)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:408)\n\tat androidx.compose.ui.platform.ComposeViewContext.ProvideCompositionLocals$ui(ComposeViewContext.android.kt:490)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0$1(Wrapper.android.kt:126)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:122)\n\tat androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:52)\n\tat androidx.compose.runtime.internal.Expect_jvmKt.invokeComposable(Expect.jvmAndAndroid.kt:26)\n\tat androidx.compose.runtime.GapComposer.doCompose-aFTiNEg(GapComposer.kt:2643)\n\tat androidx.compose.runtime.GapComposer.composeContent--ZbOJvo$runtime(GapComposer.kt:2545)\n\tat androidx.compose.runtime.CompositionImpl.composeContent(Composition.kt:905)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1178)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:735)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:702)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnReadyForComposition(AndroidComposeView.android.kt:2324)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:105)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:155)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.kt:394)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.kt:249)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent$lambda$0(Wrapper.android.kt:120)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2395)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.robolectric.shadows.ShadowViewGroup$ViewGroupReflector$$Reflector32.addView(Unknown Source)\n\tat org.robolectric.shadows.ShadowViewGroup.lambda$addView$0(ShadowViewGroup.java:31)\n\tat org.robolectric.shadows.ShadowViewGroup.addView(ShadowViewGroup.java:35)\n\tat android.view.ViewGroup.addView(ViewGroup.java)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread(AndroidSynchronization.android.kt:35)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.runOnUiThread(ComposeUiTest.android.kt:844)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent(ComposeUiTest.android.kt:943)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule.setContent(AndroidComposeTestRule.android.kt:542)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase$renderDefault$statement$1.evaluate(RobolectricRenderTest.kt:1872)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:426)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:448)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:689)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy$suspendImpl(IdlingStrategy.android.kt:55)\n\tat androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invokeSuspend(ComposeUiTest.android.kt:686)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:98)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:665)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:447)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault(RobolectricRenderTest.kt:2753)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderDefault$default(RobolectricRenderTest.kt:1409)\n\tat ee.schimke.composeai.renderer.RobolectricRenderTestBase.renderPreview(RobolectricRenderTest.kt:1113)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:547)\n\tat org.robolectric.internal.SandboxTestRunner.lambda$executeInSandbox$4(SandboxTestRunner.java:427)\n\tat org.robolectric.internal.SandboxTestRunner.runInSandbox(SandboxTestRunner.java:453)\n\tat org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:418)\n\tat org.robolectric.internal.SandboxTestRunner$5.evaluate(SandboxTestRunner.java:403)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.robolectric.internal.SandboxTestRunner.access$000(SandboxTestRunner.java:64)\n\tat org.robolectric.internal.SandboxTestRunner$4.evaluate(SandboxTestRunner.java:292)\n\tat org.robolectric.internal.SandboxTestRunner$2.evaluate(SandboxTestRunner.java:259)\n\tat org.robolectric.internal.SandboxTestRunner$3.lambda$evaluate$0(SandboxTestRunner.java:278)\n\tat org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThreadWithClassLoader$1(Sandbox.java:110)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: androidx.glance.wear.WearWidgetContentTooLargeException: Wear widget content is 1151891 bytes, which exceeds the maximum of 409600 bytes, so it can't be sent to the host. This is usually caused by large bitmaps in RemoteImage: they are embedded losslessly at full resolution. Scale them down to their displayed size (e.g. Bitmap.createScaledBitmap) or remove unnecessary images.\n\tat androidx.glance.wear.parcel.WearWidgetCapture.checkContentSize$wear(WearWidgetCapture.kt:71)\n\tat androidx.glance.wear.GlanceWearWidget.provideWidgetDataAsRawContent(GlanceWearWidget.kt:100)\n\tat androidx.glance.wear.GlanceWearWidget$provideWidgetDataAsRawContent$1.invokeSuspend(GlanceWearWidget.kt)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\n\tat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\n\tat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:22)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:20)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)\n\tat androidx.glance.wear.tooling.preview.WearWidgetPreviewKt.WearWidgetPreview(WearWidgetPreview.kt:74)\n\tat com.google.android.horologist.mediasample.data.service.tile.MediaCollectionsWidgetPreviewsKt.MediaCollectionWidgetRectangularPreview(MediaCollectionsWidgetPreviews.kt:101)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\t... 171 more\n",
-      "topAppFrame": {
-        "file": "KeyboardDataProduct.kt",
-        "line": 148,
-        "function": "AroundComposable$lambda$2"
-      },
-      "group": "Previews",
-      "section": ":media:sample",
-      "sourceFile": "src/debug/java/com/google/android/horologist/mediasample/data/service/tile/MediaCollectionsWidgetPreviews.kt"
-    }
-  ],
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -52849,7 +52760,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "google/horologist",
-    "ref": "097a316be367aacc7660884575450a863f44e802",
+    "ref": "41b88b0b051330adbc11c05e2b59050d9ee16107",
     "module": ""
   }
 }

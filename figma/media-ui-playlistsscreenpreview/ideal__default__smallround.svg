@@ -3,7 +3,7 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <g id="LayoutNodeSubcompositionsState">
         <g id="Empty">
           <text x="192" y="93.35" font-size="30" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.76" text-anchor="middle" fill="#DADCE0">Playlists</text>
@@ -12,7 +12,7 @@
             <rect x="20" y="147" width="344" height="104" rx="52" ry="52" fill="#303133"/>
           <g id="Row">
             <g id="ImageKt">
-              <image href="ideal__default__smallround.figma-raster/1342.png" x="40" y="167" width="64" height="64"/>
+              <image href="ideal__default__smallround.figma-raster/1116.png" x="40" y="167" width="64" height="64"/>
             </g>
             <g id="Spacer">
             </g>
@@ -28,7 +28,7 @@
             </g>
             <g id="Row">
               <g id="ImageKt">
-                <image href="ideal__default__smallround.figma-raster/1353.png" x="43" y="279" width="63" height="62"/>
+                <image href="ideal__default__smallround.figma-raster/1127.png" x="43" y="279" width="63" height="62"/>
               </g>
               <g id="Spacer" opacity="0.96">
               </g>
@@ -39,7 +39,7 @@
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode" opacity="0.36">
+      <g id="Box" opacity="0.36">
         <g transform="translate(0 0) scale(1 1)">
           <path d="M369.37,143.06 A184,184 0 0 1 369.37,240.94" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round"/>
           <path d="M369.37,143.06 A184,184 0 0 1 369.37,240.94" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>

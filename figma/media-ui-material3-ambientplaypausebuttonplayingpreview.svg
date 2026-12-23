@@ -6,10 +6,10 @@
 </defs>
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <image href="media-ui-material3-ambientplaypausebuttonplayingpreview.figma-raster/174.png" x="0" y="0" width="454" height="454"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode" data-material-icon="pause" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/pause/v1/24px.svg">
+      <g id="Box">
+        <g id="Box" data-material-icon="pause" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/pause/v1/24px.svg">
           <g transform="translate(195 195) scale(2.66 2.66)">
             <use href="#material-icon-materialiconsround-pause" xlink:href="#material-icon-materialiconsround-pause"/>
           </g>

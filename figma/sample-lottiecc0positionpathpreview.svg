@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" text-rendering="geometricPrecision" font-family="sans-serif">
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
-        <image href="sample-lottiecc0positionpathpreview.figma-raster/18.png" x="0" y="0" width="420" height="420"/>
+    <g id="Box">
+      <g id="Spacer">
+        <image href="sample-lottiecc0positionpathpreview.figma-raster/26.png" x="0" y="0" width="420" height="420"/>
       </g>
-      <g id="ReusableComposeNode">
-        <image href="sample-lottiecc0positionpathpreview.figma-raster/20.png" x="0" y="0" width="420" height="420"/>
+      <g id="Spacer">
+        <image href="sample-lottiecc0positionpathpreview.figma-raster/28.png" x="0" y="0" width="420" height="420"/>
       </g>
-      <g id="ReusableComposeNode">
-        <image href="sample-lottiecc0positionpathpreview.figma-raster/22.png" x="0" y="0" width="420" height="420"/>
+      <g id="Spacer">
+        <image href="sample-lottiecc0positionpathpreview.figma-raster/30.png" x="0" y="0" width="420" height="420"/>
       </g>
     </g>
   </g>

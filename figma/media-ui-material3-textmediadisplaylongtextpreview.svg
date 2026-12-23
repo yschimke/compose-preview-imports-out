@@ -3,16 +3,16 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+    <g id="Column">
+      <g id="Row">
+        <g id="Spacer">
         </g>
-        <g id="ReusableComposeNode">
-          <text font-size="35.36" font-family="Roboto Flex" font-weight="550" letter-spacing="0.9" style="font-variation-settings:&apos;wdth&apos; 110.0,&apos;wght&apos; 550.0" fill="#F6EDFF"><tspan x="80" y="187" textLength="236" lengthAdjust="spacing">Symphony N…</tspan></text>
+        <g id="BasicText">
+          <text font-size="30.08" font-family="Roboto Flex" font-weight="550" letter-spacing="0.75" style="font-variation-settings:&apos;wdth&apos; 110.0,&apos;wght&apos; 550.0" fill="#F6EDFF"><tspan x="80" y="185" textLength="236" lengthAdjust="spacing">Symphony No. …</tspan></text>
         </g>
       </g>
-      <g id="ReusableComposeNode">
-        <text font-size="31.84" font-family="Roboto Flex" font-weight="450" letter-spacing="0.9" style="font-variation-settings:&apos;wdth&apos; 110.0,&apos;wght&apos; 450.0" fill="#F6EDFF"><tspan x="56" y="224" textLength="272" lengthAdjust="spacing">Ludwig van Beet…</tspan></text>
+      <g id="BasicText">
+        <text font-size="26.32" font-family="Roboto Flex" font-weight="450" letter-spacing="0.75" style="font-variation-settings:&apos;wdth&apos; 110.0,&apos;wght&apos; 450.0" fill="#F6EDFF"><tspan x="50" y="221" textLength="284" lengthAdjust="spacing">Ludwig van Beethove…</tspan></text>
       </g>
     </g>
   </g>

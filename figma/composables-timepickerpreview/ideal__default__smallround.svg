@@ -8,42 +8,42 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
+    <g id="Column">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="BasicText">
         <text x="157" y="57.35" font-size="30" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.76" fill="#FDE293">Hour</text>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <image href="ideal__default__smallround.figma-raster/78.png" x="51" y="71" width="83" height="185"/>
+      <g id="AutoCenteringRow">
+        <g id="SubcomposeLayout">
+          <image href="ideal__default__smallround.figma-raster/1817.png" x="51" y="71" width="83" height="185"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="134" y="184.7" font-size="60" font-family="Roboto, sans-serif" font-weight="500" letter-spacing="1.6" fill="#FFFFFF">:</text>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="ideal__default__smallround.figma-raster/81.png" x="151" y="71" width="83" height="185"/>
+        <g id="SubcomposeLayout">
+          <image href="ideal__default__smallround.figma-raster/1820.png" x="151" y="71" width="83" height="185"/>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="BasicText">
           <text x="234" y="184.7" font-size="60" font-family="Roboto, sans-serif" font-weight="500" letter-spacing="1.6" fill="#FFFFFF">:</text>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="ideal__default__smallround.figma-raster/84.png" x="251" y="71" width="83" height="185"/>
+        <g id="SubcomposeLayout">
+          <image href="ideal__default__smallround.figma-raster/1823.png" x="251" y="71" width="83" height="185"/>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Box">
         <rect x="140" y="264" width="104" height="104" rx="52" ry="52" fill="#AECBFA"/>
-        <g id="ReusableComposeNode" data-material-icon="check" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/check/v1/24px.svg">
+        <g id="Box" data-material-icon="check" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/check/v1/24px.svg">
           <g transform="translate(168 292) scale(2 2)">
             <use href="#material-icon-materialicons-check" xlink:href="#material-icon-materialicons-check"/>
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
     </g>
   </g>

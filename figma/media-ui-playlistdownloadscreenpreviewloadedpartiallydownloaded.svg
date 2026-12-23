@@ -14,7 +14,7 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <clipPath id="clip-0"><rect x="0" y="0" width="454" height="454"/></clipPath>
       <g id="LayoutNodeSubcompositionsState">
         <g clip-path="url(#clip-0)">
@@ -53,7 +53,7 @@
               <rect x="24" y="279" width="406" height="104" rx="52" ry="52" fill="#303133"/>
             <g id="Row">
               <g id="ImageKt">
-                <image href="media-ui-playlistdownloadscreenpreviewloadedpartiallydownloaded.figma-raster/281.png" x="44" y="299" width="64" height="64"/>
+                <image href="media-ui-playlistdownloadscreenpreviewloadedpartiallydownloaded.figma-raster/516.png" x="44" y="299" width="64" height="64"/>
               </g>
               <g id="Spacer">
               </g>
@@ -74,7 +74,7 @@
               </g>
               <g id="Row">
                 <g id="ImageKt">
-                  <image href="media-ui-playlistdownloadscreenpreviewloadedpartiallydownloaded.figma-raster/294.png" x="83" y="407" width="50" height="50"/>
+                  <image href="media-ui-playlistdownloadscreenpreviewloadedpartiallydownloaded.figma-raster/529.png" x="83" y="407" width="50" height="50"/>
                 </g>
                 <g id="Spacer" opacity="0.64">
                 </g>
@@ -91,7 +91,7 @@
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode" opacity="0.36">
+      <g id="Box" opacity="0.36">
         <g transform="translate(0 0) scale(1 1)">
           <path d="M440.42,177.9 A219,219 0 0 1 440.42,276.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round"/>
           <path d="M440.42,177.9 A219,219 0 0 1 441.13,272.94" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>

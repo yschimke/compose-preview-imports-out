@@ -14,7 +14,7 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <clipPath id="clip-0"><rect x="0" y="0" width="454" height="454"/></clipPath>
       <g id="LayoutNodeSubcompositionsState">
         <g clip-path="url(#clip-0)">
@@ -110,7 +110,7 @@
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode" opacity="0.36">
+      <g id="Box" opacity="0.36">
         <g transform="translate(0 0) scale(1 1)">
           <path d="M440.42,177.9 A219,219 0 0 1 440.42,276.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round"/>
           <path d="M440.42,177.9 A219,219 0 0 1 441.13,272.94" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>

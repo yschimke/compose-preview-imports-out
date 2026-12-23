@@ -2,8 +2,8 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <image href="ideal__default__smallround.figma-raster/1022.png" x="0" y="0" width="384" height="384"/>
+    <g id="Spacer">
+      <image href="ideal__default__smallround.figma-raster/1055.png" x="0" y="0" width="384" height="384"/>
     </g>
   </g>
 </g>

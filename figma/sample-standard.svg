@@ -3,7 +3,7 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="454" height="454" fill="#000000"/>
       <clipPath id="clip-0"><rect x="0" y="0" width="454" height="454"/></clipPath>
       <g id="LayoutNodeSubcompositionsState">
@@ -38,30 +38,30 @@
           </g>
         </g>
       </g>
-      <g id="ReusableComposeNode">
-        <image href="sample-standard.figma-raster/281.png" x="0" y="0" width="454" height="454"/>
+      <g id="Spacer">
+        <image href="sample-standard.figma-raster/305.png" x="0" y="0" width="454" height="454"/>
       </g>
-      <g id="ReusableComposeNode" opacity="0.36">
+      <g id="Box" opacity="0.36">
         <g transform="translate(0 0) scale(1 1)">
           <path d="M440.42,177.9 A219,219 0 0 1 440.42,276.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round"/>
           <path d="M440.42,177.9 A219,219 0 0 1 445.54,241.23" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
         </g>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="CurvedLayout">
         <path id="curve-c0" d="M 114.42 65.3 A 197.02 197.02 0 0 1 152.2 44.72" fill="none"/><text font-size="28" font-weight="400" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">1/0</textPath></text>
         <path id="curve-c1" d="M 160.26 43.31 A 195.42 195.42 0 0 1 167.68 40.78" fill="none"/><text font-size="28" font-weight="500" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c1" startOffset="50%" text-anchor="middle">·</textPath></text>
         <path id="curve-c2" d="M 175.35 38.51 A 195.42 195.42 0 0 1 245.22 32.42" fill="none"/><text font-size="28" font-weight="500" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c2" startOffset="50%" text-anchor="middle">10:10</textPath></text>
         <path id="curve-c3" d="M 253.17 33.33 A 195.42 195.42 0 0 1 260.91 34.53" fill="none"/><text font-size="28" font-weight="500" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c3" startOffset="50%" text-anchor="middle">·</textPath></text>
         <path id="curve-c4" d="M 269.1 34.52 A 197.02 197.02 0 0 1 339.57 65.3" fill="none"/><text font-size="28" font-weight="400" fill="#FFFFFF" dominant-baseline="alphabetic"><textPath href="#curve-c4" startOffset="50%" text-anchor="middle">227dp</textPath></text>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
         </g>
       </g>
     </g>

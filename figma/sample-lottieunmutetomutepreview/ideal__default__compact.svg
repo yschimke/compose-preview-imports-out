@@ -1,8 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="168" height="168" viewBox="0 0 168 168" text-rendering="geometricPrecision" font-family="sans-serif">
 <g transform="translate(0, 0)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <image href="ideal__default__compact.figma-raster/1011.png" x="0" y="0" width="168" height="168"/>
+    <g id="Box">
+      <g id="Spacer">
+        <image href="ideal__default__compact.figma-raster/998.png" x="0" y="0" width="168" height="168"/>
+      </g>
+      <g id="Box">
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1001.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1003.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1005.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1007.png" x="0" y="0" width="168" height="168"/>
+        </g>
+      </g>
+      <g id="Box">
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1010.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1012.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1014.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1016.png" x="0" y="0" width="168" height="168"/>
+        </g>
+      </g>
+      <g id="Box">
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1019.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1021.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1023.png" x="0" y="0" width="168" height="168"/>
+        </g>
+        <g id="Spacer">
+          <image href="ideal__default__compact.figma-raster/1025.png" x="0" y="0" width="168" height="168"/>
+        </g>
+      </g>
+      <g id="Spacer">
+        <image href="ideal__default__compact.figma-raster/1027.png" x="0" y="0" width="168" height="168"/>
+      </g>
+      <g id="Spacer">
+        <image href="ideal__default__compact.figma-raster/1029.png" x="0" y="0" width="168" height="168"/>
+      </g>
     </g>
   </g>
 </g>

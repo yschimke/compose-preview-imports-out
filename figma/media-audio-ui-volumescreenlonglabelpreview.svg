@@ -14,44 +14,44 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
       <rect x="0" y="0" width="384" height="384" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+      <g id="Box">
+        <g id="Column">
           <rect x="0" y="0" width="384" height="384" fill="#000000"/>
-          <g id="ReusableComposeNode" data-material-icon="volume_up" data-material-icon-style="Outlined" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsoutlined/volume_up/v1/24px.svg" data-material-icon-auto-mirrored="true">
+          <g id="Box" data-material-icon="volume_up" data-material-icon-style="Outlined" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsoutlined/volume_up/v1/24px.svg" data-material-icon-auto-mirrored="true">
             <g transform="translate(166 44) scale(2.16 2.16)">
               <use href="#material-icon-materialiconsoutlined-volume_up" xlink:href="#material-icon-materialiconsoutlined-volume_up"/>
             </g>
           </g>
-          <g id="ReusableComposeNode">
-            <rect x="36" y="139" width="312" height="106" rx="52" ry="52" fill="#303133"/>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode" data-material-icon="headphones" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/headphones/v1/24px.svg">
+          <g id="Row">
+            <rect x="36" y="140" width="312" height="104" rx="52" ry="52" fill="#303133"/>
+            <g id="Row">
+              <g id="Box" data-material-icon="headphones" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/headphones/v1/24px.svg">
                 <g transform="translate(64 168) scale(2 2)">
                   <use href="#material-icon-materialicons-headphones" xlink:href="#material-icon-materialicons-headphones"/>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Spacer">
               </g>
-              <g id="ReusableComposeNode">
-                <text font-size="33.6" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.85" fill="#FFFFFF"><tspan x="124" y="182" textLength="174" lengthAdjust="spacing">Sennheiser</tspan><tspan x="124" y="225" textLength="172" lengthAdjust="spacing">Momentu…</tspan></text>
+              <g id="BasicText">
+                <text font-size="28.2" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.71" fill="#FFFFFF"><tspan x="124" y="184" textLength="147" lengthAdjust="spacing">Sennheiser</tspan><tspan x="124" y="220" textLength="179" lengthAdjust="spacing">Momentum …</tspan></text>
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode" data-material-icon="volume_down" data-material-icon-style="Outlined" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsoutlined/volume_down/v1/24px.svg" data-material-icon-auto-mirrored="true">
+          <g id="Box" data-material-icon="volume_down" data-material-icon-style="Outlined" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsoutlined/volume_down/v1/24px.svg" data-material-icon-auto-mirrored="true">
             <g transform="translate(166 288) scale(2.16 2.16)">
               <use href="#material-icon-materialiconsoutlined-volume_down" xlink:href="#material-icon-materialiconsoutlined-volume_down"/>
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
           <g transform="translate(0 0) scale(1 1)">
             <path d="M32.08,265.49 A176,176 0 0 1 32.08,118.51" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="12" stroke-linecap="round"/>
             <path d="M32.08,265.49 A176,176 0 0 1 16,192" fill="none" stroke="#FDE293" stroke-width="12" stroke-linecap="round"/>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="Box">
           <g transform="translate(0 0) scale(1 1)">
             <path d="M32.08,265.49 A176,176 0 0 1 32.08,118.51" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="12" stroke-linecap="round"/>
             <path d="M32.08,265.49 A176,176 0 0 1 16,192" fill="none" stroke="#FDE293" stroke-width="12" stroke-linecap="round"/>

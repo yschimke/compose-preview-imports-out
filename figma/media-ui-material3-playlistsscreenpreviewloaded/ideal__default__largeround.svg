@@ -3,10 +3,10 @@
 <clipPath id="deviceRound"><circle cx="227" cy="227" r="227"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="454" height="454" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
+      <g id="Box">
+        <g id="Box">
           <clipPath id="clip-0"><rect x="0" y="0" width="454" height="454"/></clipPath>
           <g id="LayoutNodeSubcompositionsState">
             <g clip-path="url(#clip-0)">
@@ -20,7 +20,7 @@
               <g id="Row">
                   <rect x="20" y="175" width="414" height="104" rx="52" ry="52" fill="#332E3C"/>
                 <g id="ImageKt">
-                  <image href="ideal__default__largeround.figma-raster/524.png" x="48" y="201" width="52" height="52"/>
+                  <image href="ideal__default__largeround.figma-raster/448.png" x="48" y="201" width="52" height="52"/>
                 </g>
                 <g id="Spacer">
                 </g>
@@ -31,7 +31,7 @@
               <g id="Row">
                   <rect x="20" y="287" width="414" height="104" rx="52" ry="52" fill="#332E3C"/>
                 <g id="ImageKt">
-                  <image href="ideal__default__largeround.figma-raster/533.png" x="48" y="313" width="52" height="52"/>
+                  <image href="ideal__default__largeround.figma-raster/457.png" x="48" y="313" width="52" height="52"/>
                 </g>
                 <g id="Spacer">
                 </g>
@@ -45,7 +45,7 @@
                     <rect x="65" y="399" width="324" height="81" rx="40.57" ry="40.57" fill="#332E3C"/>
                   </g>
                   <g id="ImageKt">
-                    <image href="ideal__default__largeround.figma-raster/542.png" x="87" y="419" width="41" height="40"/>
+                    <image href="ideal__default__largeround.figma-raster/466.png" x="87" y="419" width="41" height="40"/>
                   </g>
                   <g id="Spacer" opacity="0.63">
                   </g>
@@ -56,8 +56,8 @@
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode" opacity="0.36">
-            <g id="ReusableComposeNode">
+          <g id="Box" opacity="0.36">
+            <g id="Box">
               <g transform="translate(432 171) scale(1 1)">
                 <path d="M4.34,-1.15 A0,0 0 1 0 4.34,-1.15 A0,0 0 1 0 4.34,-1.15 Z" fill="none"/>
                 <path d="M6.48,7.35 A217,217 0 0 1 11.52,70.36" fill="none" stroke="#C6C6C7" stroke-width="12" stroke-linecap="round"/>
@@ -66,9 +66,9 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 187.12 36.37 A 194.74 194.74 0 0 1 266.87 36.37" fill="none"/><text font-size="30" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>

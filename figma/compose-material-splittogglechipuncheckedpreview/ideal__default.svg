@@ -3,19 +3,19 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="454" height="104" rx="52" ry="52"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="Row">
       <rect x="0" y="0" width="454" height="104" rx="52" ry="52" fill="#303133"/>
       <g clip-path="url(#clip-0)">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="Row">
+          <g id="BasicText">
             <text x="28" y="64.35" font-size="30" font-family="Roboto, sans-serif" font-weight="700" letter-spacing="0.76" fill="#FFFFFF">Primary label</text>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Spacer">
           </g>
         </g>
-        <g id="ReusableComposeNode">
-          <image href="ideal__default.figma-raster/126.png" x="350" y="0" width="104" height="104"/>
-          <g id="ReusableComposeNode">
+        <g id="Box">
+          <image href="ideal__default.figma-raster/54.png" x="350" y="0" width="104" height="104"/>
+          <g id="Box">
             <g transform="translate(378 28) scale(2 2)">
               <path d="M5 7 L19 7 A 5 5 0 0 1 24 12 L24 12 A 5 5 0 0 1 19 17 L5 17 A 5 5 0 0 1 0 12 L0 12 A 5 5 0 0 1 5 7 Z" fill="#FFFFFF" fill-opacity="0.37"/>
               <path d="M7 19 C 10.866 19 14 15.866 14 12 C 14 8.134 10.866 5 7 5 C 3.134 5 0 8.134 0 12 C 0 15.866 3.134 19 7 19 Z" fill="#FFFFFF" fill-rule="evenodd"/>
