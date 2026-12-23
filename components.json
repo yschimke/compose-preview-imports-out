@@ -15,7 +15,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/window/DialogProperties;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -179,7 +180,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/ScrollState;Landroidx/compose/ui/window/PopupProperties;Landroidx/compose/ui/graphics/Shape;JFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -546,7 +548,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/material3/MenuItemColors;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -850,7 +853,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JJFLandroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/BottomAppBarScrollBehavior;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1118,7 +1122,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FFLandroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/TopAppBarColors;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1427,7 +1432,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FLandroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/TopAppBarColors;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1741,7 +1747,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JJLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1925,7 +1932,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/ButtonColors;Landroidx/compose/material3/ButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2435,7 +2443,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/CardColors;Landroidx/compose/material3/CardElevation;Landroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2813,7 +2822,8 @@
                 "descriptor": "(Landroidx/compose/material3/DatePickerState;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/DatePickerFormatter;Landroidx/compose/material3/DatePickerColors;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/ui/focus/FocusRequester;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3087,7 +3097,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;FJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3239,7 +3250,8 @@
                 "descriptor": "(Landroidx/compose/material3/ExposedDropdownMenuBoxScope;ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/ScrollState;ZLandroidx/compose/ui/graphics/Shape;JFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": "androidx.compose.material3.ExposedDropdownMenuBoxScope"
+                "receiver": "androidx.compose.material3.ExposedDropdownMenuBoxScope",
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3578,7 +3590,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3737,7 +3750,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4075,7 +4089,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4581,7 +4596,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5051,7 +5067,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJIFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5261,7 +5278,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;IJJLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5601,7 +5619,8 @@
                 "descriptor": "(Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/SliderColors;ZJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": true
             },
             "parameters": [
                 {
@@ -5681,7 +5700,7 @@
             "code": {
                 "call": null,
                 "imports": [],
-                "refusedReason": "a member of androidx.compose.material3.SliderDefaults, so a call site needs an instance of it",
+                "refusedReason": "no placeholder can be written for required parameter `interactionSource: MutableInteractionSource`",
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -5778,7 +5797,8 @@
                 "descriptor": "(Landroidx/compose/material3/SliderState;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/SliderColors;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": true
             },
             "parameters": [
                 {
@@ -5895,9 +5915,12 @@
                 }
             ],
             "code": {
-                "call": null,
-                "imports": [],
-                "refusedReason": "a member of androidx.compose.material3.SliderDefaults, so a call site needs an instance of it",
+                "call": "SliderDefaults.Track(sliderState = rememberSliderState())",
+                "imports": [
+                    "androidx.compose.material3.SliderDefaults",
+                    "androidx.compose.material3.rememberSliderState"
+                ],
+                "refusedReason": null,
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -6142,7 +6165,8 @@
                 "descriptor": "(Landroidx/compose/material3/SliderState;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function0;Landroidx/compose/material3/SliderColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6681,7 +6705,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6994,7 +7019,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/material3/SwitchColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7231,7 +7257,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Landroidx/compose/material3/TextFieldLabelPosition;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/foundation/text/input/InputTransformation;Landroidx/compose/foundation/text/input/OutputTransformation;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/input/KeyboardActionHandler;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/TextFieldColors;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;IIII)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8605,7 +8632,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9367,7 +9395,8 @@
                 "descriptor": "(Landroidx/compose/material3/pulltorefresh/PullToRefreshState;ZLandroidx/compose/ui/Modifier;JJFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": true
             },
             "parameters": [
                 {
@@ -9463,9 +9492,12 @@
                 }
             ],
             "code": {
-                "call": null,
-                "imports": [],
-                "refusedReason": "a member of androidx.compose.material3.pulltorefresh.PullToRefreshDefaults, so a call site needs an instance of it",
+                "call": "PullToRefreshDefaults.Indicator(state = rememberPullToRefreshState(), isRefreshing = false)",
+                "imports": [
+                    "androidx.compose.material3.pulltorefresh.PullToRefreshDefaults",
+                    "androidx.compose.material3.pulltorefresh.rememberPullToRefreshState"
+                ],
+                "refusedReason": null,
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -9575,7 +9607,8 @@
                 "descriptor": "(Ljava/lang/String;JLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/account/BitwardenAccountActionItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9681,7 +9714,8 @@
                 "descriptor": "(ZLkotlinx/collections/immutable/ImmutableList;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/WindowInsets;ZLandroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/account/BitwardenAccountSwitcher.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9865,7 +9899,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/account/BitwardenPlaceholderAccountItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9952,7 +9987,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/WindowInsets;Lcom/bitwarden/ui/platform/components/appbar/NavigationIcon;Lcom/bitwarden/ui/platform/components/appbar/model/TopAppBarDividerStyle;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenMediumTopAppBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10090,7 +10126,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/material3/TopAppBarScrollBehavior;Lcom/bitwarden/ui/platform/components/appbar/NavigationIcon;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/WindowInsets;Lcom/bitwarden/ui/platform/components/appbar/model/TopAppBarDividerStyle;Lkotlin/jvm/functions/Function3;FLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/BitwardenTopAppBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10241,7 +10278,8 @@
                 "descriptor": "(Lkotlinx/collections/immutable/ImmutableList;Landroidx/compose/ui/Modifier;ZLjava/lang/String;ILjava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/action/BitwardenOverflowActionItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10360,7 +10398,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/action/BitwardenSearchActionItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10442,7 +10481,8 @@
                 "descriptor": "(Ljava/lang/String;Lcom/bitwarden/ui/platform/theme/color/BitwardenColorScheme$StatusBadgeVariantColors;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/badge/BitwardenStatusBadge.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10527,7 +10567,8 @@
                 "descriptor": "(ILandroidx/compose/ui/Modifier;ZJJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/badge/NotificationBadge.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10635,7 +10676,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/painter/Painter;ZZLandroidx/compose/material3/ButtonColors;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenFilledButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10808,7 +10850,8 @@
                 "descriptor": "(ILjava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenFilledIconButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10929,7 +10972,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/painter/Painter;ZZLcom/bitwarden/ui/platform/components/button/model/BitwardenOutlinedButtonColors;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenOutlinedButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11102,7 +11146,8 @@
                 "descriptor": "(ILjava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;ZZJJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenStandardIconButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11262,7 +11307,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/painter/Painter;ZZJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenTextButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11414,7 +11460,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;ZLjava/lang/String;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;Landroidx/compose/foundation/layout/PaddingValues;Ljava/lang/String;ILandroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenTextSelectionButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11632,7 +11679,8 @@
                 "descriptor": "(ILjava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/button/BitwardenTonalIconButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11753,7 +11801,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/bitwarden/ui/platform/components/button/model/BitwardenButtonData;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/button/model/BitwardenButtonData;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/card/BitwardenActionCard.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11928,7 +11977,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/bitwarden/ui/platform/components/icon/model/IconData;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/card/BitwardenInfoCalloutCard.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12010,7 +12060,8 @@
                 "descriptor": "(Lcom/bitwarden/ui/platform/components/content/model/ContentBlockData;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;JJZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/content/BitwardenContentBlock.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12142,7 +12193,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/bitwarden/ui/platform/components/icon/model/IconData;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/button/model/BitwardenButtonData;Lcom/bitwarden/ui/platform/components/button/model/BitwardenButtonData;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/content/BitwardenEmptyContent.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12289,7 +12341,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/content/BitwardenLoadingContent.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12358,7 +12411,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Ljava/lang/Throwable;Lcom/bitwarden/ui/platform/manager/IntentManager;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dialog/BitwardenBasicDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12479,7 +12533,8 @@
                 "descriptor": "(Ljava/time/LocalDate;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;ZZZLjava/time/Clock;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dialog/BitwardenDatePickerDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12613,7 +12668,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dialog/BitwardenLoadingDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12669,7 +12725,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/time/LocalDate;Lkotlin/jvm/functions/Function1;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function3;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;Landroidx/compose/foundation/layout/PaddingValues;Ljava/lang/String;ZZZLjava/time/Clock;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dropdown/BitwardenDatePickerButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12900,7 +12957,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZLjava/lang/String;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;Landroidx/compose/foundation/layout/PaddingValues;Ljava/lang/String;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dropdown/BitwardenMultiSelectButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13129,7 +13187,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/field/BitwardenHiddenPasswordField.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13235,7 +13294,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;ZZLjava/lang/String;ZLjava/lang/String;ZIILandroidx/compose/foundation/text/KeyboardActions;Ljava/lang/String;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/field/BitwardenPasswordField.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13529,7 +13589,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/icon/model/IconData;Ljava/lang/String;ZZZLandroidx/compose/ui/text/TextStyle;JZILandroidx/compose/foundation/text/KeyboardActions;IZZLandroidx/compose/ui/text/input/VisualTransformation;Lcom/bitwarden/ui/platform/components/field/model/TextToolbarType;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Landroidx/compose/foundation/layout/PaddingValues;Ljava/lang/String;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;IIII)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/field/BitwardenTextField.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13942,7 +14003,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/header/BitwardenExpandingListHeader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14076,7 +14138,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/header/BitwardenListHeaderText.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14158,7 +14221,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/AnnotatedString;ZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/row/BitwardenExternalLinkRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14329,7 +14393,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/icon/model/IconData;ILandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/row/BitwardenPushRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14461,7 +14526,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/AnnotatedString;Ljava/lang/String;ZZZZLcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/row/BitwardenTextRow.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14669,7 +14735,8 @@
                 "descriptor": "(ILkotlin/ranges/ClosedRange;Lkotlin/jvm/functions/Function2;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/slider/BitwardenSlider.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14814,7 +14881,8 @@
                 "descriptor": "(Lcom/bitwarden/ui/platform/components/snackbar/model/BitwardenSnackbarData;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/snackbar/BitwardenSnackbar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14920,7 +14988,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/button/model/BitwardenHelpButtonData;ZZLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/toggle/BitwardenSwitch.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15125,7 +15194,8 @@
                 "descriptor": "(ILandroidx/compose/runtime/Composer;I)Landroidx/compose/ui/graphics/vector/VectorPainter;",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/util/RememberVectorPainter.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
