@@ -15,7 +15,8 @@
                 "descriptor": "(Ljava/lang/String;Lorg/jetbrains/compose/resources/DrawableResource;Lorg/jetbrains/kotlinconf/ui/components/ActionSize;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;ZFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Action.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -152,7 +153,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Button.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -288,7 +290,8 @@
                 "descriptor": "(Ljava/lang/String;ZLandroidx/compose/ui/Modifier;Lorg/jetbrains/kotlinconf/ui/components/CardTagSize;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/CardTag.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -398,7 +401,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/DayHeader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -537,7 +541,8 @@
                 "descriptor": "(FJLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Divider.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -622,7 +627,8 @@
                 "descriptor": "(FJLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Divider.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -707,7 +713,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ErrorLoading.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -791,7 +798,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ErrorLoading.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -865,7 +873,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ErrorLoading.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -939,7 +948,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;ZLjava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ErrorLoading.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1085,7 +1095,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Lorg/jetbrains/kotlinconf/ui/components/Emotion;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;ZLandroidx/compose/foundation/relocation/BringIntoViewRequester;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/FeedbackForm.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1222,7 +1233,8 @@
                 "descriptor": "(Ljava/util/List;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Filters.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1307,7 +1319,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function1;ZLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/FiltersTag.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1430,7 +1443,8 @@
                 "descriptor": "(Ljava/util/List;ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/HeaderToggleButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1528,7 +1542,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Icon.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1636,7 +1651,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/Emotion;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Kodee.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1708,7 +1724,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/Emotion;ZLandroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Kodee.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1816,7 +1833,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/Emotion;ZLandroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Kodee.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1924,7 +1942,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeMainHeader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2017,7 +2036,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLjava/lang/String;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeSearchBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2141,7 +2161,8 @@
                 "descriptor": "(Ljava/util/List;ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeSwitcher.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2239,7 +2260,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/LargeSwitcher.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2360,7 +2382,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/MainHeaderContainerState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2489,7 +2512,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainHeader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2600,7 +2624,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/MainNavDestination;Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainNavigationBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2698,7 +2723,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/MainNavDestination;Ljava/util/List;Lkotlin/jvm/functions/Function1;ZLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/MainNavigationRail.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2809,7 +2835,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/NowButtonState;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/NowButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2907,7 +2934,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/NowButtonState;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/NowButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3005,7 +3033,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/NowLabel.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3079,7 +3108,8 @@
                 "descriptor": "(Lorg/jetbrains/compose/resources/DrawableResource;ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/OverlayIconButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3200,7 +3230,8 @@
                 "descriptor": "(Ljava/lang/String;Lorg/jetbrains/compose/resources/DrawableResource;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/OverlayTextButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3298,7 +3329,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lorg/jetbrains/compose/resources/DrawableResource;Lorg/jetbrains/compose/resources/DrawableResource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/PageMenuItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3411,7 +3443,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;ZLjava/lang/String;ZZLkotlin/jvm/functions/Function1;ZLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/PageTitle.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3617,7 +3650,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ParagraphTitle.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3691,7 +3725,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/PartnerCard.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3791,7 +3826,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/PartyAnimation.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3886,7 +3922,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Ljava/lang/String;Landroidx/compose/ui/focus/FocusRequester;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/SearchInput.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4007,7 +4044,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/SectionTitle.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4091,7 +4129,8 @@
                 "descriptor": "(Lorg/jetbrains/kotlinconf/ui/components/ServiceEventData;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ServiceEvents.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4173,7 +4212,8 @@
                 "descriptor": "(Ljava/util/List;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/ServiceEvents.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4245,7 +4285,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/SettingsItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4368,7 +4409,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Ljava/util/List;Ljava/util/List;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/SpeakerCard.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4517,7 +4559,8 @@
                 "descriptor": "(Ljava/util/List;Ljava/util/List;ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Switcher.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4638,7 +4681,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Switcher.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4759,7 +4803,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/util/List;ZLkotlin/jvm/functions/Function1;Ljava/util/Set;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lorg/jetbrains/kotlinconf/ui/components/TalkStatus;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/TalkCard.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5019,7 +5064,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/ui/text/TextStyle;IZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Text.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5158,7 +5204,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Toggle.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5268,7 +5315,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/Tooltip.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5329,7 +5377,8 @@
                 "descriptor": "(Lorg/jetbrains/compose/resources/DrawableResource;Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/org/jetbrains/kotlinconf/ui/components/TopMenuButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
