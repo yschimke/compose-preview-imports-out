@@ -2577,8 +2577,8 @@
       "sourceFunction": "PreviewMullvadProgressIndicator"
     }
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:41:20.507Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T04:08:04.764Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -2594,7 +2594,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "mullvad/mullvadvpn-app",
-    "ref": "7e96b01962ab2c6a71a4de233e8449cf80dedd71",
+    "ref": "0131082364b8dbf37d0bb21bbe8d283b0a79b89f",
     "module": ":lib:ui:designsystem"
   }
 }
