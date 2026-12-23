@@ -6227,8 +6227,8 @@
       "sourceFunction": "MatteControlsDarkPreview"
     }
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T04:33:20.967Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T04:48:34.788Z",
   "display": {
     "hero": "home"
   },
@@ -6403,7 +6403,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "tunjid/heron",
-    "ref": "b014d7953228737ffd1d99b6a6f2adaa4288acf7",
+    "ref": "a44392fd77fbbd11d0cf32656feb85d883b87388",
     "module": ""
   }
 }
