@@ -15,7 +15,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/CardColors;Landroidx/compose/material3/CardElevation;Landroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -378,7 +379,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -658,7 +660,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JJIFLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -904,7 +907,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1212,7 +1216,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1769,7 +1774,8 @@
                 "descriptor": "(Ldev/johnoreilly/common/viewmodel/Country;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/countrylist/CountryListUI.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1841,7 +1847,8 @@
                 "descriptor": "(Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1921,7 +1928,8 @@
                 "descriptor": "(Ldev/johnoreilly/common/model/Network;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1988,7 +1996,8 @@
                 "descriptor": "(Ljava/util/List;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2042,7 +2051,8 @@
                 "descriptor": "(Ldev/johnoreilly/common/remote/Station;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2111,7 +2121,8 @@
                 "descriptor": "(Ljava/lang/String;JJLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/ui/BikeSharePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {

@@ -1041,8 +1041,8 @@
       "sourceFunction": "TypographySpecimenPreview"
     }
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:19:37.941Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T03:56:42.023Z",
   "display": {
     "hero": "station-list"
   },
@@ -1061,7 +1061,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "joreilly/BikeShare",
-    "ref": "c53b3f0e12b70a4b5191925ba56b25cbfb31b52f",
+    "ref": "48a5547b47e7643c1e9ce6da58f62c5da3409907",
     "module": ":common"
   }
 }
