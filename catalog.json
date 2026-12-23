@@ -710,7 +710,7 @@
             "width": 293,
             "height": 32
           },
-          "label": "If you are having trouble, make sure your phone is running the same version of Pocket Casts as your watch (8.27-rc-3)",
+          "label": "If you are having trouble, make sure your phone is running the same version of Pocket Casts as your watch (8.27-rc-5)",
           "padding": {
             "start": 0,
             "top": 0,
@@ -972,8 +972,8 @@
   "library": [
     "Wear Compose Material"
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:56:50.589Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T04:16:49.206Z",
   "display": {
     "surface": "dark",
     "hero": "Screens/Playback effects"
@@ -993,7 +993,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "Automattic/pocket-casts-android",
-    "ref": "78f3d7c913fdeff3437c5932fd7f5244db084c80",
+    "ref": "8f9eed5050244239247cc634a09bbc6a32b0ebfb",
     "module": ":wear"
   }
 }
