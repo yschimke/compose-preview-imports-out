@@ -15,7 +15,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/CardColors;Landroidx/compose/material3/CardElevation;Landroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -373,7 +374,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -809,7 +811,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -884,6 +887,31 @@
                 },
                 {
                     "previewId": "com.example.jetlagged.HomeScreenCardsKt.AverageTimeInBedCard_larger_screen",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_pixel_2",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_width_1280dp_height_800dp_dpi_240",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.example.jetlagged.JetLaggedScreenKt.JetLaggedScreen-uVTuf4s_width_673dp_height_841dp",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.example.jetlagged.sleep.JetLaggedHeaderKt.JetLaggedHeader",
                     "componentId": null,
                     "group": null
                 }
@@ -1089,7 +1117,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1661,7 +1690,8 @@
                 "descriptor": "(FJLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/com/example/jetlagged/backgrounds/FadingCircleBackground.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1728,7 +1758,8 @@
                 "descriptor": "(Lcom/example/jetlagged/sleep/SleepType;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/com/example/jetlagged/sleep/SleepBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1782,7 +1813,8 @@
                 "descriptor": "(Lcom/example/jetlagged/sleep/SleepDayData;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetlagged/sleep/SleepBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1849,7 +1881,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)Lcom/example/jetlagged/ui/theme/JetLaggedExtraColors;",
                 "sourceFile": "src/main/java/com/example/jetlagged/ui/theme/Theme.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],

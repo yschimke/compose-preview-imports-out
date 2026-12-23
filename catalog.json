@@ -508,8 +508,8 @@
   "library": [
     "custom Canvas drawing + custom layouts"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-09T02:43:35.468Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T02:44:10.048Z",
   "display": {
     "surface": "light",
     "hero": "Cards/Heart rate"
