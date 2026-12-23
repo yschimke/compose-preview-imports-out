@@ -15,7 +15,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FLandroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/TopAppBarColors;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -334,7 +335,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;FLandroidx/compose/foundation/layout/Arrangement$Horizontal;Landroidx/compose/ui/Alignment$Vertical;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -550,7 +552,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/ButtonColors;Landroidx/compose/material3/ButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1025,7 +1028,8 @@
                 "descriptor": "(ZLandroidx/compose/ui/Modifier;Landroidx/compose/material3/FloatingToolbarColors;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/material3/FloatingToolbarScrollBehavior;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;FFLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1396,7 +1400,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1857,7 +1862,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconToggleButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2325,7 +2331,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2675,7 +2682,8 @@
                 "descriptor": "(Landroidx/compose/material3/ColorScheme;Landroidx/compose/material3/MotionScheme;Landroidx/compose/material3/Shapes;Landroidx/compose/material3/Typography;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2945,7 +2953,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJIFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3170,7 +3179,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JJIFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3369,7 +3379,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;IJJLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3774,7 +3785,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/material3/SearchBarState;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/text/input/InputTransformation;Landroidx/compose/foundation/text/input/OutputTransformation;Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/TextFieldColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Landroidx/compose/runtime/Composer;IIII)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": true
             },
             "parameters": [
                 {
@@ -4098,9 +4110,13 @@
                 }
             ],
             "code": {
-                "call": null,
-                "imports": [],
-                "refusedReason": "a member of androidx.compose.material3.SearchBarDefaults, so a call site needs an instance of it",
+                "call": "SearchBarDefaults.InputField(textFieldState = rememberTextFieldState(), searchBarState = rememberSearchBarState(), onSearch = {})",
+                "imports": [
+                    "androidx.compose.material3.SearchBarDefaults",
+                    "androidx.compose.foundation.text.input.rememberTextFieldState",
+                    "androidx.compose.material3.rememberSearchBarState"
+                ],
+                "refusedReason": null,
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -4805,7 +4821,8 @@
                 "descriptor": "(Landroidx/compose/material3/SearchBarState;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material3/SearchBarColors;FFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5068,7 +5085,8 @@
                 "descriptor": "(Landroidx/compose/material3/SnackbarHostState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5272,7 +5290,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/ui/graphics/Shape;JJFFLandroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5628,7 +5647,8 @@
                 "descriptor": "(Landroidx/compose/material3/SwipeToDismissBoxState;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;ZZZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6003,7 +6023,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6600,7 +6621,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;FZLkotlin/jvm/functions/Function2;Landroidx/compose/material3/ToggleButtonShapes;Landroidx/compose/material3/ToggleButtonColors;Landroidx/compose/material3/ToggleButtonElevation;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7003,7 +7025,8 @@
                 "descriptor": "(Lcom/example/jetcaster/core/model/PodcastInfo;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetcaster/ui/podcast/PodcastDetailsScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7083,7 +7106,8 @@
                 "descriptor": "(Lcom/example/jetcaster/core/model/PodcastInfo;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetcaster/ui/podcast/PodcastDetailsScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7261,7 +7285,8 @@
                 "descriptor": "(Lcom/example/jetcaster/core/model/EpisodeInfo;Lcom/example/jetcaster/core/model/PodcastInfo;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetcaster/ui/shared/EpisodeListItem.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
