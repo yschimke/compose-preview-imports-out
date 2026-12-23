@@ -1035,8 +1035,8 @@
       "sourceFunction": "TypographySpecimenPreview"
     }
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:27:14.885Z",
+  "renderer": "compose-preview 2.115.2",
+  "generatedAt": "2026-12-23T03:59:08.174Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -1052,7 +1052,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "joreilly/ClimateTraceKMP",
-    "ref": "158db985f87db687309524aefeab3997d19c03d6",
+    "ref": "0b2c7a60428eb638cf402660f943269be89a6f59",
     "module": ":composeApp"
   }
 }
