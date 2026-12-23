@@ -15,7 +15,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FLandroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/TopAppBarColors;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -354,7 +355,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;FJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -551,7 +553,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1047,7 +1050,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/painter/Painter;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1442,7 +1446,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJIFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1657,7 +1662,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;IJJLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1992,7 +1998,8 @@
                 "descriptor": "(Landroidx/compose/material3/SliderState;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function0;Landroidx/compose/material3/SliderColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2531,7 +2538,8 @@
                 "descriptor": "(Landroidx/compose/material3/SnackbarHostState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2665,7 +2673,8 @@
                 "descriptor": "(Landroidx/compose/material3/SnackbarData;Landroidx/compose/ui/Modifier;ZLandroidx/compose/ui/graphics/Shape;JJJJJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2946,7 +2955,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3234,7 +3244,8 @@
                 "descriptor": "(Landroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3417,7 +3428,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4189,7 +4201,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Ljava/util/List;Ljava/util/List;JJLandroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/Button.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4419,7 +4432,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJLandroidx/compose/foundation/BorderStroke;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/Card.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4569,7 +4583,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/Divider.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4656,7 +4671,8 @@
                 "descriptor": "(Lcom/example/jetsnack/model/Filter;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/Filters.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4761,7 +4777,8 @@
                 "descriptor": "(ILkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/util/List;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/GradientTintedIconButton.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4874,7 +4891,8 @@
                 "descriptor": "(ILkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/QuantitySelector.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4979,7 +4997,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJLandroidx/compose/foundation/BorderStroke;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/components/Surface.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5164,7 +5183,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/DestinationBar.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5230,7 +5250,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/Feed.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5307,7 +5328,8 @@
                 "descriptor": "(Landroidx/compose/animation/SharedTransitionScope;Landroidx/compose/animation/AnimatedVisibilityScope;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/FilterScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5387,7 +5409,8 @@
                 "descriptor": "([Lcom/example/jetsnack/ui/home/HomeSections;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;JJLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/Home.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5506,7 +5529,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/Profile.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5572,7 +5596,8 @@
                 "descriptor": "(Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/example/jetsnack/model/SnackCollection;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/home/cart/Cart.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5714,7 +5739,8 @@
                 "descriptor": "(JLjava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/snackdetail/SnackDetail.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5806,7 +5832,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)Lcom/example/jetsnack/ui/theme/JetsnackColors;",
                 "sourceFile": "src/main/java/com/example/jetsnack/ui/theme/Theme.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],

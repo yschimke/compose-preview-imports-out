@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **17** |
 | Components with a11y greenlines | **6** |
 | Library | `custom design system (JetsnackTheme)`<br>`androidx.glance:glance-appwidget` |
-| Renderer | compose-preview 2.112.0 |
+| Renderer | compose-preview 2.115.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-16 |
+| Generated | 2026-12-23 |
 
 ## Components by group
 
