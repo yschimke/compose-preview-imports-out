@@ -11,28 +11,59 @@
           "path": "images/station-view/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 348,
+          "height": 359,
           "livePreview": "https://preview.coo.ee/joreilly-bikeshare/p/station-view__ideal__default",
           "previewId": "dev.johnoreilly.common.stationlist.StationListUIKt.StationViewPreview",
           "density": 2.625,
           "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 22,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
             "x": 0,
             "y": 0,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 137,
+            "y": 148,
             "width": 966,
             "height": 21
           },
@@ -47,7 +78,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -56,7 +87,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -68,13 +99,23 @@
       "wireframe": "wireframes/station-view.svg",
       "sourceFile": "src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "sourceModule": ":common",
-      "bodyLine": 135,
+      "bodyLine": 181,
       "sourceDirectory": "common",
       "sourceFunction": "StationViewPreview",
       "parameters": [
         {
           "name": "station",
           "type": "Station"
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "hasDefault": true
         }
       ]
     },
@@ -86,28 +127,59 @@
           "path": "images/station-view-mixed/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 348,
+          "height": 359,
           "livePreview": "https://preview.coo.ee/joreilly-bikeshare/p/station-view-mixed__ideal__default",
           "previewId": "dev.johnoreilly.common.ui.BikeSharePreviewsKt.StationViewMixedPreview",
           "density": 2.625,
           "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-mixed__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 22,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
             "x": 0,
             "y": 0,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 137,
+            "y": 148,
             "width": 966,
             "height": 21
           },
@@ -122,7 +194,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -131,7 +203,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -150,6 +222,16 @@
         {
           "name": "station",
           "type": "Station"
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "hasDefault": true
         }
       ]
     },
@@ -161,28 +243,59 @@
           "path": "images/station-view-full/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 348,
+          "height": 359,
           "livePreview": "https://preview.coo.ee/joreilly-bikeshare/p/station-view-full__ideal__default",
           "previewId": "dev.johnoreilly.common.ui.BikeSharePreviewsKt.StationViewFullPreview",
           "density": 2.625,
           "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-full__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 22,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
             "x": 0,
             "y": 0,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 137,
+            "y": 148,
             "width": 966,
             "height": 21
           },
@@ -197,7 +310,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -206,7 +319,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -225,6 +338,16 @@
         {
           "name": "station",
           "type": "Station"
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "hasDefault": true
         }
       ]
     },
@@ -236,28 +359,59 @@
           "path": "images/station-view-empty/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 348,
+          "height": 359,
           "livePreview": "https://preview.coo.ee/joreilly-bikeshare/p/station-view-empty__ideal__default",
           "previewId": "dev.johnoreilly.common.ui.BikeSharePreviewsKt.StationViewEmptyPreview",
           "density": 2.625,
           "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-empty__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 22,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
             "x": 0,
             "y": 0,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 137,
+            "y": 148,
             "width": 966,
             "height": 21
           },
@@ -272,7 +426,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -281,7 +435,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -300,6 +454,16 @@
         {
           "name": "station",
           "type": "Station"
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "hasDefault": true
         }
       ]
     },
@@ -311,28 +475,99 @@
           "path": "images/station-list/ideal__default.png",
           "state": "default",
           "width": 1050,
-          "height": 1086,
+          "height": 1119,
           "livePreview": "https://preview.coo.ee/joreilly-bikeshare/p/station-list__ideal__default",
           "previewId": "dev.johnoreilly.common.ui.BikeSharePreviewsKt.StationListContentPreview",
           "density": 2.625,
           "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-list__ideal__default.svg"
         }
       ],
-      "greenlines": [],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 22,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 402,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 402,
+            "width": 105,
+            "height": 105
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "checkbox",
+          "detail": {
+            "role": "checkbox",
+            "bounds": {
+              "x": 893,
+              "y": 782,
+              "width": 105,
+              "height": 105
+            }
+          },
+          "bounds": {
+            "x": 893,
+            "y": 782,
+            "width": 105,
+            "height": 105
+          }
+        }
+      ],
       "redlines": [
         {
           "bounds": {
             "x": 0,
             "y": 0,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 22,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 137,
+            "y": 148,
             "width": 966,
             "height": 21
           },
@@ -347,7 +582,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -356,7 +591,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 206,
+            "y": 217,
             "width": 84,
             "height": 84
           },
@@ -365,16 +600,26 @@
         {
           "bounds": {
             "x": 0,
-            "y": 369,
+            "y": 380,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 402,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 506,
+            "y": 528,
             "width": 966,
             "height": 21
           },
@@ -389,7 +634,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 575,
+            "y": 597,
             "width": 84,
             "height": 84
           },
@@ -398,7 +643,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 575,
+            "y": 597,
             "width": 84,
             "height": 84
           },
@@ -407,16 +652,26 @@
         {
           "bounds": {
             "x": 0,
-            "y": 738,
+            "y": 760,
             "width": 1050,
-            "height": 348
+            "height": 359
           },
           "cornerRadius": 8
         },
         {
           "bounds": {
+            "x": 893,
+            "y": 782,
+            "width": 105,
+            "height": 105
+          },
+          "role": "Checkbox",
+          "cornerRadius": 20
+        },
+        {
+          "bounds": {
             "x": 42,
-            "y": 875,
+            "y": 908,
             "width": 966,
             "height": 21
           },
@@ -431,7 +686,7 @@
         {
           "bounds": {
             "x": 42,
-            "y": 944,
+            "y": 977,
             "width": 84,
             "height": 84
           },
@@ -440,7 +695,7 @@
         {
           "bounds": {
             "x": 677,
-            "y": 944,
+            "y": 977,
             "width": 84,
             "height": 84
           },
@@ -459,6 +714,16 @@
         {
           "name": "stationList",
           "type": "List<Station>"
+        },
+        {
+          "name": "favouriteStationIds",
+          "type": "Set<String>",
+          "hasDefault": true
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "(Station) -> Unit",
+          "hasDefault": true
         }
       ]
     },
@@ -510,6 +775,16 @@
         {
           "name": "network",
           "type": "Network"
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "hasDefault": true
+        },
+        {
+          "name": "countryName",
+          "type": "String?",
+          "hasDefault": true
         },
         {
           "name": "networkSelected",
@@ -609,6 +884,11 @@
         {
           "name": "modifier",
           "type": "Modifier",
+          "hasDefault": true
+        },
+        {
+          "name": "selectedNetworkId",
+          "type": "String?",
           "hasDefault": true
         }
       ]
@@ -1041,8 +1321,8 @@
       "sourceFunction": "TypographySpecimenPreview"
     }
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T03:56:42.023Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T03:55:55.444Z",
   "display": {
     "hero": "station-list"
   },
@@ -1061,7 +1341,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "joreilly/BikeShare",
-    "ref": "48a5547b47e7643c1e9ce6da58f62c5da3409907",
+    "ref": "7c30b17e35b415aa6fa75959419e93897ce73793",
     "module": ":common"
   }
 }

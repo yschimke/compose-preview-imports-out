@@ -42,11 +42,11 @@ customising the live render are two ends of one workflow.
 | Rendered images (PNG) | **11** |
 | Editable wireframes (SVG) | **11** |
 | Editable design vectors (figma-svg) | **11** |
-| Components with a11y greenlines | **0** |
+| Components with a11y greenlines | **5** |
 | Library | — |
-| Renderer | compose-preview 2.115.2 |
+| Renderer | compose-preview 2.116.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-23 |
+| Generated | 2026-12-30 |
 
 ## Components by group
 

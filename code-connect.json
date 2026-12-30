@@ -4,16 +4,16 @@
   "label": "Compose",
   "source": {
     "repo": "joreilly/BikeShare",
-    "ref": "48a5547b47e7643c1e9ce6da58f62c5da3409907",
+    "ref": "7c30b17e35b415aa6fa75959419e93897ce73793",
     "module": ":common"
   },
-  "generatedAt": "2026-12-23T03:56:42.374Z",
+  "generatedAt": "2026-12-30T03:55:55.939Z",
   "mappings": [
     {
       "componentId": "station-view",
       "figmaLayerName": "station-view",
       "componentName": "StationView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "StationViewPreview",
@@ -34,6 +34,32 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view__ideal__default.svg"
@@ -42,7 +68,7 @@
       "componentId": "station-view-mixed",
       "figmaLayerName": "station-view-mixed",
       "componentName": "StationView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "StationViewMixedPreview",
@@ -63,6 +89,32 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-mixed__ideal__default.svg"
@@ -71,7 +123,7 @@
       "componentId": "station-view-full",
       "figmaLayerName": "station-view-full",
       "componentName": "StationView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "StationViewFullPreview",
@@ -92,6 +144,32 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-full__ideal__default.svg"
@@ -100,7 +178,7 @@
       "componentId": "station-view-empty",
       "figmaLayerName": "station-view-empty",
       "componentName": "StationView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "StationViewEmptyPreview",
@@ -121,6 +199,32 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "isFavourite",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-view-empty__ideal__default.svg"
@@ -129,7 +233,7 @@
       "componentId": "station-list",
       "figmaLayerName": "station-list",
       "componentName": "StationListContent",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/stationlist/StationListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "StationListContentPreview",
@@ -150,6 +254,32 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "favouriteStationIds",
+          "type": "Set<String>",
+          "typeFqn": "kotlin.collections.Set",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "onToggleFavourite",
+          "type": "(Station) -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/station-list__ideal__default.svg"
@@ -158,7 +288,7 @@
       "componentId": "network-view",
       "figmaLayerName": "network-view",
       "componentName": "NetworkView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "NetworkViewPreview",
@@ -175,6 +305,32 @@
           "composableSlot": false,
           "composableSlotReceiver": null,
           "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "isSelected",
+          "type": "Boolean",
+          "typeFqn": "kotlin.Boolean",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "countryName",
+          "type": "String?",
+          "typeFqn": "kotlin.String",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": true,
           "noArgConstructible": false,
           "noArgFactory": null,
           "scopeDslReceiver": null,
@@ -200,7 +356,7 @@
       "componentId": "network-list",
       "figmaLayerName": "network-list",
       "componentName": "NetworkList",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/networklist/NetworkListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "NetworkListPreview",
@@ -247,6 +403,19 @@
           "noArgFactory": null,
           "scopeDslReceiver": null,
           "lambdaReturnTypeFqn": null
+        },
+        {
+          "name": "selectedNetworkId",
+          "type": "String?",
+          "typeFqn": "kotlin.String",
+          "hasDefault": true,
+          "composableSlot": false,
+          "composableSlotReceiver": null,
+          "nullable": true,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": null
         }
       ],
       "figmaSvg": "https://preview.coo.ee/joreilly-bikeshare/render/network-list__ideal__default.svg"
@@ -255,7 +424,7 @@
       "componentId": "country-view",
       "figmaLayerName": "country-view",
       "componentName": "CountryView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/countrylist/CountryListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/countrylist/CountryListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "CountryViewPreview",
@@ -297,7 +466,7 @@
       "componentId": "country-list",
       "figmaLayerName": "country-list",
       "componentName": "CountryView",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/countrylist/CountryListUI.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/countrylist/CountryListUI.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "CountryViewListPreview",
@@ -339,7 +508,7 @@
       "componentId": "color-scheme",
       "figmaLayerName": "color-scheme",
       "componentName": "Swatch",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/ui/BikeSharePreviews.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/ui/BikeSharePreviews.kt",
       "label": "Compose",
       "confidence": "HIGH",
       "previewName": "ColorSchemeSpecimenPreview",
@@ -394,7 +563,7 @@
       "componentId": "typography",
       "figmaLayerName": "typography",
       "componentName": "TypographySpecimenPreview",
-      "source": "https://github.com/joreilly/BikeShare/blob/48a5547b47e7643c1e9ce6da58f62c5da3409907/common/src/commonMain/kotlin/dev/johnoreilly/common/ui/BikeSharePreviews.kt",
+      "source": "https://github.com/joreilly/BikeShare/blob/7c30b17e35b415aa6fa75959419e93897ce73793/common/src/commonMain/kotlin/dev/johnoreilly/common/ui/BikeSharePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "TypographySpecimenPreview",
