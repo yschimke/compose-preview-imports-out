@@ -15,7 +15,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/ScrollState;Landroidx/compose/ui/window/PopupProperties;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -262,7 +263,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -483,7 +485,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;JJFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -770,7 +773,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -914,6 +918,16 @@
             "bindings": [
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcEditViewKt.NfcEditViewPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcDisabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -1125,7 +1139,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1440,7 +1455,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/ButtonElevation;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ButtonColors;Landroidx/compose/foundation/layout/PaddingValues;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1583,6 +1599,16 @@
             ],
             "bindings": [
                 {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcDisabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcUnavailablePreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewPreview",
                     "componentId": null,
                     "group": null
@@ -1594,6 +1620,11 @@
                 },
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -1790,7 +1821,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/foundation/BorderStroke;Landroidx/compose/material/ChipColors;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2093,7 +2125,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2251,7 +2284,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2496,7 +2530,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2801,7 +2836,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJILandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2985,7 +3021,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/RadioButtonColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3190,7 +3227,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/material/ScaffoldState;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;IZLkotlin/jvm/functions/Function3;ZLandroidx/compose/ui/graphics/Shape;FJJJJJLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3778,7 +3816,8 @@
                 "descriptor": "(Landroidx/compose/material/SnackbarHostState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3912,7 +3951,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJLandroidx/compose/foundation/BorderStroke;FLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4027,6 +4067,11 @@
                 },
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -4174,7 +4219,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material/SwitchColors;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4399,7 +4445,8 @@
                 "descriptor": "(Landroidx/compose/foundation/text/input/TextFieldState;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/foundation/text/input/InputTransformation;Landroidx/compose/foundation/text/input/OutputTransformation;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/input/KeyboardActionHandler;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Landroidx/compose/foundation/ScrollState;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/material/TextFieldColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4680,6 +4727,11 @@
                 },
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -6043,7 +6095,8 @@
                 "descriptor": "(Landroidx/compose/ui/text/TextStyle;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6088,6 +6141,11 @@
                 },
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 }
@@ -6156,7 +6214,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -6389,6 +6448,16 @@
                     "group": null
                 },
                 {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcDisabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcUnavailablePreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewPreview",
                     "componentId": null,
                     "group": null
@@ -6400,6 +6469,11 @@
                 },
                 {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -6993,7 +7067,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/graphics/Shape;JJJJFLandroidx/compose/ui/window/DialogProperties;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7472,7 +7547,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/ScrollState;Landroidx/compose/ui/window/PopupProperties;Landroidx/compose/ui/graphics/Shape;JFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -7839,7 +7915,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/material3/MenuItemColors;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8138,7 +8215,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;FLandroidx/compose/foundation/layout/WindowInsets;Landroidx/compose/material3/TopAppBarColors;Landroidx/compose/material3/TopAppBarScrollBehavior;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -8437,7 +8515,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/material3/IconButtonColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9083,7 +9162,8 @@
                 "descriptor": "(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -9798,7 +9878,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JJFLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10009,7 +10090,8 @@
                 "descriptor": "(Landroidx/compose/foundation/layout/RowScope;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function2;ZLandroidx/compose/material3/NavigationBarItemColors;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": "androidx.compose.foundation.layout.RowScope"
+                "receiver": "androidx.compose.foundation.layout.RowScope",
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10301,7 +10383,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;JFJIFLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -10521,7 +10604,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;IJJLandroidx/compose/foundation/layout/WindowInsets;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11361,7 +11445,8 @@
                 "descriptor": "(Landroidx/compose/material3/SnackbarHostState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -11540,7 +11625,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -12982,7 +13068,8 @@
                 "descriptor": "(Ljava/util/List;Ljava/util/List;Lio/homeassistant/companion/android/common/assist/AssistViewModelBase$AssistInputMode;Lio/homeassistant/companion/android/assist/ui/AssistUiPipeline;ZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/SheetState;Ljava/lang/String;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/assist/ui/AssistSheet.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13205,7 +13292,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/changelog/ChangelogUiState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/changelog/ui/ChangelogScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -13298,7 +13386,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/FrontendViewState;Lkotlin/jvm/functions/Function1;Landroid/webkit/WebChromeClient;Lio/homeassistant/companion/android/frontend/js/FrontendJsCallback;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Landroid/view/View;Lio/homeassistant/companion/android/frontend/FrontendWebViewSettings;Ljava/lang/Boolean;Lio/homeassistant/companion/android/common/data/prefs/NightModeTheme;Lio/homeassistant/companion/android/common/data/prefs/ScreenOrientation;ZLio/homeassistant/companion/android/frontend/permissions/PermissionRequest;Lio/homeassistant/companion/android/frontend/dialog/FrontendDialog;Lio/homeassistant/companion/android/frontend/filechooser/FileChooserRequest;Lio/homeassistant/companion/android/frontend/error/FrontendConnectionErrorStateProvider;Lio/homeassistant/companion/android/onboarding/locationforsecureconnection/LocationForSecureConnectionViewModel;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Lkotlinx/coroutines/flow/Flow;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;IIIIIII)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/FrontendScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14026,7 +14115,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/dialog/HttpAuthDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14124,7 +14214,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/dialog/FrontendDialog$Information;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/dialog/InformationDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14196,7 +14287,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/dialog/FrontendDialog$Confirm;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/dialog/SimpleConfirmDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14268,7 +14360,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/homeassistant/companion/android/common/data/connectivity/ConnectivityCheckState;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/error/FrontendConnectionErrorScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14496,7 +14589,8 @@
                 "descriptor": "(ZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/improv/ui/ImprovPermission.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14619,7 +14713,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/improv/ImprovUIState;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/improv/ui/ImprovSheet.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14745,7 +14840,8 @@
                 "descriptor": "(ZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/insecure/BlockInsecureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -14928,7 +15024,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/matterthread/ui/MatterThreadDialogs.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],
@@ -14970,7 +15067,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/dialog/FrontendDialog$MatterThreadTerminalDialog;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/matterthread/ui/MatterThreadDialogs.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15029,7 +15127,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/frontend/permissions/PermissionRequest$Improv;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/permissions/ImprovPermissionPrompt.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15083,7 +15182,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/frontend/permissions/NotificationPermissionPrompt.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15152,7 +15252,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/launch/link/LinkUiState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/launch/link/LinkActivity.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15245,7 +15346,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/loading/LoadingScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15369,7 +15471,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/matter/MatterCommissioningViewModel$CommissioningFlowStep;Ljava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/full/kotlin/io/homeassistant/companion/android/matter/MatterCommissioningScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15514,7 +15617,8 @@
                 "descriptor": "(Ljava/lang/String;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/nfc/views/NfcEditView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15619,16 +15723,17 @@
                 "name": "NfcWelcomeView",
                 "origin": "PROJECT",
                 "jvmName": "NfcWelcomeView",
-                "descriptor": "(ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
+                "descriptor": "(Lio/homeassistant/companion/android/nfc/NfcState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/nfc/views/NfcWelcomeView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
-                    "name": "isNfcEnabled",
-                    "type": "Boolean",
-                    "typeFqn": "kotlin.Boolean",
+                    "name": "nfcState",
+                    "type": "NfcState",
+                    "typeFqn": "io.homeassistant.companion.android.nfc.NfcState",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -15681,17 +15786,25 @@
             "slots": [],
             "bindings": [
                 {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcDisabledPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewNfcUnavailablePreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWelcomeViewKt.NfcWelcomeViewPreview",
                     "componentId": null,
                     "group": null
                 }
             ],
             "code": {
-                "call": "NfcWelcomeView(isNfcEnabled = false, onReadClicked = {}, onWriteClicked = {})",
-                "imports": [
-                    "io.homeassistant.companion.android.nfc.views.NfcWelcomeView"
-                ],
-                "refusedReason": null,
+                "call": null,
+                "imports": [],
+                "refusedReason": "no placeholder can be written for required parameter `nfcState: NfcState`",
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -15714,16 +15827,17 @@
                 "name": "NfcWriteView",
                 "origin": "PROJECT",
                 "jvmName": "NfcWriteView",
-                "descriptor": "(ZLjava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
+                "descriptor": "(Lio/homeassistant/companion/android/nfc/NfcState;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/nfc/views/NfcWriteView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
-                    "name": "isNfcEnabled",
-                    "type": "Boolean",
-                    "typeFqn": "kotlin.Boolean",
+                    "name": "nfcState",
+                    "type": "NfcState",
+                    "typeFqn": "io.homeassistant.companion.android.nfc.NfcState",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -15784,14 +15898,17 @@
                     "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcEnabledPreview",
                     "componentId": null,
                     "group": null
+                },
+                {
+                    "previewId": "io.homeassistant.companion.android.nfc.views.NfcWriteViewKt.NfcWriteViewNfcUnavailablePreview",
+                    "componentId": null,
+                    "group": null
                 }
             ],
             "code": {
-                "call": "NfcWriteView(isNfcEnabled = false, identifier = null)",
-                "imports": [
-                    "io.homeassistant.companion.android.nfc.views.NfcWriteView"
-                ],
-                "refusedReason": null,
+                "call": null,
+                "imports": [],
+                "refusedReason": "no placeholder can be written for required parameter `nfcState: NfcState`",
                 "requiredOptIns": [],
                 "androidxOptIns": []
             },
@@ -15817,7 +15934,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/nfc/TagReaderUiState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/nfc/views/TagReaderScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -15954,7 +16072,8 @@
                 "descriptor": "(Ljava/lang/String;ZZLkotlin/jvm/functions/Function1;Landroid/webkit/WebChromeClient;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Ljava/lang/Boolean;Landroidx/compose/ui/Modifier;Lio/homeassistant/companion/android/frontend/filechooser/FileChooserRequest;Lio/homeassistant/companion/android/frontend/permissions/PermissionRequest;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/connection/ConnectionScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16163,7 +16282,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/common/data/connectivity/ConnectivityCheckState;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/connection/ConnectivityChecksSection.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16248,7 +16368,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/localfirst/LocalFirstScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16342,7 +16463,8 @@
                 "descriptor": "(Ljava/lang/Boolean;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/locationforsecureconnection/LocationForSecureConnectionScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16525,7 +16647,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/locationsharing/LocationSharingScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16643,7 +16766,8 @@
                 "descriptor": "(ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/manualserver/ManualServerScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16800,7 +16924,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ZZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/nameyourdevice/NameYourDeviceScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -16970,7 +17095,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/onboarding/serverdiscovery/DiscoveryState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/serverdiscovery/ServerDiscoveryScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -17217,7 +17343,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ZZLkotlin/jvm/functions/Function1;ZZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/sethomenetwork/SetHomeNetworkScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -17439,7 +17566,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroid/net/Uri;Ljava/lang/String;Ljava/lang/String;ZZLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/wearmtls/WearMTLSScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -17648,7 +17776,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/welcome/WelcomeInvitationScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -17779,7 +17908,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/onboarding/welcome/WelcomeScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -17884,7 +18014,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/settings/assist/AssistSettingsUiState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/assist/AssistSettingsScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18052,7 +18183,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/common/util/GestureAction;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/gestures/views/GestureActionsView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18132,7 +18264,8 @@
                 "descriptor": "(Ljava/util/Map;Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/gestures/views/GesturesListView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18225,7 +18358,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/settings/mediacontrols/MediaControlsSettingsUiState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/mediacontrols/MediaControlsSettingsScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18341,7 +18475,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/database/notification/NotificationItem;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/notification/views/NotificationDetailView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18408,7 +18543,8 @@
                 "descriptor": "(Landroidx/compose/material3/SnackbarHostState;Lio/homeassistant/companion/android/settings/qs/ManageTilesState;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/qs/ui/ManageTilesScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18636,7 +18772,8 @@
                 "descriptor": "(Ljava/util/List;Ljava/util/List;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/sensor/views/SensorDetailSettingSheet.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18726,7 +18863,8 @@
                 "descriptor": "(Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Landroidx/compose/material3/SheetState;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/server/ServerChooser.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -18832,7 +18970,8 @@
                 "descriptor": "(Ljava/util/List;ZLjava/lang/Boolean;Ljava/lang/Boolean;ZZLjava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/ssid/views/SsidView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19073,7 +19212,8 @@
                 "descriptor": "(ZZLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/url/views/ExternalUrlView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19204,7 +19344,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/settings/views/SettingsSubheader.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19291,7 +19432,8 @@
                 "descriptor": "(Ljava/lang/String;ZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlinx/coroutines/flow/Flow;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/full/kotlin/io/homeassistant/companion/android/settings/wear/views/SettingsWearLandingView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19449,7 +19591,8 @@
                 "descriptor": "(IZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/full/kotlin/io/homeassistant/companion/android/settings/wear/views/SettingsWearOnboardingView.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19559,7 +19702,8 @@
                 "descriptor": "(Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/full/kotlin/io/homeassistant/companion/android/settings/wear/views/SettingsWearTemplateTile.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19693,7 +19837,8 @@
                 "descriptor": "(Ljava/util/Map;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/full/kotlin/io/homeassistant/companion/android/settings/wear/views/SettingsWearTemplateTileList.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19796,7 +19941,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/common/data/integration/display/EntityDisplayState;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lio/homeassistant/companion/android/util/compose/entity/EntityPickerState;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/util/compose/entity/EntityPicker.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -19920,7 +20066,8 @@
                 "descriptor": "(Landroidx/media3/common/Player;ZLandroidx/compose/ui/layout/ContentScale;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/util/compose/media/player/HAMediaPlayer.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20052,7 +20199,8 @@
                 "descriptor": "(Ljava/util/List;Landroidx/compose/ui/Modifier;JLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/util/icondialog/IconDialogGrid.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20145,7 +20293,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Lio/homeassistant/companion/android/util/icondialog/IconFilter;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/util/icondialog/IconDialog.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20227,7 +20376,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/util/icondialog/IconDialogSearch.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20309,7 +20459,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/widgets/camera/CameraWidgetConfigureState;Landroidx/compose/material3/SnackbarHostState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/widgets/camera/CameraWidgetConfigureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20454,7 +20605,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/widgets/entity/EntityWidgetConfigureState;Landroidx/compose/material3/SnackbarHostState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/widgets/entity/EntityWidgetConfigureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20729,7 +20881,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/widgets/mediaplayer/MediaPlayerControlsWidgetConfigureState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/material3/SnackbarHostState;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/widgets/mediaplayer/MediaPlayerControlsWidgetConfigureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -20952,7 +21105,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/widgets/template/TemplateWidgetConfigureState;Landroidx/compose/material3/SnackbarHostState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/widgets/template/TemplateWidgetConfigureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -21123,7 +21277,8 @@
                 "descriptor": "(Lio/homeassistant/companion/android/widgets/todo/TodoWidgetConfigureState;Landroidx/compose/material3/SnackbarHostState;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/io/homeassistant/companion/android/widgets/todo/TodoWidgetConfigureScreen.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {

@@ -2619,8 +2619,8 @@
   "library": [
     "Jetpack Compose Material + Home Assistant theme"
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-16T03:06:40.021Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T03:38:14.673Z",
   "display": {
     "surface": "light",
     "hero": "Settings/Wear companion"
@@ -2640,7 +2640,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "f353b3cb394d1cdb6a4d4462aad2b3699db4764e",
+    "ref": "24fdbe83f84614ffd219cdf8a586eae5b033eaf7",
     "module": ":app"
   }
 }
