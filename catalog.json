@@ -1035,8 +1035,8 @@
       "sourceFunction": "TypographySpecimenPreview"
     }
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T03:59:08.174Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T04:03:14.174Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
