@@ -2680,8 +2680,8 @@
   "library": [
     "Wear Compose Material + Home Assistant surfaces"
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T03:16:12.862Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T03:41:28.171Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Entity list"
@@ -2701,7 +2701,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "home-assistant/android",
-    "ref": "f90307c61e8ec6316155ca01911018d12d203817",
+    "ref": "24fdbe83f84614ffd219cdf8a586eae5b033eaf7",
     "module": ":wear"
   }
 }
