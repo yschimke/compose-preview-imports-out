@@ -6,6 +6,13 @@
   ],
   "revisions": [
     {
+      "commit": "ef173952426fea2b730069587c44e486d5c09f9b",
+      "previews": [
+        "watchface-default__ideal__default__compact",
+        "watchface-pixel__ideal__default__compact"
+      ]
+    },
+    {
       "commit": "857c146e9c681599b53ac72f02e6675f32fc342b",
       "previews": [
         "watchface-default__ideal__default__compact",
@@ -70,13 +77,6 @@
     },
     {
       "commit": "938c0c64aaaf4baee07bb1e8de5fe5a1a2eab09a",
-      "previews": [
-        "watchface-default__ideal__default__compact",
-        "watchface-pixel__ideal__default__compact"
-      ]
-    },
-    {
-      "commit": "7a963247545fece16287a2d51faec70cab342ff6",
       "previews": [
         "watchface-default__ideal__default__compact",
         "watchface-pixel__ideal__default__compact"
