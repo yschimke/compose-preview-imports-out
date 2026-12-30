@@ -14,6 +14,21 @@
   ],
   "revisions": [
     {
+      "commit": "208977abc203488223db10e391f88cc033a3fd10",
+      "previews": [
+        "cards-heart-rate__ideal__default",
+        "cards-time-asleep__ideal__default",
+        "cards-time-asleep__ideal__default__compact",
+        "cards-time-in-bed__ideal__default",
+        "cards-time-in-bed__ideal__default__compact",
+        "cards-wellness__ideal__default",
+        "charts-detail-legend__ideal__default",
+        "charts-sleep-bar__ideal__default",
+        "chrome-header__ideal__default",
+        "motion-fading-circle__ideal__default"
+      ]
+    },
+    {
       "commit": "b096487655d18a4c7681cd58fa713466ade1f0cc",
       "previews": [
         "cards-heart-rate__ideal__default",
