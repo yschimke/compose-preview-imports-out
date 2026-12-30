@@ -45655,8 +45655,8 @@
       ]
     }
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T03:07:48.287Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T03:31:41.800Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -45672,7 +45672,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "element-hq/element-x-android",
-    "ref": "608f229d28723c9d22af28c4be198c80e0c5e534",
+    "ref": "9641d41b357d703b5cc2deb374dbe6ef6a401170",
     "module": ":libraries:designsystem"
   }
 }
