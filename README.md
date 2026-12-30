@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **56** |
 | Components with a11y greenlines | **28** |
 | Library | `Compose Material 2 + Pocket Casts theme roles` |
-| Renderer | compose-preview 2.115.2 |
+| Renderer | compose-preview 2.116.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-23 |
+| Generated | 2026-12-30 |
 
 ## Components by group
 

@@ -3465,7 +3465,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 23, 4:21 AM",
+          "label": "Dec 30, 4:31 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -3491,7 +3491,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 23, 4:21 AM",
+          "label": "Dec 30, 4:31 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -3517,7 +3517,7 @@
             "width": 241,
             "height": 37
           },
-          "label": "Dec 23, 4:21 AM",
+          "label": "Dec 30, 4:31 AM",
           "padding": {
             "start": 0,
             "top": 4,
@@ -7026,8 +7026,8 @@
   "library": [
     "Compose Material 2 + Pocket Casts theme roles"
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T04:22:19.389Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T04:31:48.300Z",
   "display": {
     "surface": "light",
     "hero": "Insights/Calendar heat map"
@@ -7112,7 +7112,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "Automattic/pocket-casts-android",
-    "ref": "8f9eed5050244239247cc634a09bbc6a32b0ebfb",
+    "ref": "bc5a3eeb0ce35a9fdcccfeaf54fc66cbbf70e862",
     "module": ":modules:services:compose"
   }
 }
