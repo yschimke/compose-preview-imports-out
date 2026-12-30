@@ -4033,8 +4033,8 @@
     "custom design system (JetsnackTheme)",
     "androidx.glance:glance-appwidget"
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T02:51:10.562Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T03:12:52.378Z",
   "display": {
     "surface": "light",
     "hero": "Screens/App shell"
