@@ -4691,6 +4691,26 @@
                     "group": null
                 },
                 {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "com.bitwarden.ui.platform.components.button.BitwardenFilledButtonKt.BitwardenFilledButton_preview",
                     "componentId": null,
                     "group": null
@@ -6823,6 +6843,16 @@
             ],
             "bindings": [
                 {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenStatusBadgeKt.BitwardenStatusBadge_Preview",
                     "componentId": null,
                     "group": null
@@ -8909,6 +8939,26 @@
                     "group": null
                 },
                 {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenStatusBadgeKt.BitwardenStatusBadge_Preview",
                     "componentId": null,
                     "group": null
@@ -9040,6 +9090,11 @@
                 },
                 {
                     "previewId": "com.bitwarden.ui.platform.components.dialog.BitwardenLoadingDialogKt.BitwardenLoadingDialog_preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRowKt.BitwardenBasicDialogRow_preview",
                     "componentId": null,
                     "group": null
                 },
@@ -10454,6 +10509,143 @@
                 "call": "BitwardenSearchActionItem(contentDescription = \"\", onClick = {})",
                 "imports": [
                     "com.bitwarden.ui.platform.components.appbar.action.BitwardenSearchActionItem"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
+            "canonicalId": "ui/com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt",
+                "callable": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadge",
+                "name": "BitwardenPremiumTrialBadge",
+                "origin": "PROJECT",
+                "jvmName": "BitwardenPremiumTrialBadge",
+                "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
+                "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/badge/BitwardenPremiumTrialBadge.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "label",
+                    "type": "String",
+                    "typeFqn": "kotlin.String",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadgeKt.BitwardenPremiumTrialBadge_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "BitwardenPremiumTrialBadge(label = \"\")",
+                "imports": [
+                    "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialBadge"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
+            "canonicalId": "ui/com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt",
+                "callable": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabel",
+                "name": "BitwardenPremiumTrialLabel",
+                "origin": "PROJECT",
+                "jvmName": "BitwardenPremiumTrialLabel",
+                "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V",
+                "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/badge/BitwardenPremiumTrialLabel.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_Preview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabelKt.BitwardenPremiumTrialLabel_PreviewDark",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "BitwardenPremiumTrialLabel()",
+                "imports": [
+                    "com.bitwarden.ui.platform.components.badge.BitwardenPremiumTrialLabel"
                 ],
                 "refusedReason": null,
                 "requiredOptIns": [],
@@ -12714,6 +12906,115 @@
             "overloads": []
         },
         {
+            "canonicalId": "ui/com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRowKt.BitwardenBasicDialogRow",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRowKt",
+                "callable": "com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRow",
+                "name": "BitwardenBasicDialogRow",
+                "origin": "PROJECT",
+                "jvmName": "BitwardenBasicDialogRow",
+                "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/bitwarden/ui/platform/components/model/SupportingLabelData;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V",
+                "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dialog/row/BitwardenBasicDialogRow.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "text",
+                    "type": "String",
+                    "typeFqn": "kotlin.String",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "onClick",
+                    "type": "() -> Unit",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Unit"
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "supportingLabel",
+                    "type": "SupportingLabelData?",
+                    "typeFqn": "com.bitwarden.ui.platform.components.model.SupportingLabelData",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "interactionSource",
+                    "type": "MutableInteractionSource",
+                    "typeFqn": "androidx.compose.foundation.interaction.MutableInteractionSource",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRowKt.BitwardenBasicDialogRow_preview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "BitwardenBasicDialogRow(text = \"\", onClick = {})",
+                "imports": [
+                    "com.bitwarden.ui.platform.components.dialog.row.BitwardenBasicDialogRow"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
             "canonicalId": "ui/com.bitwarden.ui.platform.components.dropdown.BitwardenDatePickerButtonKt.BitwardenDatePickerButton",
             "componentIds": [],
             "symbol": {
@@ -14389,8 +14690,8 @@
                 "callable": "com.bitwarden.ui.platform.components.row.BitwardenPushRow",
                 "name": "BitwardenPushRow",
                 "origin": "PROJECT",
-                "jvmName": "BitwardenPushRow",
-                "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lcom/bitwarden/ui/platform/components/icon/model/IconData;ILandroidx/compose/runtime/Composer;II)V",
+                "jvmName": "BitwardenPushRow-txkbFVY",
+                "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lcom/bitwarden/ui/platform/components/model/CardStyle;Landroidx/compose/ui/Modifier;Ljava/lang/String;JLcom/bitwarden/ui/platform/components/icon/model/IconData;JILandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/row/BitwardenPushRow.kt",
                 "docs": "unavailable",
                 "receiver": null,
@@ -14463,6 +14764,19 @@
                     "lambdaReturnTypeFqn": null
                 },
                 {
+                    "name": "descriptionColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
                     "name": "leadingIcon",
                     "type": "IconData?",
                     "typeFqn": "com.bitwarden.ui.platform.components.icon.model.IconData",
@@ -14470,6 +14784,19 @@
                     "composableSlot": false,
                     "composableSlotReceiver": null,
                     "nullable": true,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "leadingIconTint",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
                     "noArgConstructible": false,
                     "noArgFactory": null,
                     "scopeDslReceiver": null,

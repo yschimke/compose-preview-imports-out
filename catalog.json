@@ -1758,7 +1758,7 @@
       "wireframe": "wireframes/multi-select-button.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/dropdown/BitwardenMultiSelectButton.kt",
       "sourceModule": ":ui",
-      "bodyLine": 237,
+      "bodyLine": 238,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenMultiSelectButton_preview",
       "parameters": [
@@ -4181,7 +4181,7 @@
       "wireframe": "wireframes/push-row.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/row/BitwardenPushRow.kt",
       "sourceModule": ":ui",
-      "bodyLine": 131,
+      "bodyLine": 136,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenPushRow_preview",
       "parameters": [
@@ -4208,8 +4208,18 @@
           "hasDefault": true
         },
         {
+          "name": "descriptionColor",
+          "type": "Color",
+          "hasDefault": true
+        },
+        {
           "name": "leadingIcon",
           "type": "IconData?",
+          "hasDefault": true
+        },
+        {
+          "name": "leadingIconTint",
+          "type": "Color",
           "hasDefault": true
         },
         {
@@ -4946,7 +4956,7 @@
       "wireframe": "wireframes/overflow-action.svg",
       "sourceFile": "src/main/kotlin/com/bitwarden/ui/platform/components/appbar/action/BitwardenOverflowActionItem.kt",
       "sourceModule": ":ui",
-      "bodyLine": 154,
+      "bodyLine": 182,
       "sourceDirectory": "ui",
       "sourceFunction": "BitwardenOverflowActionItem_preview",
       "parameters": [
@@ -7402,8 +7412,8 @@
       "sourceFunction": "BitwardenTypography_preview"
     }
   ],
-  "renderer": "compose-preview 2.115.2",
-  "generatedAt": "2026-12-23T02:31:11.248Z",
+  "renderer": "compose-preview 2.116.0",
+  "generatedAt": "2026-12-30T02:33:22.416Z",
   "liveBundle": {
     "path": "bundle/",
     "file": "bundle.png"
@@ -7419,7 +7429,7 @@
   "componentsFile": "components.json",
   "source": {
     "repo": "bitwarden/android",
-    "ref": "a75141960e845f9bd49fe5f983ad80f24c043626",
+    "ref": "3bc640656487582ddbd7a9062f07e5008a569668",
     "module": ":ui"
   }
 }
